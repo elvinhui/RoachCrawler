@@ -7,6 +7,7 @@ import sqlite3  # [新增] 引入 SQLite 库用于任务核销
 import unicodedata
 from datetime import datetime
 from dotenv import load_dotenv
+from jsonld_sanitizer import sanitize_json_ld
 
 # 强制挂载根目录的机密金库 (.env)
 load_dotenv(os.path.join(os.path.dirname(__file__), '..', '.env'))
@@ -236,15 +237,13 @@ cover:
         if "====LANG_SEPARATOR====" in content:
             chinese_content, english_content = content.split("====LANG_SEPARATOR====")
 
-            # 自动修复由于 max_tokens 截断导致的 JSON-LD 标签未闭合问题
+            # 自动修复 JSON-LD：移除被 max_tokens 截断或 AI 幻觉导致语法错误的 script 块，
+            # 防止 Hugo minify 时因非法 JSON 导致整站编译失败
             def repair_json_ld(text):
-                start_idx = text.rfind('<script type="application/ld+json">')
-                if start_idx != -1:
-                    end_idx = text.rfind('</script>', start_idx)
-                    if end_idx == -1:
-                        # 被截断！直接移除损坏的 script 块，防止 Hugo 编译报错
-                        return text[:start_idx].rstrip()
-                return text
+                cleaned, removed = sanitize_json_ld(text)
+                if removed:
+                    print(f"[!] 已移除 {removed} 个非法 JSON-LD 块")
+                return cleaned
 
             chinese_content = repair_json_ld(chinese_content)
             english_content = repair_json_ld(english_content)

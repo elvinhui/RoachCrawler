@@ -2,6 +2,8 @@ import os
 import boto3
 from pathlib import Path
 
+from jsonld_sanitizer import sanitize_directory
+
 # Vercel environment variables
 AWS_REGION = os.getenv("AWS_REGION")
 AWS_S3_BUCKET = os.getenv("AWS_S3_BUCKET")
@@ -21,14 +23,19 @@ def download_s3_prefix(s3_prefix, local_dir):
     
     print(f"Fetching from s3://{AWS_S3_BUCKET}/{s3_prefix} to {local_dir}...")
     
-    # List objects
+    # List objects (paginated: list_objects_v2 returns at most 1000 keys per call)
     try:
-        response = s3_client.list_objects_v2(Bucket=AWS_S3_BUCKET, Prefix=s3_prefix)
-        if 'Contents' not in response:
+        paginator = s3_client.get_paginator('list_objects_v2')
+        objects = [
+            obj
+            for page in paginator.paginate(Bucket=AWS_S3_BUCKET, Prefix=s3_prefix)
+            for obj in page.get('Contents', [])
+        ]
+        if not objects:
             print(f"No objects found with prefix {s3_prefix}")
             return
             
-        for obj in response['Contents']:
+        for obj in objects:
             key = obj['Key']
             if key.endswith('/'):
                 continue # Skip directories
@@ -52,3 +59,8 @@ if __name__ == "__main__":
     posts_dir = os.path.join(os.path.dirname(__file__), "..", "site_payload", "content", "posts")
     download_s3_prefix("content/posts/", posts_dir)
     print("Download process completed.")
+
+    # Build-time guard: strip malformed JSON-LD blocks so one bad LLM post
+    # cannot break the Hugo build (minifier rejects invalid JSON).
+    for fixed_path in sanitize_directory(posts_dir):
+        print(f"  [WARN] Removed malformed JSON-LD from {fixed_path}")
