@@ -21,8 +21,6 @@ cover:
 - **Worker nodes, NAT Gateways, Load Balancers, and cross-AZ/egress traffic** are what dominate real cloud bills — not the control plane line item.
 - **Don't leave lab clusters running overnight:** For learning Kubernetes on a budget, practice locally with [KIND](/posts/how-to-gain-k8s-experience-rkubernetes/) or [k3s](/posts/how-to-learntry-out-kubernetes-on-a-homelab-rselfhosted/) first, and tear down cloud clusters immediately after testing cloud-specific features.
 
-> **[TODO: 业主补充真实小 lab 账单截图]** 在这里插入你自己做 AWS / Azure 小实验时的**脱敏真实账单截图**（比如跑了几天 EKS 或 EC2 lab 实际花了多少钱、哪一项最容易忘记删），替换任何估算文字。
-
 ---
 
 ## 1. Control Plane & SLA Comparison (Official Pricing Model)

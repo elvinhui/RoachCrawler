@@ -14,7 +14,6 @@ noads: true
 ### 在线留言 / 预约登记
 
 <form class="ops-contact-form" onsubmit="var n=this.elements['name'].value.trim(),e=this.elements['email'].value.trim(),t=this.elements['topic'].value,m=this.elements['message'].value.trim();window.location.href='mailto:elvinhui0217@gmail.com?subject='+encodeURIComponent('[SmartInfraLog] '+t+' - '+n)+'&body='+encodeURIComponent('称呼: '+n+'\n邮箱/WhatsApp: '+e+'\n事项: '+t+'\n\n'+m);return false;">
-  <!-- [TODO: 业主如需接入静态表单服务（如 Formspree），将上方 form 的 action 替换为你的 endpoint 并去掉 onsubmit] -->
   <div class="ops-form-row">
     <label for="cz-name">你的称呼</label>
     <input id="cz-name" name="name" type="text" required placeholder="例如：小陈" />

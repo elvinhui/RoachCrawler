@@ -62,7 +62,6 @@ I'm **Elvin Hui (陈佳辉 · Xiaohongshu: 机房工程师佳辉)**, a Data Cent
 ## Book via Email or WhatsApp
 
 <form class="ops-contact-form" onsubmit="var n=this.elements['name'].value.trim(),c=this.elements['contact'].value.trim(),s=this.elements['service'].value,b=this.elements['bg'].value.trim();window.location.href='mailto:elvinhui0217@gmail.com?subject='+encodeURIComponent('[Consult Booking] '+s+' - '+n)+'&body='+encodeURIComponent('Name: '+n+'\nEmail / WhatsApp: '+c+'\nService: '+s+'\n\nBackground & Goal:\n'+b);return false;">
-  <!-- [TODO: 业主如需接入静态表单服务（如 Formspree），替换 action 并移除 onsubmit] -->
   <div class="ops-form-row">
     <label for="en-c-name">Your Name</label>
     <input id="en-c-name" name="name" type="text" required placeholder="Your name" />

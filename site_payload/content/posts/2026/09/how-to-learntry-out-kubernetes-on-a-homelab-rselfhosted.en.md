@@ -22,8 +22,6 @@ cover:
 - **Watch the kubeconfig permissions trap.** k3s writes `/etc/rancher/k3s/k3s.yaml` with root-only permissions, so copy and `chown` it to `~/.kube/config` for regular user access.
 - **Don't over-engineer homelab storage.** Reliable scheduled backups beat complex distributed storage on a single mini PC.
 
-> **[TODO: 业主补充实物照片与真实成本]** 在这里插入你的小主机实物照片、具体型号与购买成本（RM / SGD）、以及你自己在搭建过程中实际踩过的 1–2 个坑。
-
 ---
 
 ## 1. Why Start a Homelab with k3s (and When Docker Compose Is Enough)
@@ -192,8 +190,6 @@ spec:
 | `local-path-provisioner` | No | Single-node lab | Default in k3s; back up stateful data externally |
 | Longhorn | Yes | Multi-node lab with extra RAM | Heavy for small mini PCs |
 | NFS (NAS) | Depends on NAS | Shared media/files | Keep write-heavy DBs off slow NFS |
-
-> **[TODO: 业主确认]** 核对你在小主机上实际使用的存储与备份方式，以及实测功耗/成本数字，替换此占位说明。
 
 Basic homelab security checklist:
 - Avoid exposing the Kubernetes API or dashboard directly to the public internet; use Tailscale or WireGuard for remote access.

@@ -23,8 +23,6 @@ cover:
 - **Cold migration is safer for cross-hypervisor moves:** Shut down the source VM before final disk import so the filesystem stays consistent and VirtIO drivers can be installed cleanly.
 - **Keep the ESXi host intact until verification passes:** Never wipe the source datastore before your migrated VM boots, gets network access, and passes basic service checks.
 
-> **[TODO: 业主补充真实迁移手记与截图]** 补充你在自己 homelab / 小 lab 里的真实配置（硬件型号、内存、硬盘、成本）、迁移过程中的实际截图（Proxmox ESXi Storage 导入界面、VM 启动后 VirtIO 设备管理器）、遇到过的真实报错与回滚记录。
-
 ---
 
 ## 1. Concept Mapping: Translating ESXi to Proxmox VE
@@ -80,8 +78,6 @@ Proxmox VE 8 includes a built-in ESXi storage plugin that reads VM configs and d
 2. Enter an ID (e.g., `esxi-source`), the ESXi host IP, and ESXi credentials.
 3. Enable **Skip Certificate Verification** if your lab ESXi uses a self-signed certificate.
 
-> **[TODO: 业主补充截图]** 插入 Proxmox 添加 ESXi Storage 后的界面截图（脱敏 IP）。
-
 ### Step 2: Shut Down the Source VM & Run the Import Wizard
 
 1. Gracefully shut down the VM on ESXi (do **not** delete it — this is your rollback copy).
@@ -89,8 +85,6 @@ Proxmox VE 8 includes a built-in ESXi storage plugin that reads VM configs and d
 3. Select the VM and click **Import**.
 4. Review the mapped CPU, memory, target storage (`local-zfs` or `local-lvm`), and bridge (`vmbr0`).
 5. For Windows VMs, check **Prepare for VirtIO-SCSI** or plan to boot initially on SATA/IDE before switching to VirtIO.
-
-> **[TODO: 业主补充截图与耗时]** 插入 Import 向导截图，以及你小 lab 里实际迁移某台测试 VM（写明磁盘大小）的真实耗时与遇到的报错（如有）。
 
 ### Step 3: Install VirtIO Drivers & `qemu-guest-agent`
 

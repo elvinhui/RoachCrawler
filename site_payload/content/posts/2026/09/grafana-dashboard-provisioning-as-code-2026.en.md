@@ -22,8 +22,6 @@ cover:
 - **Keep `allowUiUpdates: false` for provisioned dashboards** so Git stays the single source of truth instead of drifting with ad-hoc UI clicks.
 - **Start with raw JSON + Git validation** before adding heavier DSLs like Jsonnet/Grafonnet.
 
-> **[TODO: 业主补充脱敏看板截图]** 在这里插入你自己的 Grafana 监控看板截图（脱敏 IP / 主机名 / 站点名称），并补充 3–5 句话说明一个机房/小主机监控看板最核心要盯哪几个面板（如主机在线状态、CPU/内存、磁盘、温湿度或电源指标）。
-
 ---
 
 ## 1. Two-Stage Provisioning Structure

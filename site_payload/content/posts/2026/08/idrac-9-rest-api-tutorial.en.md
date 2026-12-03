@@ -22,8 +22,6 @@ cover:
 - **Redfish is cross-vendor:** The same Python `requests` pattern works on Dell iDRAC 9 and HPE iLO 6 with only minor path differences (`System.Embedded.1` vs `1`).
 - **Most Redfish 400/403/500 errors come from three places:** password complexity policy rejection, Express license restrictions, or stale firmware.
 
-> **[TODO: 业主补充真实脚本与输出截图]** 在这里替换/补充你自己在机房或实验环境里实际跑通的脱敏 Python Redfish 脚本、真实终端返回 JSON 输出以及跑通截图。
-
 ---
 
 ## 1. Redfish Resource Tree Mental Model
@@ -98,8 +96,6 @@ finally:
         delete_url = session_uri if session_uri.startswith("http") else f"https://{BMC_IP}{session_uri}"
         requests.delete(delete_url, headers=headers, verify=False, timeout=10)
 ```
-
-> **[TODO: 业主补充真实输出]** 贴一段你跑通上面脚本后的真实脱敏终端输出（遮挡真实 IP 和 SerialNumber）。
 
 ---
 

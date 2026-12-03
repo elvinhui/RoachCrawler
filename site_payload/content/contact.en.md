@@ -14,7 +14,6 @@ Hi, I'm **Elvin Hui (陈佳辉 · 机房工程师佳辉)**. Whether you have a q
 ### Quick Inquiry Form
 
 <form class="ops-contact-form" onsubmit="var n=this.elements['name'].value.trim(),e=this.elements['email'].value.trim(),t=this.elements['topic'].value,m=this.elements['message'].value.trim();window.location.href='mailto:elvinhui0217@gmail.com?subject='+encodeURIComponent('[SmartInfraLog] '+t+' - '+n)+'&body='+encodeURIComponent('Name: '+n+'\nEmail: '+e+'\nTopic: '+t+'\n\n'+m);return false;">
-  <!-- [TODO: 业主如需接入静态表单服务（如 Formspree），将上方 form 的 action 替换为你的 endpoint 并去掉 onsubmit] -->
   <div class="ops-form-row">
     <label for="c-name">Your Name</label>
     <input id="c-name" name="name" type="text" required placeholder="e.g. Alex Tan" />

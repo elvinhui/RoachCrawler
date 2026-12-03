@@ -23,8 +23,6 @@ cover:
 - **Change factory defaults before production** — disable unused legacy protocols (IPMI over LAN, SNMP v1/v2c), enforce TLS 1.2+, and enable IP blocking.
 - **Check firmware and license tier first** — older iDRAC 9 firmware or Express licenses restrict Redfish write endpoints. Run `racadm getversion` before debugging scripts.
 
-> **[TODO: 业主补充真实经历]** 这里补充你在机房现场遇到 `192.168.0.120` 默认 IP 冲突（或首次初始化 Dell PowerEdge iDRAC 9）的那次真实踩坑经过，以及 1–2 张**脱敏后的 iDRAC 9 界面截图**（遮挡 IP、Service Tag、序列号）。
-
 ---
 
 ## How iDRAC 9 Access Channels Work
@@ -71,8 +69,6 @@ DNS: <dns-ip>
 ```
 
 Save and exit; iDRAC restarts its management interface and becomes reachable after roughly 30 seconds.
-
-> **[TODO: 业主补充截图]** 插入脱敏后的 iDRAC 9 Network 配置界面截图（遮挡真实 IP / 序列号）。
 
 ### Method 2: Lifecycle Controller (`F10`)
 

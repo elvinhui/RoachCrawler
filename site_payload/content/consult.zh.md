@@ -62,7 +62,6 @@ noads: true
 ## 预约入口（留邮箱 / WhatsApp）
 
 <form class="ops-contact-form" onsubmit="var n=this.elements['name'].value.trim(),c=this.elements['contact'].value.trim(),s=this.elements['service'].value,b=this.elements['bg'].value.trim();window.location.href='mailto:elvinhui0217@gmail.com?subject='+encodeURIComponent('[1v1咨询预约] '+s+' - '+n)+'&body='+encodeURIComponent('称呼: '+n+'\n邮箱/WhatsApp: '+c+'\n选择服务: '+s+'\n\n目前背景与问题:\n'+b);return false;">
-  <!-- [TODO: 业主如需接入静态表单服务（如 Formspree），替换 action 并移除 onsubmit] -->
   <div class="ops-form-row">
     <label for="zh-c-name">你的称呼</label>
     <input id="zh-c-name" name="name" type="text" required placeholder="例如：小陈" />

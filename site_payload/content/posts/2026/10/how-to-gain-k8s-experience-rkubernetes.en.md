@@ -22,8 +22,6 @@ cover:
 - **Start local before paying for managed cloud clusters.** Spinning up an AWS EKS control plane costs ~$73/month before worker nodes and NAT Gateways — practice core troubleshooting locally first.
 - **Write a short runbook after every drill.** Recording the symptom, `kubectl describe` / `events` clues, root cause, and recovery steps turns lab time into interview-ready experience.
 
-> **[TODO: 业主补充真实截图与演练记录]** 补充你自己在本地跑 `kind create cluster`、`kubectl get nodes` 以及做故障演练时的终端截图和排查日志。
-
 ---
 
 ## 1. Why a Local Lab Path Works Better Than Passive Reading
@@ -98,8 +96,6 @@ kind create cluster --config kind-3node.yaml
 kubectl get nodes -o wide
 ```
 
-> **[TODO: 业主补充截图]** 插入你本地运行 `kubectl get nodes -o wide` 的截图。
-
 If nodes stay `NotReady`, check your Docker cgroup driver (`docker info | grep Cgroup`) to confirm systemd/cgroup compatibility.
 
 ### 3.3 Deploy an App That Intentionally Triggers OOMKilled
@@ -155,8 +151,6 @@ kubectl -n kube-system scale deploy coredns --replicas=0
 kubectl run dns-test --image=busybox --rm -it -- nslookup kubernetes.default
 kubectl -n kube-system scale deploy coredns --replicas=2
 ```
-
-> **[TODO: 业主补充故障演练记录]** 写下你实际跑完上面 1–2 个演练后的观察记录（比如 `kubectl get events --sort-by=.lastTimestamp` 里看到的关键事件与恢复耗时）。
 
 ---
 
