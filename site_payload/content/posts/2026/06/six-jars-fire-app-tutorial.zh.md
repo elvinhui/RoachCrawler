@@ -4,6 +4,12 @@ date: 2026-06-17T21:00:00+08:00
 draft: true
 tags: ["FIRE", "理财", "定投", "六个罐子"]
 categories: ["Tech Trends"]
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: never
 ---
 
 在追求财务自由（FIRE，Financial Independence, Retire Early）的道路上，最重要的不是你赚了多少钱，而是你**留下了多少钱，并让它们为你生钱**。

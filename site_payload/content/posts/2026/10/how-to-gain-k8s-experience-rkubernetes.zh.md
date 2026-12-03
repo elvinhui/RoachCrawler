@@ -11,6 +11,13 @@ cover:
   alt: "Cloud & DevOps 技术可视化"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+canonicalURL: "https://www.smartinfralog.com/posts/how-to-gain-k8s-experience-rkubernetes/"
+sitemap:
+  disable: true
+build:
+  list: never
+  render: always
 ---
 
 ## 核心要点 (Key Takeaways)

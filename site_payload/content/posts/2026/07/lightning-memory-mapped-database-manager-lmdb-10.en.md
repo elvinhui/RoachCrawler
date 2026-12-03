@@ -11,6 +11,12 @@ cover:
   alt: "LMDB 1.0 Architecture Diagram"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: never
 ---
 
 ## Key Takeaways

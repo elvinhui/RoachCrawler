@@ -10,6 +10,12 @@ cover:
   image: "/images/cover_1786322522_3453.jpg"
   alt: "Developer Tools Visualization"
   hiddenInList: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: always
 ---
 
 ## Key Takeaways

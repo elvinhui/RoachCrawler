@@ -11,6 +11,12 @@ cover:
   alt: "GitHub Agentic Workflow 安全可视化"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: always
 ---
 
 ## 核心要点 (Key Takeaways)

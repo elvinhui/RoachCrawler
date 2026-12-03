@@ -11,6 +11,12 @@ cover:
   alt: "Kubernetes Revision Architecture Diagram"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: always
 ---
 
 ## Key Takeaways

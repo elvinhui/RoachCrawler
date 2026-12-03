@@ -11,6 +11,12 @@ cover:
   alt: "GitHub Agentic Workflow security visualization"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: always
 ---
 
 ## Key Takeaways

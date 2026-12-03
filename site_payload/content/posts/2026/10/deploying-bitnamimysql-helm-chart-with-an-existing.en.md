@@ -11,6 +11,12 @@ cover:
   alt: "Cloud & DevOps Visualization"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: always
 ---
 
 # Bitnami MySQL Helm Chart with an Existing PVC: A Brutal Debugging Walkthrough from Pending to Running

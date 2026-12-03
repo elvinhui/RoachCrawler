@@ -11,6 +11,12 @@ cover:
   alt: "PostgreSQL and Linux OOM Killer Memory Management Visualization"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: never
 ---
 
 ## Key Takeaways

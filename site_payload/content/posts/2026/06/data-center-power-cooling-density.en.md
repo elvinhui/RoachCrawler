@@ -10,6 +10,12 @@ cover:
   alt: "A highly advanced server motherboard with liquid cooling blocks"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: never
 ---
 
 In the era of AI and dense GPU computing, the traditional metrics of data center design have shattered. We used to plan for 5kW to 8kW per rack. In 2026, an 8-way NVIDIA B200 HGX system alone pulls over 10kW. An entire rack loaded with AI compute can easily exceed 60kW, pushing legacy CRAC (Computer Room Air Conditioning) units past their physical thermal limits.

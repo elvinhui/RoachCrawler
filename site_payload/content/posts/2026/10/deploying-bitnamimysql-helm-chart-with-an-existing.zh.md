@@ -11,6 +11,12 @@ cover:
   alt: "Cloud & DevOps 技术可视化"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: always
 ---
 
 # Bitnami MySQL Helm Chart 挂载已有 PVC 的完整排错指南:从 Pending 到 Running 的实战复盘

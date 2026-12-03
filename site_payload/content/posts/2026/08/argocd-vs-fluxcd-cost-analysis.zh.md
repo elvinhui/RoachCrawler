@@ -11,6 +11,12 @@ cover:
   alt: "ArgoCD vs FluxCD 成本对比可视化"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: always
 ---
 
 ## 核心要点 (Key Takeaways)

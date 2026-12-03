@@ -11,6 +11,12 @@ cover:
   alt: "Developer Tools Visualization"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: always
 ---
 
 # LMDB 1.0 Under the Hood: Zero-Copy mmap KV Storage Powering OpenLDAP and Blockchain Indexers

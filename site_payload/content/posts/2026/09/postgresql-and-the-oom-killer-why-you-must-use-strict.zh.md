@@ -11,6 +11,12 @@ cover:
   alt: "Developer Tools 技术可视化"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: always
 ---
 
 # PostgreSQL 与 OOM Killer：为什么你必须开启严格内存 overcommit

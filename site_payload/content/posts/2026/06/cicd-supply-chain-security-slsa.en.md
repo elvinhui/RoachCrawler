@@ -10,6 +10,12 @@ cover:
   alt: "Cybersecurity code matrix with glowing locks"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: never
 ---
 
 In the wake of devastating supply chain attacks like SolarWinds and the XZ Utils backdoor, the perimeter of cybersecurity has fundamentally shifted. Attackers are no longer trying to breach your production firewalls; they are compromising your build servers. If an attacker can inject malicious code into your CI/CD pipeline, they implicitly gain the trust of your entire production infrastructure.

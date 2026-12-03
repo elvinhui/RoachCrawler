@@ -4,6 +4,12 @@ date: 2026-06-17T21:00:00+08:00
 draft: true
 tags: ["FIRE", "Personal Finance", "Investing", "Six Jars"]
 categories: ["Tech Trends"]
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: never
 ---
 
 On the path to Financial Independence, Retire Early (FIRE), it's not just about how much you make, but **how much you keep and put to work**.

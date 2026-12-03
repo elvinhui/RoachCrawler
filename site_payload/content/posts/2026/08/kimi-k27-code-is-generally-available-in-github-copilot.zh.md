@@ -11,6 +11,12 @@ cover:
   alt: "Kimi K2.7 Code GitHub Copilot 集成架构图"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: never
 ---
 
 ## 核心要点

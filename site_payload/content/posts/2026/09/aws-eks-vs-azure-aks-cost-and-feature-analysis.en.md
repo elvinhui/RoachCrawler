@@ -11,6 +11,12 @@ cover:
   alt: "Cloud & DevOps Visualization"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: never
 ---
 
 If you have managed both EKS and AKS, you have probably had this experience: before spinning up an EKS cluster you mentally do the math - $0.10 per hour per cluster, $73 a month, pure control plane, no compute included. With AKS free tier, that number is zero. A lot of people stop right there and conclude "AKS is cheaper." I have watched too many teams make the decision this way, then get wrecked six months later by egress bills or log ingestion charges.

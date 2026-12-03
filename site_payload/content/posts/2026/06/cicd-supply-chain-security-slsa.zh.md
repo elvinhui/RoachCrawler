@@ -10,6 +10,12 @@ cover:
   alt: "发光的网络安全代码矩阵"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: never
 ---
 
 在经历了 SolarWinds 供应链投毒和可怕的 XZ Utils 后门事件后，网络安全的边界已经被彻底重塑。黑客们早就懒得去硬刚你生产环境的防火墙了，他们现在的首选目标是：**攻破你的构建服务器 (Build Server)**。因为一旦黑客能把恶意代码注入到你的 CI/CD 流水线里，他们就等同于拿到了整个生产环境基础设施的最高信任凭证。

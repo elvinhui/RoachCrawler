@@ -10,6 +10,12 @@ cover:
   alt: "Data visualization dashboard on multiple screens"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: never
 ---
 
 In the era of microservices, observability isn't a luxury; it's a survival requirement. For years, SaaS vendors like Datadog and New Relic provided incredible out-of-the-box experiences. However, as infrastructure scale grows exponentially, their volume-based pricing models often result in monthly bills that exceed the cost of the actual cloud infrastructure itself. 

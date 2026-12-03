@@ -11,6 +11,12 @@ cover:
   alt: "Backstitch Real-Time Version Control Architecture Visualization"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: never
 ---
 ## Key Takeaways
 

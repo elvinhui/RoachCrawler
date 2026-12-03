@@ -11,6 +11,12 @@ cover:
   alt: "Developer Tools 技术可视化"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: never
 ---
 
 ## 核心要点 (Key Takeaways)

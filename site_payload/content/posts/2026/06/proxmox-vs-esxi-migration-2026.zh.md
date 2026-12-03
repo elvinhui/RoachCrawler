@@ -10,6 +10,13 @@ cover:
   alt: "数据中心服务器机架"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+canonicalURL: "https://www.smartinfralog.com/posts/proxmox-vs-esxi-migration-2026/"
+sitemap:
+  disable: true
+build:
+  list: never
+  render: always
 ---
 
 在 Broadcom 收购 VMware 之后，虚拟化领域经历了一场地震。到了 2026 年，企业 IT 团队已经不再是仅仅“讨论”替代方案，他们正在疯狂地将 ESXi 集群连根拔起并替换掉。作为一个刚刚将 40 节点裸金属集群从 vSphere 迁移到 Proxmox Virtual Environment (PVE) 的资深基础设施工程师，我可以负责任地告诉你：对面的风景确实更好，但你必须知道坑在哪里。

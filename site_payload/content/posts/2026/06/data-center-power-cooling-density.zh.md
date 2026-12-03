@@ -10,6 +10,12 @@ cover:
   alt: "带有液冷模块的高级服务器主板"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: never
 ---
 
 在 AI 大模型和高密度 GPU 计算统治一切的时代，传统数据中心的设计指标已经被彻底撕碎了。过去，我们规划机房时，每个机柜的功耗 (Power Density) 通常在 5kW 到 8kW 之间。但在 2026 年，仅仅一台 8 卡 NVIDIA B200 HGX 服务器的功耗就能飙破 10kW。如果一个机柜塞满 AI 算力，功耗轻松突破 60kW。这早就超越了传统精密空调 (CRAC) 的物理散热极限。

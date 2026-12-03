@@ -11,6 +11,12 @@ cover:
   alt: "SRE & Observability 技术可视化"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: always
 ---
 
 ## 核心要点 (Key Takeaways)
@@ -288,61 +294,7 @@ A：`COPY` 之后用 `find ... -exec touch -d "@${SOURCE_DATE_EPOCH}" {} +` 统�
 
 ---
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "为什么我改了文件，Nginx 返回的 Last-Modified 还是旧日期？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "用 stat 检查文件本身的 Modify 时间。如果文件 mtime 没变（例如改的是软链接源，或改完被 rsync 覆盖），Nginx 读到的就是旧值。Last-Modified 直接取自文件系统的 st_mtime，不是 Nginx 计算的。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "add_header Last-Modified 为什么不生效或出现重复头？",
-      "acceptedAnswer": {
-        "@type": "Answer": "Last-Modified"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "开了 gzip_static 后 Last-Modified 为什么比源文件还旧？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Nginx 发送的是 .gz 文件的 mtime。若 .gz 生成时间早于源文件，日期就更早。构建后用 touch -r app.js app.js.gz 对齐两个文件的时间戳。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Last-Modified 和 ETag 哪个更该信？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "两者都发时客户端优先用 ETag 做 If-None-Match，Last-Modified 是弱校验兜底。生产建议两个都发，但 ETag 应基于内容哈希而非 mtime，否则同样会出错。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "CDN 上的 Last-Modified 和源站不一致怎么办？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "先 purge CDN 缓存，再确认回源请求带 Cache-Control: no-cache。若 purge 后仍不一致，检查 CDN 是否配置了覆盖源站头的规则，很多 CDN 会用边缘节点时间重写 Last-Modified。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Docker 里怎么保证文件 mtime 正确？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "COPY 之后用 find /path -type f -exec touch -d \"@${SOURCE_DATE_EPOCH}\" {} + 统一固定 mtime，或使用内容哈希文件名让 mtime 变得无关紧要。"
-      }
-    }
-  ]
-}
-</script>
+
 
 ---
 ✅ All agents reported back!

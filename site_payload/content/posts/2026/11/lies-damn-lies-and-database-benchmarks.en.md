@@ -11,6 +11,12 @@ cover:
   alt: "Database Benchmarking Visualization"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: always
 ---
 
 ## Key Takeaways

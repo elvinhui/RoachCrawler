@@ -11,6 +11,12 @@ cover:
   alt: "Ory Talos 架构示意图"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: always
 ---
 
 ## 核心要点

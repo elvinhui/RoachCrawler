@@ -10,6 +10,12 @@ cover:
   alt: "多屏幕上的数据可视化监控大盘"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: never
 ---
 
 在微服务时代，可观测性 (Observability) 早就不是什么奢侈品，而是活下去的必需品。多年来，像 Datadog 和 New Relic 这样的商业 SaaS 厂商提供了无与伦比的开箱即用体验。然而，随着企业基础设施规模的指数级增长，他们基于数据量的计费模型，经常会导致每个月的监控账单比实际跑业务的云服务器账单还要高得多。

@@ -11,6 +11,13 @@ cover:
   alt: "Cloud & DevOps 技术可视化"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+canonicalURL: "https://www.smartinfralog.com/posts/aws-eks-vs-azure-aks-cost-and-feature-analysis/"
+sitemap:
+  disable: true
+build:
+  list: never
+  render: always
 ---
 
 ## 核心要点 (Key Takeaways)

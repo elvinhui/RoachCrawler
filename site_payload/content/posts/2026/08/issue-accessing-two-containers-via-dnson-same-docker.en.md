@@ -11,6 +11,12 @@ cover:
   alt: "Docker Networking and DNS Troubleshooting Diagram"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: always
 ---
 
 ## Key Takeaways

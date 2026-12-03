@@ -11,6 +11,12 @@ cover:
   alt: "Cloud & DevOps Visualization"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: always
 ---
 
 # Kubernetes Ingress NGINX Setup Tutorial 2026: Install, Tune, and Migrate Before Retirement Bites

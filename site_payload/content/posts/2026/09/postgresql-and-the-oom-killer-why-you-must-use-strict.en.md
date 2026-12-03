@@ -11,6 +11,12 @@ cover:
   alt: "Developer Tools Visualization"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: always
 ---
 
 # PostgreSQL and the OOM Killer: Why You Must Use Strict Memory Overcommit

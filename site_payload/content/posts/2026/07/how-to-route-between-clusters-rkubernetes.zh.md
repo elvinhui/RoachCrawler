@@ -11,6 +11,12 @@ cover:
   alt: "Kubernetes 多集群网络架构图"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: always
 ---
 
 ## 核心要点 (Key Takeaways)

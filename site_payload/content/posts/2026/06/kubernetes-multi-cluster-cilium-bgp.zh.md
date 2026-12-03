@@ -10,6 +10,12 @@ cover:
   alt: "复杂的网络交换机布线"
   hiddenInList: false
   hiddenInSingle: false
+noindex: true
+sitemap:
+  disable: true
+build:
+  list: never
+  render: never
 ---
 
 随着企业 Kubernetes 采用规模的急剧扩张，“构建一个巨大的单一集群” 这种反模式正在被快速抛弃，取而代之的是跨越混合云和边缘节点的多集群舰队 (Multi-cluster Fleets)。到了 2026 年，运维团队面临的挑战早已不是*如何部署* Kubernetes，而是*如何连接并保护*横跨多个隔离网络的数万个微服务。
