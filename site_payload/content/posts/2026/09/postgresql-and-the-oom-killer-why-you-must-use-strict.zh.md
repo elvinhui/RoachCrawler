@@ -4,8 +4,6 @@ date: 2026-09-10T01:37:16.024150+00:00
 draft: false
 description: "深入拆解 PostgreSQL 被 Linux OOM Killer 干掉的真实原因，手把手教你用 vm.overcommit_memory=2 严格内存超额分配、cgroup 隔离与 work_mem 调优彻底根治数据库莫名宕机。"
 summary: "PostgreSQL 进程不会内存泄漏，但它会 OOM——因为 Linux 默认的启发式 overcommit 允许 commit 无限膨胀，直到内核被迫开杀。本文用真实配置、内核公式和 cgroup 隔离方案，讲清楚为什么要把 vm.overcommit_memory 设成 2，以及怎么算准 CommitLimit 不把自己算死。"
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1789004236_6872.jpg"
   alt: "Developer Tools 技术可视化"

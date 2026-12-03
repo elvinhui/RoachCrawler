@@ -4,8 +4,6 @@ date: 2026-11-23T04:12:25.679745+00:00
 draft: false
 description: "VS Code Kubernetes 插件报 Kubectl command failed？本文拆解 Linux 下 snap 权限、PATH 隔离与 vs-kubernetes 配置的根因，附 5 种修复方案对比表、Mermaid 排障流程图与 FAQ。"
 summary: "VS Code Kubernetes 插件的 Kubectl command failed 在 Linux 上九成不是 kubectl 坏了，而是 snap 沙箱与 PATH 隔离导致扩展找不到二进制。本文用真实排障路径对比 snap 安装、apt 安装、手动下载、WSL 桥接与容器化 devcontainer 五种方案，给出不同场景下的明确推荐。"
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1795407145_1718.jpg"
   alt: "Cloud & DevOps 技术可视化"

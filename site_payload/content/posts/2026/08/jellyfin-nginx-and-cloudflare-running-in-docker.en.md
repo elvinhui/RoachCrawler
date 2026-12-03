@@ -4,8 +4,6 @@ date: 2026-08-26T00:29:19.524239+00:00
 draft: false
 description: "Deploy Jellyfin media server with Docker, expose it securely via Nginx reverse proxy and Cloudflare Tunnel with full HTTPS. Includes production-grade docker-compose configs, Nginx media streaming tuning, Cloudflare cache pitfall analysis, and hard-earned lessons from real-world deployment."
 summary: "Based on months of real production experience, this deep-dive breaks down the Jellyfin + Nginx + Cloudflare Tunnel Docker architecture. From port mapping traps to QUIC handshake quirks, from media stream buffering strategies to Cloudflare Tunnel security boundaries — here's every landmine I hit so you don't have to."
-categories: ["Cloud & DevOps"]
-tags: ["Jellyfin", "Nginx", "Cloudflare", "Docker", "Reverse Proxy"]
 cover:
   image: "/images/cover_1787704159_9112.jpg"
   alt: "Jellyfin Docker Architecture"

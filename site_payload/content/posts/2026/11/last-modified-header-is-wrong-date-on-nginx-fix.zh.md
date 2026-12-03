@@ -4,8 +4,6 @@ date: 2026-11-03T04:09:44.849158+00:00
 draft: false
 description: "Nginx Last-Modified header 日期错误的完整修复指南：从文件 mtime、gzip_static、sendfile 到反向代理与 CDN 缓存，含可复制的 CLI 命令与配置片段。"
 summary: "Nginx 的 Last-Modified 不是 Nginx 自己算的——它直接读文件的 mtime。日期错乱九成来自部署时 mtime 被重置、静态 gzip 预压缩文件对不上、或者上游反代没透传。这篇把症状、根因和逐条修复命令写全。"
-categories: ["SRE & Observability"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1793678984_3409.jpg"
   alt: "SRE & Observability 技术可视化"

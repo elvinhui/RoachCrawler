@@ -3,8 +3,6 @@ title: "2026 深度对决：Proxmox VE 替代 VMware ESXi 的企业级迁移实�
 date: 2026-06-30T12:00:00+08:00
 draft: false
 featured: true
-categories: ["Data Center"]
-tags: ["Virtualization", "Proxmox", "VMware", "Infrastructure", "Migration"]
 cover:
   image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=1200&auto=format&fit=crop"
   alt: "数据中心服务器机架"

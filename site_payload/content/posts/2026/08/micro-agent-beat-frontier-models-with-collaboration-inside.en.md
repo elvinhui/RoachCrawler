@@ -4,8 +4,6 @@ date: 2026-08-29T04:24:22.755713+00:00
 draft: false
 description: "Deep dive into Micro-Agent's looper runtime — how bounded multi-model collaboration inside the Model API serving layer beats GPT-5.6 Sol on retrieval tasks at 1/100th the cost. Includes architecture diagrams, YAML configs, and production lessons."
 summary: "Micro-Agent turns one model API call into a bounded collaboration loop inside the serving layer. We break down the looper runtime architecture, share production configs, and show real cost/latency data proving open-source model combos can outperform frontier monoliths on specific tasks."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1787977462_7951.jpg"
   alt: "Developer Tools Visualization"

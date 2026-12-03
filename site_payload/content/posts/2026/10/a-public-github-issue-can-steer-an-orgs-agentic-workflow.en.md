@@ -4,8 +4,6 @@ date: 2026-10-11T02:22:10.257807+00:00
 draft: false
 description: "A public GitHub issue can hijack your Agentic Workflow via prompt injection and leak private repo data. Here is the symptom, root cause, and CLI fix."
 summary: "Anyone who can open an issue on a public repo can inject instructions into your AI agent's execution chain. We break down the GitLost-style attack mechanics and give you a full remediation walkthrough."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1791685330_8300.jpg"
   alt: "Developer Tools Visualization"

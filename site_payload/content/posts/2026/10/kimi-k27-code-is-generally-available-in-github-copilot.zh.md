@@ -4,8 +4,6 @@ date: 2026-10-20T02:14:56.212591+00:00
 draft: false
 description: "Kimi K2.7 Code 成为 GitHub Copilot 首个开源权重模型。本文拆解 VS Code 与 CLI 里的实际配置、agent 卡顿的真实原因、订阅阻塞问题、usage-based 计费下的成本对比，以及和 Claude、GPT 系模型的取舍。"
 summary: "GitHub Copilot 在 2026 年 7 月把 Kimi K2.7 Code 放进模型选择器，这是它第一次接入开源权重模型。我把它接进 PR review 流水线和日常补全里跑了两周，整理了可复现的配置片段、社区反馈里那些真实存在的卡顿和订阅问题，以及一份成本/延迟的对比表。"
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1792462496_6683.jpg"
   alt: "Developer Tools 技术可视化"

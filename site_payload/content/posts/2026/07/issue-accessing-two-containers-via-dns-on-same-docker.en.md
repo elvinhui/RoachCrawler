@@ -4,8 +4,6 @@ date: 2026-07-24T01:17:58.449219+00:00
 draft: false
 description: "In-depth analysis of why Docker containers on the same host can't resolve each other by container name, covering embedded DNS mechanics, user-defined bridge networks, and real-world failure cases from Reddit and Hacker News."
 summary: "This article dissects the technical root cause of Docker inter-container DNS failures, provides a reproducible CLI debugging workflow, and integrates real community feedback with alternative solutions."
-categories: ["Cloud & DevOps"]
-tags: ["Docker", "DNS", "Container Networking", "Docker Compose", "Network Troubleshooting", "DevOps"]
 cover:
   image: "/images/cover_1784855878_9092.jpg"
   alt: "Cloud & DevOps Visualization"

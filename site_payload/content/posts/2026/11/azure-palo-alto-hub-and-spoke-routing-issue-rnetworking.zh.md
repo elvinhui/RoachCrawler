@@ -4,8 +4,6 @@ date: 2026-11-05T03:50:26.526456+00:00
 draft: false
 description: "Azure Hub-and-Spoke 架构下 Palo Alto NVA 路由失效的完整排查指南：从 Spoke 到 Spoke 流量绕过防火墙、UDR 黑洞、对等互联路由传播三大坑，附 az CLI 修复命令与配置片段。"
 summary: "Hub-and-Spoke 里最常见的翻车不是防火墙坏了，而是流量压根没经过它。本文拆解 Palo Alto VM-Series 作为 NVA 时 Spoke 间路由失效的三类根因，给出可复制的 az CLI 排查链路和七步修复流程。"
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1793850626_9199.jpg"
   alt: "Cloud & DevOps 技术可视化"

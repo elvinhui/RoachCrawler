@@ -4,8 +4,6 @@ date: 2026-08-14T00:49:58.070151+00:00
 draft: false
 description: "Troubleshoot Docker container-to-container DNS failures on the same host. Covers Nginx proxy_pass caching, Docker's built-in DNS scoping, custom bridge networks, and a step-by-step fix with CLI commands."
 summary: "Two containers on the same Docker host can't resolve each other by name — the default bridge network doesn't support container DNS, and Nginx caches upstream IPs at startup. Here's how to diagnose and fix it for good."
-categories: ["Cloud & DevOps"]
-tags: ["Docker", "DNS", "Nginx", "Networking", "Troubleshooting"]
 cover:
   image: "/images/cover_1786668598_7483.jpg"
   alt: "Docker Networking and DNS Troubleshooting Diagram"

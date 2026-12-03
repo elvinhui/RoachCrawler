@@ -4,8 +4,6 @@ date: 2026-09-29T02:51:32.808448+00:00
 draft: false
 description: "Databricks Runtime 6.1 启动时报 no database named global_temp？本文拆解 metastore 初始化链路，给出 CLI、Spark 配置与 Hive 元数据修复的逐步命令，帮你彻底根治。"
 summary: "global_temp 报错本质不是数据库丢了，而是 Spark Session 在初始化 Hive metastore 时找不到 global_temp 这个临时命名空间。本文从 symptom、root cause 到可复制的修复步骤，把 Databricks 6.1 的 metastore 连接问题一次讲透。"
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1790650292_8044.jpg"
   alt: "Cloud & DevOps 技术可视化"

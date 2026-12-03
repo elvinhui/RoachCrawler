@@ -4,8 +4,6 @@ date: 2026-11-27T05:29:54.642024+00:00
 draft: false
 description: "terraform init randomly fails with dial tcp: lookup registry.terraform.io no such host? Here is the DNS, VPN, proxy, and Go goroutine root-cause breakdown with copy-paste CLI fixes."
 summary: "Intermittent no such host errors almost never come from Terraform itself. They come from the DNS resolution chain, VPN private resolvers, corporate proxies, or provider concurrency saturating upstream DNS. This guide walks symptom, root cause, and numbered fixes."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1795757394_1448.jpg"
   alt: "Cloud & DevOps Visualization"

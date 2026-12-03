@@ -4,8 +4,6 @@ date: 2026-11-06T03:47:29.801544+00:00
 draft: false
 description: "Ingress NGINX was retired in March 2026. A hands-on Kubernetes Ingress NGINX setup tutorial: Helm install, annotations that actually matter, real pitfalls, and a Gateway API migration path."
 summary: "Ingress NGINX is officially retired as of March 2026, yet it still fronts roughly half of cloud-native environments. This is the practical playbook: how to install it, which annotations will save your day, where it quietly breaks, and how to move to Gateway API without a war room."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1793936849_6148.jpg"
   alt: "Cloud & DevOps Visualization"

@@ -4,8 +4,6 @@ date: 2026-08-08T00:38:44.119820+00:00
 draft: false
 description: "A deep-dive troubleshooting guide for SSL certificate issues in Nginx Proxy Manager, PiHole, and Cloudflare setups — covering local DNS overrides, Cloudflare Origin CA certs, and SSL/TLS encryption modes."
 summary: "The NPM + PiHole + Cloudflare trio is the self-hosting standard, but their SSL certificate chains often fight each other. This article dissects the root causes of certificate mismatches, issuance failures, and redirect loops — with copy-paste-ready commands and configs."
-categories: ["Cloud & DevOps"]
-tags: ["NPM", "PiHole", "Cloudflare", "SSL", "Self-hosting", "DNS"]
 cover:
   image: "/images/cover_1786149524_9800.jpg"
   alt: "Cloud & DevOps Visualization"

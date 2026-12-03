@@ -4,8 +4,6 @@ date: 2026-11-15T03:18:05.715105+00:00
 draft: false
 description: "Postgres Docker volume mount works on Windows Server 2019 but fails initdb on 2016? Here's the SMB/CIFS storage-driver root cause and the exact commands to fix it."
 summary: "Same compose file, same image: Postgres data volume mounts fine on Windows Server 2019 and blows up on Windows Server 2016. The culprit isn't Postgres — it's 2016's container storage layer, where bind mounts get redirected over SMB/CIFS and named volumes may still ride the old driver, breaking chown/chmod/fsync semantics."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1794712685_4160.jpg"
   alt: "Developer Tools Visualization"

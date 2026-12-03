@@ -4,8 +4,6 @@ date: 2026-09-02T01:33:05.611954+00:00
 draft: false
 description: "Linux 7.2 removes the strncpy API after six years and 362 patches. Deep dive into why strncpy was a persistent bug source, kernel alternatives like strscpy, and C string safety best practices."
 summary: "Linux 7.2 has finally purged strncpy from the kernel—not deprecated, not warned against, but deleted. This post breaks down the six-year migration war, why strscpy won over strlcpy, and what application C developers should learn from this saga."
-categories: ["Developer Tools"]
-tags: ["Linux Kernel", "C Programming", "strncpy", "Secure Coding", "Kernel Development"]
 cover:
   image: "/images/cover_1788312785_9795.jpg"
   alt: "Developer Tools Visualization"

@@ -4,8 +4,6 @@ date: 2026-10-27T02:32:12.702301+00:00
 draft: false
 description: "手把手用 Go 从零实现 Redis 协议、Git 对象模型和一个带 WAL 的 LSM 存储引擎，附真实代码、性能数据和踩坑记录，帮你看懂那些'黑盒'到底在干什么。"
 summary: "重写 Redis、Git 和一个数据库不是为了造轮子，而是为了把协议、对象模型和崩溃恢复这些抽象概念砸进肌肉记忆。这篇文章给出可运行的代码骨架、真实的性能对比表，以及我在三节点环境里翻车的全过程。"
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1793068332_9783.jpg"
   alt: "Developer Tools 技术可视化"

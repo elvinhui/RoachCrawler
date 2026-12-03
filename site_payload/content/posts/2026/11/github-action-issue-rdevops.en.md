@@ -4,8 +4,6 @@ date: 2026-11-16T03:20:50.587059+00:00
 draft: false
 description: "GitHub Actions jobs timing out, failing to connect, or runners stuck in running state? A senior DevOps breakdown of root causes, fix commands, self-hosted cost math, and when to migrate."
 summary: "GitHub Actions reliability isn't magic. Drawing from real r/devops and HN complaints, this breaks down three high-frequency failure classes - connection timeouts, shared runner throttling, and zombie self-hosted runners - with copy-paste CLI fixes, YAML hardening, and an honest cost table. Plus when it's rational to migrate off."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1794799250_5493.jpg"
   alt: "Cloud & DevOps Visualization"

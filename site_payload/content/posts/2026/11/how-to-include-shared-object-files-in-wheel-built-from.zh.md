@@ -4,8 +4,6 @@ date: 2026-11-18T04:48:49.417804+00:00
 draft: false
 description: "Poetry 构建 wheel 时 .so 共享库总是缺失？本文从症状、根因到 numbered CLI 修复步骤，讲透 include、packages、build.py 和 auditwheel repair 的完整链路。"
 summary: "Poetry 默认只打包 Python 包，C 扩展和 .so 依赖会被静默丢掉。本文给出从 pyproject.toml 配置到 auditwheel 修复的多平台解决方案，并解释为什么要用 build.py 而不是纯 declarative 配置。"
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1794977329_5759.jpg"
   alt: "Developer Tools 技术可视化"

@@ -4,8 +4,6 @@ date: 2026-11-24T07:12:00.831133+00:00
 draft: false
 description: "Same SQL query, same database: instant on IIS, 28s timeout in a K8S pod. Full breakdown of the MTU/MSS blackhole, driver defaults, and connection-string fixes that took our P99 from 28s to 380ms."
 summary: "Reading a single large record was instant on IIS and brutally slow inside a Kubernetes pod. The root cause wasn't SQL at all — it was a Pod overlay MTU blackhole combined with Microsoft.Data.SqlClient's changed defaults. Here's the exact troubleshooting sequence and config fixes."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1795504320_3916.jpg"
   alt: "Cloud & DevOps Visualization"

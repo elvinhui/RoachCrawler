@@ -4,8 +4,6 @@ date: 2026-09-20T01:48:28.147238+00:00
 draft: false
 description: "Learn how to deliberately corrupt an SQLite database file for disaster-recovery testing. Covers page-level byte flipping, WAL salt tampering, page type corruption, and .recover limits."
 summary: "Most people treat SQLite corruption as a disaster, but recovery and chaos engineers must manufacture it on purpose. This walks through the physical file format, five controllable corruption techniques with code, and the hard limits of .recover."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "https://image.pollinations.ai/prompt/High%20quality%20technology%20photography%20representing%20Developer%20Tools%20and%20developer_tools%2C%20tech%20data%20center%2C%208k%20resolution?width=1200&height=600&nologo=true&seed=6744"
   alt: "Developer Tools Visualization"

@@ -4,8 +4,6 @@ date: 2026-08-15T00:26:51.060941+00:00
 draft: false
 description: "Definitive guide to fixing the Terraform GCP provider error 'private key should be a PEM or plain PKSC1'. Covers GOOGLE_CREDENTIALS misuse, JSON escaping traps, ASN.1 parse failures, and Workload Identity Federation alternatives."
 summary: "After burning an entire afternoon on this error in production, I break down every known root cause of the Terraform GCP 'private key should be a PEM or plain PKSC1' error — from environment variable confusion to JSON escaping hell — with battle-tested fixes for each scenario."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1786753611_6640.jpg"
   alt: "Cloud & DevOps Visualization"

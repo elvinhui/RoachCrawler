@@ -4,8 +4,6 @@ date: 2026-10-17T01:42:52.409114+00:00
 draft: false
 description: "拆解 AWS EKS 与 Azure AKS 的成本结构与功能差异：EKS 每集群 $0.10/小时控制面费 vs AKS 免费层 + $0.10 SLA 费，附对比表、TCO 测算与选型建议。"
 summary: "EKS 的控制面按集群收费，AKS 的免费层看着香但 SLA 要额外掏钱。这篇文章把两家的计费模型、节点池成本、网络出流量和真实运维体验摊开对比，给出按场景选型的明确结论。"
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1792201372_3751.jpg"
   alt: "Cloud & DevOps 技术可视化"

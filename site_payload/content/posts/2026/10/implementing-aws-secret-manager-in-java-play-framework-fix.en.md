@@ -4,8 +4,6 @@ date: 2026-10-22T02:02:10.781785+00:00
 draft: false
 description: "Debug and fix AWS Secrets Manager integration in Java Play Framework: null secrets at startup, region resolution failures, missing caching, IAM and rotation pitfalls with real CLI commands."
 summary: "Play's ConfigLoader runs before AWS SDK credentials are ready, and SecretsManagerClient has zero built-in caching. Here's the root cause breakdown, the cached provider pattern that fixed our 3.2% startup failure rate, and the cost trade-offs nobody mentions."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1792634530_3534.jpg"
   alt: "Cloud & DevOps Visualization"

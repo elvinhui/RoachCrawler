@@ -3,8 +3,6 @@ title: "现代数据中心 (DCIM) 核心解密：机架密度、PDU 负载均衡
 date: 2026-06-30T15:00:00+08:00
 draft: true
 featured: true
-categories: ["Data Center"]
-tags: ["DCIM", "Power", "Cooling", "Hardware", "Infrastructure"]
 cover:
   image: "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop"
   alt: "带有液冷模块的高级服务器主板"

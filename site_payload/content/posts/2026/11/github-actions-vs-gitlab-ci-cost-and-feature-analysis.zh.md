@@ -4,8 +4,6 @@ date: 2026-11-09T03:09:08.767940+00:00
 draft: false
 description: "GitHub Actions 与 GitLab CI 的成本与功能实测对比：免费额度、自托管 Runner、Marketplace 生态、计费陷阱与安全事件，附选型决策表和内嵌 FAQ。"
 summary: "两套主流 CI/CD 我都真金白银跑过。GitHub Actions 生态无敌但计费像开盲盒，GitLab CI 可预测但自托管是个深坑。本文拆解计费模型、Runner 架构、真实账单和最近社区事故。"
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1794193748_9446.jpg"
   alt: "Cloud & DevOps 技术可视化"

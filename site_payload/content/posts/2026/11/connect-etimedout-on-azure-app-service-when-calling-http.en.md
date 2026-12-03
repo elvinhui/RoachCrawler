@@ -4,8 +4,6 @@ date: 2026-11-13T03:42:57.240462+00:00
 draft: false
 description: "Getting connect ETIMEDOUT on Azure App Service when calling external HTTP endpoints? The root cause is usually Node.js default maxSockets=Infinity exhausting outbound SNAT ports. Here's the full diagnosis and fix."
 summary: "Most teams blame the network or DNS when they see connect ETIMEDOUT on App Service. Nine times out of ten it's Node.js's default http.Agent with no socket cap, which floods the outbound SNAT port pool under load. This walks through symptoms, root cause, and a concrete maxSockets fix with verification."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1794541377_2460.jpg"
   alt: "Cloud & DevOps Visualization"

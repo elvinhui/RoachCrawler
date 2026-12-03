@@ -4,8 +4,6 @@ date: 2026-08-31T01:46:41.298185+00:00
 draft: false
 description: "The definitive Kubernetes Ingress NGINX setup tutorial for 2026. Covers Helm install, kubectl deploy, production performance tuning, security hardening, HA patterns, and whether Gateway API is worth migrating to."
 summary: "ingress-nginx entered maintenance mode in 2026, but it's still the de facto standard for Kubernetes ingress. This tutorial shares battle-tested Helm deployment configs, the exact tuning parameters that cut our P99 latency from 2.1s to 380ms, and an honest comparison with Gateway API alternatives."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1788140801_5956.jpg"
   alt: "Cloud & DevOps Visualization"

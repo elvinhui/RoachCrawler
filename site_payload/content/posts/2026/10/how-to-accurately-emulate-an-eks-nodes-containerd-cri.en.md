@@ -4,8 +4,6 @@ date: 2026-10-23T02:06:32.334696+00:00
 draft: false
 description: "Step-by-step guide to emulating an AWS EKS node's containerd CRI runtime locally, with a full config.toml example, cgroup v2 alignment, registry mirror setup, and a best-practices comparison table."
 summary: "Since EKS moved to containerd, spinning up Docker locally no longer mimics a worker node. This breaks down the exact CRI config EKS ships — systemd cgroup driver, pause image, overlayfs snapshotter — and shows how to align it on a laptop VM for cheap, high-fidelity POCs."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1792721192_4493.jpg"
   alt: "Developer Tools Visualization"

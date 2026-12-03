@@ -4,8 +4,6 @@ date: 2026-09-05T01:31:47.485860+00:00
 draft: false
 description: "深入拆解从零重写 Redis、Git 和数据库的学习方法论。分析 Ship That Code 等 80+ 门硬核课程的价值、学习路径与真实成本，帮你判断这条路是否值得走。"
 summary: "从零重写基础设施软件是提升工程能力的最陡峭学习曲线之一。本文结合社区反馈，拆解 Redis、Git 与数据库重写的核心难点、学习顺序与预期收益。"
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1788571907_8129.jpg"
   alt: "Developer Tools 技术可视化"

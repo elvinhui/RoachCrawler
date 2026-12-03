@@ -4,8 +4,6 @@ date: 2026-10-16T01:48:51.199421+00:00
 draft: false
 description: "Redis 内存碎片率（mem_fragmentation_ratio）过高导致 OOM 却内存明明够用？本文用真实 CLI 命令、jemalloc 原理和 activedefrag 配置，手把手教你定位并修复 Redis 内存碎片问题。"
 summary: "Redis 碎片率高不等于内存泄漏——很多团队一看到 used_memory_rss 虚高就重启，结果治标不治本。这篇文章拆解 jemalloc 的 arena 机制，给出 activedefrag 的完整调参流程，并说清楚什么时候该重启、什么时候该换架构。"
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1792115331_2202.jpg"
   alt: "Developer Tools 技术可视化"

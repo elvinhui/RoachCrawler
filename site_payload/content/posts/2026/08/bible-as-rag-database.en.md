@@ -4,8 +4,6 @@ date: 2026-08-27T05:13:24.325773+00:00
 draft: false
 description: "A senior engineer's deep dive into indexing the Bible as a RAG database — from text chunking and embedding model selection to pgvector HNSW tuning and hybrid retrieval, with real benchmarks and hard-won lessons."
 summary: "This article breaks down the full pipeline for turning the World English Bible into a semantic search database — chunking, embeddings, pgvector storage, and hybrid retrieval — while honestly addressing why pure vector search fails on biblical text and what to do about it."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1787807604_4889.jpg"
   alt: "Developer Tools Visualization"

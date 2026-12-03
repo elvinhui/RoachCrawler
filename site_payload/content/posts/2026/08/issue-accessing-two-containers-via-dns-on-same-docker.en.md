@@ -4,8 +4,6 @@ date: 2026-08-05T01:15:16.785171+00:00
 draft: false
 description: "Deep dive into Docker DNS resolution failures between containers on the same host. Covers bridge network config, container name resolution, hidden pitfalls like network_mode host, and complete troubleshooting steps."
 summary: "Two containers on the same Docker host can't reach each other by name? This guide walks through Docker's built-in DNS mechanics, the three most common failure points (custom network, container naming, port mapping), and gives you production-ready fixes with real CLI examples."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "https://image.pollinations.ai/prompt/High%20quality%20technology%20photography%20representing%20Cloud%20%26%20DevOps%20and%20cloud_devops%2C%20tech%20data%20center%2C%208k%20resolution?width=1200&height=600&nologo=true&seed=4609"
   alt: "Cloud & DevOps Visualization"

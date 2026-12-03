@@ -4,8 +4,6 @@ date: 2026-07-28T01:13:46.763261+00:00
 draft: false
 description: "An in-depth technical analysis of LMDB 1.0 architecture, real-world performance benchmarks, configuration best practices, and community sentiment from Hacker News and Reddit."
 summary: "LMDB 1.0 ships with rock-solid ACID transactions and blistering read performance. This article breaks down the B+tree + mmap architecture, compares it against RocksDB and SQLite with real benchmarks, and shares hard-won lessons from production deployment."
-categories: ["Developer Tools"]
-tags: ["LMDB", "Memory-Mapped Database", "Key-Value Store", "Embedded Database", "Performance", "Database Architecture"]
 cover:
   image: "/images/cover_1785201226_5971.jpg"
   alt: "LMDB 1.0 Architecture Diagram"

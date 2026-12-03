@@ -4,8 +4,6 @@ date: 2026-12-01T12:27:29.326591+00:00
 draft: false
 description: "2026 Docker multi-stage build optimization guide: BuildKit cache mounts, distroless vs scratch trade-offs, cross-stage COPY pitfalls, and real benchmark data (image size, build time, CVE counts) with copy-paste Dockerfiles."
 summary: "Multi-stage builds aren't just stacking two FROM lines. This breaks down BuildKit cache mounts, layer-cache invalidation order, distroless vs scratch trade-offs, and the invisible pitfalls that make your builds 10x slower — all with measured numbers."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "https://image.pollinations.ai/prompt/High%20quality%20technology%20photography%20representing%20Developer%20Tools%20and%20developer_tools%2C%20tech%20data%20center%2C%208k%20resolution?width=1200&height=600&nologo=true&seed=1684"
   alt: "Developer Tools Visualization"

@@ -4,8 +4,6 @@ date: 2026-08-02T01:22:44.185638+00:00
 draft: false
 description: "Microsoft's July 2026 Patch Tuesday fixed a record 570 vulnerabilities including 3 zero-days, 2 actively exploited in ADFS. Deep dive into AI-assisted vulnerability discovery, critical RCEs, and how to build a risk-based patch management strategy."
 summary: "Microsoft dropped a record 570 patches in July 2026 — nearly triple last month's count. With 59 Critical flaws, 3 zero-days, and 2 exploited ADFS bugs, this patch cycle signals the end of traditional monthly patching. Here's what security teams need to know and do."
-categories: ["Cybersecurity"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1785633764_4952.jpg"
   alt: "Cybersecurity Visualization"

@@ -4,8 +4,6 @@ date: 2026-09-21T01:49:35.071118+00:00
 draft: false
 description: "A technical breakdown of why the EUDI digital identity wallet's device attestation layer hard-depends on Google Play Integrity and Apple App Attest, with real integration code and cost analysis."
 summary: "The EU's digital ID wallet claims to deliver digital sovereignty, but its ARF reference framework roots device trust in Google Play Integrity and Apple App Attest. I traced the trust chain, tested the integration, and the results aren't pretty."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1789955375_3750.jpg"
   alt: "Developer Tools Visualization"

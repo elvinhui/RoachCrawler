@@ -4,8 +4,6 @@ date: 2026-10-29T03:00:14.687270+00:00
 draft: false
 description: "GitFut 把 GitHub 用户名变成 FIFA 世界杯球星卡，评分 0-99 全靠 commits、stars、语言分布和 followers 真实计算。本文拆解评分管道、GraphQL 拉数、缓存与限流坑，附可复用代码与最佳实践表。"
 summary: "GitFut 用一个 GitHub 用户名就能生成 FIFA 终极球队风格的球星卡，总分 99 分制，评分不是随机的，而是从 commits、stars、主力语言、followers 这些真实指标加权算出来的。这篇文章从工程师视角拆它的数据管道、评分公式和反爬限流策略，并给出自己复刻一套的完整步骤。"
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1793242814_4877.jpg"
   alt: "Developer Tools 技术可视化"

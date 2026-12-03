@@ -4,8 +4,6 @@ date: 2026-10-24T02:05:09.986936+00:00
 draft: false
 description: "mongoengine 搭配 mongomock 做单元测试时数据老是残留、清库失效？拆解 drop_database 与 delete_many 的执行顺序陷阱，给出可落地的 fixture 清库配置、pymongo 版本降级与隔离方案。"
 summary: "mongomock 清库失败的根因不在 mongomock 本身，而在 mongoengine 内部 drop_database 与 delete_collection 的调用顺序——先删库再删集合，导致集合被重新创建并残留数据。本文给出三层修复：fixture 层显式清库、版本层锁定 pymongo、架构层隔离测试实例。"
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1792807509_9098.jpg"
   alt: "Developer Tools 技术可视化"

@@ -4,8 +4,6 @@ date: 2026-08-18T00:26:54.913244+00:00
 draft: false
 description: "How British Columbia's move to year-round Pacific Daylight Time (UTC-7) silently corrupts Postgres timestamp queries, tzdata updates, and America/Vancouver offset lookups — with migration scripts and monitoring fixes."
 summary: "British Columbia's permanent PDT switch breaks Postgres timezone assumptions. I break down how tzdata updates alter historical timestamp interpretation, why timestamptz is your only safe bet, and how to detect the offset drift before it hits prod."
-categories: ["Developer Tools"]
-tags: ["Postgres", "Time Zone", "BC", "Database"]
 cover:
   image: "/images/cover_1787012814_8136.jpg"
   alt: "Postgres Time Zone Migration Visualization"

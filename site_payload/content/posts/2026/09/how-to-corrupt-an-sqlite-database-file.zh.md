@@ -4,8 +4,6 @@ date: 2026-09-20T01:48:28.147238+00:00
 draft: false
 description: "深入剖析 SQLite 数据库文件的物理结构，手把手教你如何故意损坏 db 文件用于容灾测试，附带 WAL 头劫持、字节翻转、页校验和破坏的完整代码示例与恢复方案。"
 summary: "大多数人把 SQLite 损坏当成灾难，但做容灾测试、崩溃恢复、备份校验的工程师必须学会主动制造损坏。本文从 SQLite 文件格式底层讲起，给出多种可复现的损坏手法、真实代码、以及 .recover 恢复的边界条件。"
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "https://image.pollinations.ai/prompt/High%20quality%20technology%20photography%20representing%20Developer%20Tools%20and%20developer_tools%2C%20tech%20data%20center%2C%208k%20resolution?width=1200&height=600&nologo=true&seed=6744"
   alt: "Developer Tools 技术可视化"

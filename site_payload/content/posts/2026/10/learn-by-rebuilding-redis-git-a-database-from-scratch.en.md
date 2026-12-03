@@ -4,8 +4,6 @@ date: 2026-10-27T02:32:12.702301+00:00
 draft: false
 description: "A hands-on walkthrough of implementing a RESP-compatible Redis, a content-addressed Git, and an LSM database with WAL in Go/Python — with real benchmarks, fsync pitfalls, and production war stories."
 summary: "Rebuilding Redis, Git, and a small database from scratch isn't about shipping wheels — it's about forcing protocols, object models, and crash recovery into muscle memory. Here are working code skeletons, real benchmark numbers, and the exact places where my three-node setup fell over."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1793068332_9783.jpg"
   alt: "Developer Tools Visualization"

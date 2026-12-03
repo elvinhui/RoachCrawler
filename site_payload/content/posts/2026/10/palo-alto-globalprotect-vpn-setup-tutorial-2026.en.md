@@ -4,8 +4,6 @@ date: 2026-10-28T02:41:20.179500+00:00
 draft: false
 description: "Hands-on Palo Alto GlobalProtect VPN setup tutorial for 2026: Portal and Gateway config, SSL/TLS certificate chain, split tunnel routing, CLI troubleshooting, and CVE-2026-0257 MFA bypass hardening."
 summary: "GlobalProtect's real difficulty lives in the auth chain, certificate trust, and route injection — not the GUI. This walks through the exact production config, then nails down the 2026 hardening checklist around CVE-2026-0257, the cookie-verification flaw ransomware crews have been exploiting since June."
-categories: ["Cybersecurity"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1793155280_8714.jpg"
   alt: "Cybersecurity Visualization"

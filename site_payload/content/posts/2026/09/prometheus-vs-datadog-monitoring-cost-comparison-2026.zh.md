@@ -4,8 +4,6 @@ date: 2026-09-28T02:05:20.098638+00:00
 draft: false
 description: "Prometheus vs Datadog 2026 监控成本对比实战：拆解自定义指标计费陷阱、高基数 cardinality 账单爆炸、Prometheus 自建 TCO 与 Datadog 按量付费的真实分界线。"
 summary: "Datadog 的账单不是按主机数涨的，是按自定义指标和日志摄入量指数级爆炸的。Prometheus 自建看起来免费，但人力成本和高基数存储会让你在 50 个节点之后开始怀疑人生。这篇文章用真实账单数字、架构图和踩坑记录，讲清楚 2026 年到底该怎么选。"
-categories: ["SRE & Observability"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1790561120_7356.jpg"
   alt: "SRE & Observability 技术可视化"

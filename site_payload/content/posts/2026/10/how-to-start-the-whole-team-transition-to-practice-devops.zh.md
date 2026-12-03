@@ -4,8 +4,6 @@ date: 2026-10-01T02:35:29.925638+00:00
 draft: false
 description: "从手动 AWS 控制台和 Jenkins 混搭的泥潭里往外爬：一份让整个团队而非单个 DevOps 工程师完成转型的实战路线图，含 IaC 配置、CI/CD 流水线代码、指标对比表与踩坑记录。"
 summary: "DevOps 不是招一个工程师就能解决的事，它是整个团队工作方式的迁移。这篇文章给出一条可执行的转型路径：先找起点、再小范围试点、用 IaC 和流水线把手工操作固化下来，最后用 DORA 指标量化进度。附 Terraform、GitHub Actions、Mermaid 架构图与最佳实践对照表。"
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1790822129_6997.jpg"
   alt: "Cloud & DevOps 技术可视化"

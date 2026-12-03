@@ -4,8 +4,6 @@ date: 2026-11-10T04:51:41.769414+00:00
 draft: false
 description: "A hardcore breakdown of how memory safety CVEs differ between Rust and C/C++: how the borrow checker kills UAF and buffer overflows at compile time, why C++26 Contracts got rejected, plus real code, CI configs, and a best-practices table."
 summary: "Memory safety CVEs aren't magic—they're a direct byproduct of compiler-enforced semantics. Rust's ownership and borrow checker stop UAF, double-free, and buffer overflows at compile time; C/C++ dump that responsibility on the developer. Here's the real code, CVE taxonomy, and community sentiment that explain why the two languages produce completely different vulnerability shapes."
-categories: ["Cybersecurity"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1794286301_8951.jpg"
   alt: "Cybersecurity Visualization"

@@ -4,8 +4,6 @@ date: 2026-07-21T01:16:19.085858+00:00
 draft: false
 description: "Senior SRE shares hard-won lessons on Kubernetes Deployment Revision mechanics, revisionHistoryLimit tuning, rollout commands, and a printable reference cheat sheet"
 summary: "Based on a real production incident, this article breaks down how K8s Revision works, how to avoid common pitfalls with revisionHistoryLimit and rollback, and provides a concise reference guide the community has been asking for"
-categories: ["Cloud & DevOps"]
-tags: ["Kubernetes", "Deployment", "Revision", "Rollback", "DevOps"]
 cover:
   image: "/images/cover_1784596579_9529.jpg"
   alt: "Kubernetes Revision Architecture Diagram"

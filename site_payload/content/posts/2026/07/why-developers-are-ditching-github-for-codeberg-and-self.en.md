@@ -4,8 +4,6 @@ date: 2026-07-30T01:09:47.036080+00:00
 draft: false
 description: "Microsoft acquisition backlash, Copilot training controversies, and reliability issues driving developers to Codeberg and self-hosted Gitea/Forgejo. Full migration guide with config examples."
 summary: "A deep dive into the technical and ethical reasons behind the growing developer exodus from GitHub, with step-by-step migration guides to Codeberg and self-hosted alternatives, including CI/CD migration, performance benchmarks, and operational trade-offs."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1785373787_7796.jpg"
   alt: "Developer Tools Visualization"

@@ -4,8 +4,6 @@ date: 2026-08-20T00:26:50.779250+00:00
 draft: false
 description: "Kimi K2.7 Code is now generally available in GitHub Copilot as the first open-weight selectable model. This deep dive covers admin policy enablement, architecture differences, token cost comparison, and real community feedback from Reddit and Hacker News."
 summary: "Kimi K2.7 Code has landed in GitHub Copilot as the first open-weight model option, but it's off by default for Business and Enterprise. This article walks through admin policy configuration, the model routing architecture, real-world cost implications, and what developers are actually saying on Reddit and Hacker News."
-categories: ["Developer Tools"]
-tags: ["Kimi K2.7", "GitHub Copilot", "Open Weight Model", "AI Coding", "Moonshot AI", "Copilot Business"]
 cover:
   image: "/images/cover_1787185610_6888.jpg"
   alt: "Kimi K2.7 Code GitHub Copilot Integration Architecture"

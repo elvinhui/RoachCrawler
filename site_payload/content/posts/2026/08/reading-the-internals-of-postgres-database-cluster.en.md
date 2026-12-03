@@ -4,8 +4,6 @@ date: 2026-08-07T01:56:02.866291+00:00
 draft: false
 description: "A deep dive into PostgreSQL internals: how $PGDATA organizes database clusters, how databases map to base/ subdirectories by OID, and how table relfilenodes map to physical files."
 summary: "We tear into Postgres' physical storage layer — from $PGDATA layout to per-database OID directories, to table relfilenode files and tablespaces. Plus the mistakes that bite everyone."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1786067762_6425.jpg"
   alt: "Developer Tools Visualization"

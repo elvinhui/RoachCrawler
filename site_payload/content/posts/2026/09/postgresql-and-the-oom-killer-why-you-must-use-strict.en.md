@@ -4,8 +4,6 @@ date: 2026-09-10T01:37:16.024150+00:00
 draft: false
 description: "A hardcore deep-dive into why Linux OOM Killer murders PostgreSQL backends, and a step-by-step guide to vm.overcommit_memory=2, cgroup isolation, and work_mem tuning to stop the midnight pager."
 summary: "PostgreSQL doesn't leak memory, yet it keeps getting OOM-killed — because Linux's default heuristic overcommit lets commit balloon past CommitLimit until the kernel panics and starts shooting. Here's the real config, the kernel formulas, and the cgroup isolation that fixes it for good."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1789004236_6872.jpg"
   alt: "Developer Tools Visualization"

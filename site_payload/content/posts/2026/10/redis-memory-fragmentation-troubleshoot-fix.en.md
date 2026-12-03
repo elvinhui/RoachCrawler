@@ -4,8 +4,6 @@ date: 2026-10-16T01:48:51.199421+00:00
 draft: false
 description: "Redis memory fragmentation driving your mem_fragmentation_ratio past 1.8 and triggering OOM while the box looks half empty? Here is the real jemalloc fix with CLI commands and activedefrag tuning."
 summary: "A high mem_fragmentation_ratio is not a memory leak — most teams restart Redis and the problem returns within days. This guide breaks down jemalloc arenas, shows you how to diagnose allocator-level fragmentation, and gives you the exact activedefrag config that won't wreck your P99."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1792115331_2202.jpg"
   alt: "Developer Tools Visualization"

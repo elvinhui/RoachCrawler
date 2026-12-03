@@ -4,8 +4,6 @@ date: 2026-10-30T03:04:57.196847+00:00
 draft: false
 description: "A hands-on tour of Postgres internals: database cluster directory layout, base/ and pg_wal, heap table pages and tuple headers, with pg_relation_filepath and pageinspect examples plus a tuning checklist."
 summary: "A Postgres database cluster is not a cluster — it is one $PGDATA directory. This walkthrough traces a table from pg_class down to an 8KB page and a single tuple header, using real pg_relation_filepath and pageinspect output."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1793329497_6257.jpg"
   alt: "Developer Tools Visualization"

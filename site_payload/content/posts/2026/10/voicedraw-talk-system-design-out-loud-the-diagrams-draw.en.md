@@ -4,8 +4,6 @@ date: 2026-10-26T01:54:00.826422+00:00
 draft: false
 description: "Build a VoiceDraw-style pipeline end to end: streaming Whisper ASR, JSON-Schema-locked LLM extraction, ELK layout with anti-jitter fingerprinting, real configs, cost math, and security boundaries."
 summary: "Voice-driven diagramming sounds trivial until ASR jitter reflows the whole canvas on every word. This is the three-state architecture we converged on after two months of pain, with copy-pasteable configs and the anti-jitter tricks that actually work."
-categories: ["Cybersecurity"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1792979640_1979.jpg"
   alt: "Cybersecurity Visualization"

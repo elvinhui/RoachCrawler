@@ -4,8 +4,6 @@ date: 2026-11-02T02:52:49.472849+00:00
 draft: false
 description: "Double-knotting gym shorts is a structural failure, not a habit. A tension-analysis breakdown of the adjustable single-loop drawstring knot, with step-by-step mechanics, a comparison table, and real failure-mode triage."
 summary: "Drawstring knots are a tension-transfer and friction-lock problem, not a lifestyle hack. I tested five common knots across five pairs of shorts and the adjustable single-loop won on holding force, adjustability, and reversibility simultaneously — while the ubiquitous double-knot finished dead last on one-handed untying."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1793587969_5175.jpg"
   alt: "Cloud & DevOps Visualization"

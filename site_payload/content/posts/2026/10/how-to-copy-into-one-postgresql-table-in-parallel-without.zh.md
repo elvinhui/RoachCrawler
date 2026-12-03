@@ -4,8 +4,6 @@ date: 2026-10-19T01:56:29.932216+00:00
 draft: false
 description: "深入拆解 PostgreSQL 并行 COPY 到同一张表时的锁竞争根因，给出 TimescaleDB 超表批量导入的可落地修复方案、CLI 命令与配置片段。"
 summary: "并行 COPY 到同一张表卡住的真凶不是 COPY 本身，而是表级锁、索引维护和 WAL 写入的叠加。本文从锁模型讲起，给出分区落地表、无锁索引、session_replication_role 等实操路径。"
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1792374989_3018.jpg"
   alt: "Developer Tools 技术可视化"

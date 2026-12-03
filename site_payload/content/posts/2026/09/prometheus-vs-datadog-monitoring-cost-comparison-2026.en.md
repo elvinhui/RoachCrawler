@@ -4,8 +4,6 @@ date: 2026-09-28T02:05:20.098638+00:00
 draft: false
 description: "Prometheus vs Datadog cost comparison 2026: break down custom metric billing traps, high-cardinality bill explosions, self-hosted TCO, and where the real crossover point sits."
 summary: "Datadog bills don't scale with node count, they explode with custom metrics and log ingestion. Prometheus looks free until you factor in SRE hours and high-cardinality memory blowups. Here's the real 2026 decision framework with actual dollar figures."
-categories: ["SRE & Observability"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1790561120_7356.jpg"
   alt: "SRE & Observability Visualization"

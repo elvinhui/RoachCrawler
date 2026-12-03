@@ -3,8 +3,6 @@ title: "Securing the Pipeline: Implementing SLSA in GitHub Actions and ArgoCD"
 date: 2026-06-30T16:00:00+08:00
 draft: true
 featured: true
-categories: ["Cybersecurity"]
-tags: ["DevSecOps", "CI/CD", "Security", "GitHub Actions", "ArgoCD", "SLSA"]
 cover:
   image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=1200&auto=format&fit=crop"
   alt: "Cybersecurity code matrix with glowing locks"

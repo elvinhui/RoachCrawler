@@ -4,8 +4,6 @@ date: 2026-11-11T03:16:21.148746+00:00
 draft: false
 description: "公开 GitHub Issue 如何诱导 Agentic Workflow 泄露私有仓库内容？本文拆解 Clinejection 类攻击的根因、提供可复现的排查步骤、CLI 加固命令与权限最小化配置模板，附完整故障树与 FAQ。"
 summary: "公开 Issue 一旦被 Agent 当作指令执行，配合私有仓库读权限和公开回写通道，就能把私有代码搬出去。这篇把症状、根因、逐条排查命令和加固配置全写清楚，顺手吐槽一下当前 agentic 工作流普遍存在的信任边界缺失。"
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1794366981_5879.jpg"
   alt: "GitHub Agentic Workflow 安全可视化"

@@ -4,8 +4,6 @@ date: 2026-09-08T01:33:49.616059+00:00
 draft: false
 description: "I spent six months rebuilding Redis, Git, and a B+tree database from zero. This deep-dive covers event loops, progressive rehashing, Git's DAG model, WAL crash recovery, and real benchmark numbers you won't find in tutorials."
 summary: "I rebuilt Redis, Git, and a B+tree database from scratch over six months. This article shares the architectural decisions, brutal failure modes, and benchmark data that no tutorial will show you — plus a practical learning path if you want to do the same."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1788831229_3359.jpg"
   alt: "Developer Tools Visualization"

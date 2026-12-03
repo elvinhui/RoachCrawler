@@ -4,8 +4,6 @@ date: 2026-07-31T01:22:34.379839+00:00
 draft: false
 description: "GitHub Actions vs GitLab CI migration guide — full feature matrix, YAML syntax comparison, security supply chain analysis, cost breakdown, and community sentiment from Reddit and HN."
 summary: "Deep-dive comparison between GitHub Actions and GitLab CI/CD covering architecture differences, event-driven vs integrated platform, migration tooling, security concerns, and real-world team experiences."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis", "CI/CD", "GitHub Actions", "GitLab CI", "Migration"]
 cover:
   image: "/images/cover_1785460954_8437.jpg"
   alt: "Cloud & DevOps Visualization"

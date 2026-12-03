@@ -4,8 +4,6 @@ date: 2026-07-18T01:11:18.841327+00:00
 draft: false
 description: "DNSGlobe 是 Rust 写的终端 TUI 工具，并行查询全球 34 个公共 DNS 解析器，在地图上实时展示传播状态。本文深度解析原理、配置、避坑指南，附社区真实反馈。"
 summary: "DNSGlobe 用 Rust 和 Ratatui 构建，能在终端里画世界地图，实时追踪 DNS 记录在 34 个节点上的传播情况。本文详解架构、安装、实战用法，以及社区对“DNS 传播”这个概念的激烈争论。"
-categories: ["Networking"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1784337078_7356.jpg"
   alt: "Networking 技术可视化"

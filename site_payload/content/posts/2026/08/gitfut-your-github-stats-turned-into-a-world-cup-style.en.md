@@ -4,8 +4,6 @@ date: 2026-08-03T01:22:52.180561+00:00
 draft: false
 description: "A deep technical teardown of GitFut — how it turns GitHub profiles into FIFA Ultimate Team-style player cards using GitHub GraphQL API, six-signal percentile scoring, and a 99-point rating cap. Includes code, caching strategy, and deployment insights."
 summary: "GitFut transforms GitHub profiles into FIFA-style player cards using six signals pulled from GitHub's GraphQL API. This post breaks down the percentile-based scoring algorithm, the log-transform approach for handling power-law distributions, rate limiting pitfalls, and why the 99-point cap makes sense."
-categories: ["Developer Tools"]
-tags: ["GitHub API", "GraphQL", "Developer Tools", "Tech"]
 cover:
   image: "/images/cover_1785720172_9607.jpg"
   alt: "Developer Tools Visualization"

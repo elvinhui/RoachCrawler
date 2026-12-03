@@ -4,8 +4,6 @@ date: 2026-08-06T01:12:36.036754+00:00
 draft: false
 description: "pgrust rewrites PostgreSQL in Rust and passes all 46,066 official regression tests. This deep dive analyzes the architecture, the three dead ends, the 300x speedup controversy, and why it still can't replace Postgres in production."
 summary: "pgrust passes 100% of Postgres' 46,066 regression tests using a pure Rust implementation. We dissect the architecture, the benchmark controversies, and the hard truths about production readiness."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1785978756_2274.jpg"
   alt: "Developer Tools Visualization"

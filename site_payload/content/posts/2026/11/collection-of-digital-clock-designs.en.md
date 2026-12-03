@@ -4,8 +4,6 @@ date: 2026-11-20T04:30:18.032244+00:00
 draft: false
 description: "A deep dive into the engineering behind an open-source digital clock design collection: Canvas render pipelines, NTP drift correction, rAF throttling, and accessible large-digit clocks, with runnable code and a best-practices table."
 summary: "Digital clocks look trivial until timezone drift, refresh jitter, and font rendering differences bite you. This breaks down the design patterns, rendering architecture, and performance trade-offs of a clock collection, with code you can copy."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1795149018_3735.jpg"
   alt: "Developer Tools Visualization"

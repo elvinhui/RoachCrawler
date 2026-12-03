@@ -4,8 +4,6 @@ date: 2026-09-29T02:51:32.808448+00:00
 draft: false
 description: "Databricks Runtime 6.1 throwing 'no database named global_temp' at startup? Here's the real root cause behind the metastore init failure, plus step-by-step CLI and Spark config fixes."
 summary: "The global_temp error is almost never about a missing database — it's Spark's SessionCatalog failing to reach the Hive metastore and wrapping the real exception. This guide walks through symptom triage, root cause analysis, and copy-pasteable fixes for DBR 6.1."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1790650292_8044.jpg"
   alt: "Cloud & DevOps Visualization"

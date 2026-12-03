@@ -4,8 +4,6 @@ date: 2026-07-20T01:19:09.029815+00:00
 draft: false
 description: "An in-depth technical analysis of Lilith Duncan's GodotCon 2026 talk on real-time version control for Godot. Covers Backstitch architecture, Operational Transform for scene trees, deployment configs, and team collaboration best practices."
 summary: "Lilith Duncan's GodotCon 2026 talk dropped a bombshell: Git's line-based diff model is fundamentally broken for Godot's scene tree architecture. She introduced Backstitch—a real-time version control system built from the ground up for Godot. This article dissects the architecture, the OT engine, deployment gotchas, and why the community is both excited and skeptical."
-categories: ["Developer Tools"]
-tags: ["Godot", "Version Control", "Backstitch", "Real-Time", "Game Development", "Git", "GodotCon 2026", "Lilith Duncan", "Operational Transform"]
 cover:
   image: "/images/cover_1784510349_3808.jpg"
   alt: "Backstitch Real-Time Version Control Architecture Visualization"

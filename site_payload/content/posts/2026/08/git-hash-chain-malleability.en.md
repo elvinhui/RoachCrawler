@@ -4,8 +4,6 @@ date: 2026-08-16T00:28:04.132247+00:00
 draft: false
 description: "Deep dive into Git Hash Chain Malleability: how attackers forge valid signatures on commit hashes, break dependency pinning in Nixpkgs, Go modules, and GitHub Actions—with reproduction steps and defensive strategies."
 summary: "Git's hash chain isn't as immutable as you think. Through malleable commit signatures, anyone can create a differently-hashed commit that passes signature verification. This breaks dependency pinning across Nixpkgs, Go modules, and GitHub Actions. Here's how it works and what to do about it."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1786840084_8813.jpg"
   alt: "Developer Tools Visualization"

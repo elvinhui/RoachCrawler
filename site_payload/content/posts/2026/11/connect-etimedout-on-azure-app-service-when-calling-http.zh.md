@@ -4,8 +4,6 @@ date: 2026-11-13T03:42:57.240462+00:00
 draft: false
 description: "Azure App Service 调用外部 HTTP 接口报 connect ETIMEDOUT？根因往往是 Node.js 默认 maxSockets=Infinity 导致出站 SNAT 端口耗尽。本文给出诊断命令、http.Agent 配置与完整修复步骤。"
 summary: "很多团队在 App Service 上遇到 connect ETIMEDOUT，第一反应是网络或 DNS 问题，其实九成是 Node.js 默认 http.Agent 不限制 socket 数量，高并发下把出站 SNAT 端口打光。本文从症状、根因讲到可落地的 maxSockets 配置与压测验证。"
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1794541377_2460.jpg"
   alt: "Cloud & DevOps 技术可视化"

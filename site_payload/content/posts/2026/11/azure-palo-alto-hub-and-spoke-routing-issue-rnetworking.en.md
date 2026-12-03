@@ -4,8 +4,6 @@ date: 2026-11-05T03:50:26.526456+00:00
 draft: false
 description: "Full troubleshooting guide for Palo Alto NVA routing failures in Azure hub-and-spoke: spoke-to-spoke traffic bypassing the firewall, UDR black holes, and peering route propagation traps, with az CLI fixes and config snippets."
 summary: "The most common hub-and-spoke failure isn't a broken firewall, it's traffic that never reaches it. This breaks down three root causes behind spoke-to-spoke routing failures with Palo Alto VM-Series as an NVA, plus a copy-paste az CLI diagnostic chain and a seven-step fix."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1793850626_9199.jpg"
   alt: "Cloud & DevOps Visualization"

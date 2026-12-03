@@ -4,8 +4,6 @@ date: 2026-09-25T02:02:22.610664+00:00
 draft: false
 description: "深入拆解 PostgreSQL ts_rank 计算失真的根因：默认忽略文档长度、字段权重 A/B/C/D 未生效、normalization 参数选错。附带可复制的诊断 SQL 与修复配置。"
 summary: "ts_rank 默认不按文档长度归一化，导致长文档里命中 5 个词的排名和短文档一样，这是社区吐槽最多的坑。本文用真实生产案例讲清 ts_rank 的权重、归一化位掩码和 ts_rank_cd 的差异，给出可直接复制的诊断与修复步骤。"
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "https://image.pollinations.ai/prompt/High%20quality%20technology%20photography%20representing%20Developer%20Tools%20and%20developer_tools%2C%20tech%20data%20center%2C%208k%20resolution?width=1200&height=600&nologo=true&seed=2693"
   alt: "Developer Tools 技术可视化"

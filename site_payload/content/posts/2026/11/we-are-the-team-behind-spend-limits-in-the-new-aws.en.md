@@ -4,8 +4,6 @@ date: 2026-11-08T02:50:10.145103+00:00
 draft: false
 description: "A deep dive into AWS's new project-level monthly spend limits: how the hard circuit breaker works under the hood, CLI and IaC config examples, comparison with Cost Budgets, and how to stop AI agents from burning your budget."
 summary: "AWS shipped real project-level hard spend caps on September 16th, starting at $20, that pause a project instead of just emailing you. Here's what a senior engineer actually needs to know — the mechanics, the configs, and the sharp edges that will still let your bill explode."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1794106210_8382.jpg"
   alt: "Cloud & DevOps Visualization"

@@ -4,8 +4,6 @@ date: 2026-09-12T01:42:52.659075+00:00
 draft: false
 description: "A hardcore 2026 Redis caching best practices guide: cache-aside vs write-through, TTL jitter, Redis 8.x eviction tuning, two-tier local+Redis caching, with real latency benchmarks and configs."
 summary: "Anyone can use Redis as a cache. Keeping P99 down and costs under control is the hard part. This breaks down cache pattern selection, real TTL and eviction parameters, the invalidation problem in two-tier caching, and the mistakes we made in prod."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1789177372_8124.jpg"
   alt: "Developer Tools Visualization"

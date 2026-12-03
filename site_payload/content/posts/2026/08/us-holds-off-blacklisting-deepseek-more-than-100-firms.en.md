@@ -4,8 +4,6 @@ date: 2026-08-17T00:26:37.059245+00:00
 draft: false
 description: "Deep dive into why the US delayed adding DeepSeek, CXMT, and 100+ Chinese companies to the Entity List—analyzing the End-User Review Committee process, AI chip supply chain exposure, and actionable compliance strategies for enterprises."
 summary: "The US interagency End-User Review Committee voted to delay blacklisting DeepSeek, CXMT, and 100+ other Chinese firms despite concluding they pose national security risks. This article breaks down the ERC decision mechanism, maps the affected supply chain, and provides a practical compliance framework for companies operating in this gray zone."
-categories: ["Cybersecurity"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1786926397_8836.jpg"
   alt: "Cybersecurity Visualization"

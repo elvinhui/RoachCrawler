@@ -4,8 +4,6 @@ date: 2026-08-30T01:51:36.734456+00:00
 draft: false
 description: "Deep dive into the AMD Ryzen Master auto-updater privilege escalation bug: researcher Paul LaRosa waited 124 days for a fix, then AMD retroactively changed disclosure rules to deny his $10,000 bounty. Full technical breakdown and industry implications."
 summary: "AMD patched a critical Ryzen Master privilege escalation vulnerability after 124 days, then retroactively modified its bug bounty rules to deny researcher Paul LaRosa the $10,000 payout. This post breaks down the vulnerability class, the disclosure timeline, and what security researchers can learn from the failure."
-categories: ["Cybersecurity"]
-tags: ["AMD", "Bug Bounty", "Security Research", "Responsible Disclosure"]
 cover:
   image: "/images/cover_1788054696_8491.jpg"
   alt: "Cybersecurity Visualization"

@@ -4,8 +4,6 @@ date: 2026-07-20T16:03:28.333266+00:00
 draft: false
 description: "Deep-dive into Kubernetes multi-cluster routing: compare Submariner vs Cilium Cluster Mesh vs Istio Multi-Primary with real configs, performance benchmarks, and production pitfalls"
 summary: "A battle-tested guide to routing traffic between Kubernetes clusters. Covers VPC peering, CIDR conflict resolution, Submariner deployment, Cilium Cluster Mesh eBPF networking, and Istio multi-primary service mesh — with real metrics and community insights from r/kubernetes."
-categories: ["Cloud & DevOps"]
-tags: ["Kubernetes", "Multi-Cluster", "Networking", "Cilium", "Submariner", "Istio", "eBPF"]
 cover:
   image: "/images/cover_1784563408_7409.jpg"
   alt: "Kubernetes Multi-Cluster Network Architecture"

@@ -4,8 +4,6 @@ date: 2026-09-09T01:41:40.768556+00:00
 draft: false
 description: "A hard-won field guide to migrating from on-prem file servers to OneDrive and SharePoint: NTFS-to-SharePoint permission redesign, SPMT batch configuration, path limit gotchas, sync conflict handling, and immutable backup strategies."
 summary: "Real-world lessons from migrating 400GB+ file servers to Microsoft 365. Covers the permission model mismatch nobody warns you about, SPMT configuration that actually works, why your backup plan is broken, and a decision framework for OneDrive vs SharePoint."
-categories: ["Cybersecurity"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1788918100_5424.jpg"
   alt: "Cybersecurity Visualization"

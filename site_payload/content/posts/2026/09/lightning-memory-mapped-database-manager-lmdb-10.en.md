@@ -4,8 +4,6 @@ date: 2026-09-11T01:36:10.837385+00:00
 draft: false
 description: "LMDB 1.0 shipped: a memory-mapped embedded KV store with no server process and no write-ahead log. We break down its MVCC and B+tree internals, mmap tuning, real production gotchas, and honest trade-offs vs SQLite and RocksDB."
 summary: "LMDB 1.0's core idea is to hand almost all cache management to the OS — you don't control memory, the kernel does. That's why its P99 latency is rock-steady, and also why you'll get SIGBUS-slapped the first time you ship it. Here's the real config, the real footguns, and when to walk away."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1789090570_6865.jpg"
   alt: "Developer Tools Visualization"

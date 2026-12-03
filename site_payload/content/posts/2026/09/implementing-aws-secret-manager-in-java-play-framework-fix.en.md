@@ -4,8 +4,6 @@ date: 2026-09-03T01:36:31.317079+00:00
 draft: false
 description: "Fix AWS Secrets Manager integration in Java Play Framework: diagnose NoSuchMethodError, AccessDeniedException, null values, and startup race conditions with code fixes, IAM policies, and CLI debugging"
 summary: "Our team spent two days fighting AWS Secrets Manager inside Play Framework — Jackson version hell, credential provider chain surprises, and a startup race condition that killed our DB connections. This guide covers every failure mode we hit and the exact fixes that worked in production."
-categories: ["Cloud & DevOps"]
-tags: ["AWS", "Java", "Play Framework", "Secrets Manager"]
 cover:
   image: "/images/cover_1788399391_9703.jpg"
   alt: "Cloud & DevOps Visualization"

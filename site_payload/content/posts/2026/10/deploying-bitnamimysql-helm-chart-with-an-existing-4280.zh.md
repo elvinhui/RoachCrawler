@@ -4,8 +4,6 @@ date: 2026-10-14T02:17:09.864678+00:00
 draft: false
 description: "Bitnami MySQL Helm Chart 挂载已有 PersistentVolumeClaim 的完整排错指南：症状、根因分析、逐步修复命令，附 values.yaml 模板与迁移避坑清单。"
 summary: "Bitnami MySQL Chart 默认会自建 PVC，强行复用已有 PVC 会触发 pending 卡死、权限拒绝、数据被清空三类故障。本文拆解 root cause，给出可复制的 values.yaml 修复方案。"
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1791944229_1689.jpg"
   alt: "Cloud & DevOps 技术可视化"

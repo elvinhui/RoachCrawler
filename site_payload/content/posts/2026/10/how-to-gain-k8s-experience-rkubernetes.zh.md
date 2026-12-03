@@ -4,8 +4,6 @@ date: 2026-10-02T02:41:02.323953+00:00
 draft: false
 description: "还在纠结怎么获得 Kubernetes 实战经验？本文拆解 r/kubernetes 社区真实吐槽，手把手教你用 KIND、Minikube 搭建本地集群，从 kubectl 调优到生产级故障演练，附完整 YAML 与排错表。"
 summary: "光看文档学不会 K8s。本文基于 r/kubernetes 与 HN 近 30 天真实讨论，给出一条从本地 KIND 集群到生产级故障演练的硬核路径，包含可复制的 YAML、排错表与社区避坑经验。"
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1790908862_2384.jpg"
   alt: "Cloud & DevOps 技术可视化"

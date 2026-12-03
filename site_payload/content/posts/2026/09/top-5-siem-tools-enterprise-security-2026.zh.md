@@ -4,8 +4,6 @@ date: 2026-09-14T01:50:10.579878+00:00
 draft: false
 description: "2026 年企业级 SIEM 选型硬核指南:拆解 Splunk、Microsoft Sentinel、Elastic Security、CrowdStrike Falcon Next-Gen SIEM、Securonix 五大平台的架构、真实配置、按 GB 计费成本与迁移踩坑,附最佳实践对照表。"
 summary: "SIEM 在 2026 年已经从日志盒子变成了带 UEBA 和检测工程的平台。这篇文章不讲厂商 PPT,只讲我实际部署过的五个平台的架构差异、连接器配置、按 GB 计费的真实账单,以及社区里那些被反复吐槽的坑。"
-categories: ["Cybersecurity"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1789350610_1493.jpg"
   alt: "Cybersecurity 技术可视化"

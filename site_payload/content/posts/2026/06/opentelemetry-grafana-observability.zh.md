@@ -3,8 +3,6 @@ title: "逃离 Datadog 的天价账单：基于 OpenTelemetry 与 Grafana 的企
 date: 2026-06-30T14:00:00+08:00
 draft: true
 featured: true
-categories: ["SRE & Observability"]
-tags: ["OpenTelemetry", "Grafana", "Datadog", "Monitoring", "SRE"]
 cover:
   image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop"
   alt: "多屏幕上的数据可视化监控大盘"

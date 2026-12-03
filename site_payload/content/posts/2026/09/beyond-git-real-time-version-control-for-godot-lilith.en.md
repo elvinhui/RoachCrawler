@@ -4,8 +4,6 @@ date: 2026-09-07T01:24:26.297664+00:00
 draft: false
 description: "Hands-on analysis of Lilith Duncan's GodotCon 2026 real-time version control talk. Backstitch plugin architecture, CRDT vs Git merge for .tscn files, latency benchmarks, and team migration guide."
 summary: "Godot's text-based .tscn format makes Git merges a nightmare for non-programmers. This article breaks down Lilith Duncan's Backstitch plugin — an open-source Godot editor extension using CRDT-based operation logs for true real-time co-editing, with performance data, config examples, and honest trade-off analysis."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1788744266_5286.jpg"
   alt: "Developer Tools Visualization"

@@ -3,8 +3,6 @@ title: "守住生命线：在 GitHub Actions 与 ArgoCD 中落地 SLSA 软件供
 date: 2026-06-30T16:00:00+08:00
 draft: true
 featured: true
-categories: ["Cybersecurity"]
-tags: ["DevSecOps", "CI/CD", "Security", "GitHub Actions", "ArgoCD", "SLSA"]
 cover:
   image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=1200&auto=format&fit=crop"
   alt: "发光的网络安全代码矩阵"

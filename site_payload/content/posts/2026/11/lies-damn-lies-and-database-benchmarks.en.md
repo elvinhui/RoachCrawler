@@ -4,8 +4,6 @@ date: 2026-11-19T04:39:49.324878+00:00
 draft: false
 description: "Why database benchmarks always lie: vendor tricks, YCSB and pgbench pitfalls, plus a reproducible Postgres benchmark setup with real configs and a best-practices table."
 summary: "Vendor benchmark charts always look great; your production environment never does. This breaks down the seven most common database benchmark cheats—pre-warmed caches, single-node vs cluster, hidden GC pauses, averages instead of P99—and walks through a reproducible pgbench/YCSB setup with the exact configs I use."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1795063189_9852.jpg"
   alt: "Database Benchmarking Visualization"

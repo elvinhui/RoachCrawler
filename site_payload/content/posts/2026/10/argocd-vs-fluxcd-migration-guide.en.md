@@ -4,8 +4,6 @@ date: 2026-10-09T03:13:27.922377+00:00
 draft: false
 description: "Complete ArgoCD to FluxCD migration guide covering architecture differences, feature matrix, YAML conversion examples, and real production pitfalls from teams who made the switch."
 summary: "ArgoCD and FluxCD represent two fundamentally different GitOps philosophies: centralized control plane vs distributed controllers. This guide breaks down the architectural differences, provides actionable migration steps with code examples, and shares hard-won lessons from production environments."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1791515607_1513.jpg"
   alt: "Cloud & DevOps Visualization"

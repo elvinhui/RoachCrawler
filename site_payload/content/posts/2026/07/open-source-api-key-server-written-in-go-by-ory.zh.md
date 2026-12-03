@@ -4,8 +4,6 @@ date: 2026-07-23T01:22:18.872453+00:00
 draft: false
 description: "深入拆解 Ory Talos——一个用 Go 编写、开源、可自托管的 API Key 服务器。从架构原理到生产部署，对比 AWS API Gateway、Auth0 等商业方案，附完整配置示例与性能压测数据。"
 summary: "Ory Talos 是 Ory 团队开源的 API Key 管理服务器，用 Go 实现，主打低延迟验证与水平扩展。本文从架构原理、部署配置、性能表现到社区反馈，全面分析其能否在生产环境中替代商业 API Key 服务。"
-categories: ["Developer Tools"]
-tags: ["Ory Talos", "API Key Management", "Go", "Open Source", "API Security", "Self-hosted"]
 cover:
   image: "/images/cover_1784769738_4645.jpg"
   alt: "Ory Talos 架构示意图"

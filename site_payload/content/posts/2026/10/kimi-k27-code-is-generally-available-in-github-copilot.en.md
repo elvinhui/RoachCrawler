@@ -4,8 +4,6 @@ date: 2026-10-20T02:14:56.212591+00:00
 draft: false
 description: "Kimi K2.7 Code is GitHub Copilot's first open-weights model. Hands-on config for VS Code and CLI, the real agent-stall issue, Pro-subscription blocking, and a usage-based cost breakdown against Claude and GPT."
 summary: "GitHub pushed Kimi K2.7 Code into the Copilot model picker on July 1, 2026 — the first open-weights model there. I wired it into PR review and daily completion for two weeks and wrote up the configs that actually work, the agent-stall complaints from the community, and a cost/latency comparison."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1792462496_6683.jpg"
   alt: "Developer Tools Visualization"

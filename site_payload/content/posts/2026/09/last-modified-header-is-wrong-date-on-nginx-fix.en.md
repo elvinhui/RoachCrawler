@@ -4,8 +4,6 @@ date: 2026-09-22T01:59:19.641027+00:00
 draft: false
 description: "Is Nginx serving a wrong Last-Modified date? We break down file mtime drift, reverse proxy header pass-through, gzip_static timestamp mismatch, and if_modified_since precision — with copy-paste fixes."
 summary: "A wrong Last-Modified header is invisible until your bandwidth bill spikes. This guide traces the header back to its three sources — file st_mtime, upstream pass-through, and backend application output — and gives concrete fixes for each layer."
-categories: ["SRE & Observability"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1790042359_4726.jpg"
   alt: "SRE & Observability Visualization"

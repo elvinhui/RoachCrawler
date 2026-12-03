@@ -4,8 +4,6 @@ date: 2026-11-12T04:28:55.866243+00:00
 draft: false
 description: "BC's 2026 shift to permanent Pacific Daylight Time (UTC-7) silently corrupts future local timestamps in Postgres. Deep dive into tzdata mechanics, upgrade steps, and real migration tactics."
 summary: "British Columbia locking its clocks to UTC-7 looks like a minor policy tweak, but it turns every future local timestamp in your Postgres database into a ticking bomb. Here's the tzdata mechanics, the exact upgrade commands, and the migration playbook we actually used."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1794457735_3227.jpg"
   alt: "Developer Tools Visualization"

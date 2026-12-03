@@ -4,8 +4,6 @@ date: 2026-10-07T02:49:27.433143+00:00
 draft: false
 description: "拆解 Canyon HUD 头盔在公路骑行中的真实表现：HighBar 调节系统、AR 抬头显示原理、供电与数据链路、289 英镑的价值边界，以及它和 Lumos、传统码表方案的取舍对比。"
 summary: "Canyon 的 HUD 头盔加上 HighBar 调节系统，看起来是把抬头显示和空气动力学绑在一起卖。但社区反馈很割裂：有人爱死，有人觉得是为噱头多掏了 100 多英镑。这篇从光学原理、供电链路、安装步骤讲到成本边界，告诉你什么场景该买、什么场景纯属浪费。"
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1791341367_3901.jpg"
   alt: "Cloud & DevOps 技术可视化"

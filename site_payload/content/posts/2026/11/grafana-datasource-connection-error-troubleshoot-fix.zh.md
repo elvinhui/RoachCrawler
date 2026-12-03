@@ -4,8 +4,6 @@ date: 2026-11-14T03:41:55.281932+00:00
 draft: false
 description: "Grafana datasource connection error 排查全流程：症状定位、根因分析、CLI 与配置修复步骤，涵盖 Prometheus/InfluxDB 连接失败、502 代理错误、Basic Auth 失效与 provisioning 报错。"
 summary: "Grafana 数据源连不上，九成不是 Grafana 的锅。这篇把症状、根因和命令行修复步骤拆开讲，附上真实社区踩坑信号和可复制的 curl / docker exec / provisioning YAML 片段。"
-categories: ["SRE & Observability"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1794627715_1731.jpg"
   alt: "SRE & Observability 技术可视化"

@@ -4,8 +4,6 @@ date: 2026-11-17T05:21:20.769380+00:00
 draft: false
 description: "A hardcore SLO error budget calculation guide for 2026: real formulas, multi-window burn-rate alert configs, a tool comparison table, and reusable PromQL for production."
 summary: "Error budget is not just 1 minus SLO. Wrong windows, inconsistent eligible-event definitions, and hand-waved burn-rate thresholds will turn your alerts into noise. Here is the full breakdown."
-categories: ["SRE & Observability"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1794892880_2036.jpg"
   alt: "SRE & Observability Visualization"

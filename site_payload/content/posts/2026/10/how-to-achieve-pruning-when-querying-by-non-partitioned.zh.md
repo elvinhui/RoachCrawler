@@ -4,8 +4,6 @@ date: 2026-10-25T01:52:14.734770+00:00
 draft: false
 description: "当查询条件不落在分区键上时，PostgreSQL 默认全表扫描所有分区。本文用 CHECK 约束、范围映射表和规划器提示，让非分区键列也能触发分区裁剪，附实测 P99 数据与踩坑记录。"
 summary: "分区裁剪通常只认分区键，但业务查询往往按 created_at、tenant_id 这类非分区键过滤。我们通过在每个分区上挂数据范围 CHECK 约束，让规划器把约束当成裁剪依据，再配合分区路由映射表，把跨分区扫描从 38 个分区压到 2 个。"
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1792893134_8408.jpg"
   alt: "PostgreSQL 分区裁剪技术可视化"

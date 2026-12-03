@@ -4,8 +4,6 @@ date: 2026-11-07T03:20:56.191678+00:00
 draft: false
 description: "Physical vs digital is a distraction. The real fight is ownership: license models, DRM stacks, offline playability, and what survives a server shutdown. A senior engineer's breakdown."
 summary: "This article dismantles a popular misconception: the physical vs digital game debate is not about media, it's about ownership. We dig into license law, DRM architecture, offline playability, and asset survival after server shutdowns, then give clear recommendations for different player profiles."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1794021656_1403.jpg"
   alt: "Developer Tools Visualization"

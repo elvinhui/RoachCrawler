@@ -4,8 +4,6 @@ date: 2026-10-06T03:26:42.808264+00:00
 draft: false
 description: "Bitnami MySQL Helm Chart 复用已有 PersistentVolumeClaim 时 StatefulSet 卡在 Pending 或反复重启?本文从 volumeClaimTemplates 冲突、密码 Secret 复用、subPath 挂载三个根因拆解,给出可直接复制的 kubectl 与 values.yaml 修复步骤。"
 summary: "复用已有 PVC 部署 bitnami/mysql 之所以翻车,核心是 StatefulSet 的 volumeClaimTemplates 与已有 PVC 的命名/标签不匹配。本文给出删模板挂现有 PVC、复用密码 Secret、校验 volumePermissions 三步修复法,附带完整 YAML 与排错命令。"
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1791257202_4983.jpg"
   alt: "Cloud & DevOps 技术可视化"

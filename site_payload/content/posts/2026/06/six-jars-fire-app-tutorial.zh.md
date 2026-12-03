@@ -2,8 +2,6 @@
 title: "如何用“六个罐子”理财法实现财务自由 (FIRE)？附智能定投工具"
 date: 2026-06-17T21:00:00+08:00
 draft: true
-tags: ["FIRE", "理财", "定投", "六个罐子"]
-categories: ["Tech Trends"]
 noindex: true
 sitemap:
   disable: true

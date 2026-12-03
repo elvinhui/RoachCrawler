@@ -4,8 +4,6 @@ date: 2026-10-01T02:35:29.925638+00:00
 draft: false
 description: "A battle-tested roadmap for moving an entire engineering team to DevOps practice - IaC configs, CI/CD pipeline code, a DORA metrics comparison table, and the migration traps nobody warns you about."
 summary: "DevOps is not a job title you hire for - it's a redistribution of responsibility across the whole team. This article lays out an executable transition path: find your starting point, pilot with one small group, codify manual work into IaC and pipelines, then measure progress with DORA metrics. Includes Terraform, GitHub Actions, Mermaid diagrams, and a best-practices table."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1790822129_6997.jpg"
   alt: "Cloud & DevOps Visualization"

@@ -4,8 +4,6 @@ date: 2026-11-26T05:36:17.364619+00:00
 draft: false
 description: "A battle-tested guide to configuring Windows Server with Ansible playbooks—HTTPS WinRM listeners, Kerberos auth, win_* module gotchas, pipelining performance tuning, and the idempotency traps that waste your afternoon."
 summary: "Managing Windows with Ansible isn't a matter of swapping module names on your Linux playbooks. WinRM authentication, connection plugins, PowerShell execution policy, and idempotency semantics each have their own way of burning half a day. Here's what I've actually learned running 200+ Windows Server nodes under Ansible—with playbooks you can paste and a gotcha table you'll want bookmarked."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1795671377_7983.jpg"
   alt: "Cloud & DevOps Visualization"

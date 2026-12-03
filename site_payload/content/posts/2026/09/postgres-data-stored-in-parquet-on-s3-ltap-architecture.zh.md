@@ -4,8 +4,6 @@ date: 2026-09-06T01:26:08.828098+00:00
 draft: false
 description: "深入拆解 LTAP（Lake Transactional/Analytical Processing）架构：Postgres 行存数据如何转码为 S3 上的 Parquet 列存，让 OLTP 与湖仓分析共享同一份数据，告别 ETL 双写。"
 summary: "本文从存储引擎层面拆解 Neon/Databricks 的 LTAP 架构，讲清楚 LSN 水位线、Parquet 转码、page server 与对象存储的分工，以及这套架构对运维和成本带来的真实冲击。"
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1788657968_4455.jpg"
   alt: "Developer Tools 技术可视化"

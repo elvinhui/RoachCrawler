@@ -4,8 +4,6 @@ date: 2026-09-25T02:02:22.610664+00:00
 draft: false
 description: "Why PostgreSQL ts_rank ignores document length, how the normalization bitmask and A/B/C/D field weights actually work, plus copy-paste SQL to fix broken search ranking."
 summary: "ts_rank by default ignores document length entirely, which is why matching 5 words in a 10-word doc ranks the same as matching 5 in a 1000-word doc. This post walks through the weights, the normalization bitmask, and ts_rank_cd with real prod numbers."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "https://image.pollinations.ai/prompt/High%20quality%20technology%20photography%20representing%20Developer%20Tools%20and%20developer_tools%2C%20tech%20data%20center%2C%208k%20resolution?width=1200&height=600&nologo=true&seed=2693"
   alt: "Developer Tools Visualization"

@@ -4,8 +4,6 @@ date: 2026-10-12T02:46:01.164579+00:00
 draft: false
 description: "A hardcore engineering walkthrough of building a virtual cell with AI and biology scaling laws — real code, configs, architecture diagrams, and a brutal list of production gotchas."
 summary: "Virtual cells are predictive, context-conditioned models of cellular response — not pretty pathway diagrams. This article breaks down the full engineering chain from physics constraints (cell size scaling laws) to AI prediction layers, with runnable code and the mistakes we actually made on prod clusters."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1791773161_6046.jpg"
   alt: "Cloud & DevOps Visualization"

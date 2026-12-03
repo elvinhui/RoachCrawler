@@ -4,8 +4,6 @@ date: 2026-11-29T04:03:58.537454+00:00
 draft: false
 description: "AIOKafka 消费端抛出 UnknownMemberIdError（Kafka Error 25）导致 offset 提交失败、消费锁死？本文从 group coordinator 心跳机制讲起，给出 session.timeout.ms、max.poll.interval.ms、异步阻塞等根因分析与可复制的修复命令。"
 summary: "UnknownMemberId 不是网络抖动，是 group coordinator 已经把你的 consumer 踢出组了。本文拆解 AIOKafka 里这个错误的三种典型触发路径，给出可直接抄的配置修复步骤，并附上我自己在 3 节点集群上踩坑的实测数据。"
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1795925038_4130.jpg"
   alt: "Developer Tools 技术可视化"

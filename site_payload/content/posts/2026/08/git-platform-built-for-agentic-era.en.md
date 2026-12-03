@@ -4,8 +4,6 @@ date: 2026-08-10T00:42:02.742435+00:00
 draft: false
 description: "Deep technical analysis of how Git platforms are being reengineered for AI agents — from GitLab Transcend's AI Governance to Git-Ape's policy-enforced deployments, with real configs and performance benchmarks."
 summary: "When AI agents start pushing commits at 16x human speed, traditional Git platforms break. This article breaks down the architecture shifts — GitLab's AI Governance, Git-Ape's policy enforcement, and community-driven Git-as-agent-state patterns — with real configs and hard numbers."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1786322522_3453.jpg"
   alt: "Developer Tools Visualization"

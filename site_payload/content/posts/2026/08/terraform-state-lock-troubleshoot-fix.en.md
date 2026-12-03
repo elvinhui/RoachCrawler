@@ -4,8 +4,6 @@ date: 2026-08-04T01:14:05.086214+00:00
 draft: false
 description: "Terraform Error acquiring the state lock driving you crazy? This deep-dive covers root cause analysis, force-unlock safety, Azure Blob Lease gotchas, DynamoDB lock cleanup, and CI/CD timeout fixes that actually work."
 summary: "After 3 hours fighting a ghost Terraform state lock on Azure, I learned the hard way that force-unlock isn't the silver bullet everyone thinks it is. Here's the complete troubleshooting playbook—from safe unlock to backend-level fixes."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1785806045_1523.jpg"
   alt: "Cloud & DevOps Visualization"

@@ -4,8 +4,6 @@ date: 2026-08-24T00:28:33.460453+00:00
 draft: false
 description: "A no-bullshit GitHub Actions to GitLab CI migration guide covering YAML semantic differences, self-hosted runner TCO, SHA pinning, OIDC audience constraints, and the August 2026 outage that broke production pipelines."
 summary: "Migrating CI/CD pipelines is never a YAML translation exercise. This guide breaks down the architectural philosophy gap between GitHub Actions and GitLab CI, the security model differences (SHA pinning vs OIDC audience constraints), and the real cost math behind self-hosted runners — backed by the August 2026 GitHub Actions outage and community fallout."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1787531313_2408.jpg"
   alt: "Cloud & DevOps Visualization"

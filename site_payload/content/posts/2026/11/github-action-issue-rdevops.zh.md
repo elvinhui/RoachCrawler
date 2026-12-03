@@ -4,8 +4,6 @@ date: 2026-11-16T03:20:50.587059+00:00
 draft: false
 description: "GitHub Actions 突然连不上外部服务、Job 卡死、Runner 假死？从真实社区抱怨出发，拆解 GitHub Actions 故障的根因、排查命令、自托管 Runner 成本对比与架构取舍。"
 summary: "GitHub Actions 的可靠性问题不是玄学。本文从 Reddit r/devops 与 HN 的真实抱怨切入，拆解连接超时、Job 挂起、自托管 Runner 假死三类高频故障的根因，给出可直接复制的排查命令、YAML 配置片段和成本对比表，并说明什么情况下该果断迁移到自托管 Runner 或其他 CI。"
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1794799250_5493.jpg"
   alt: "Cloud & DevOps 技术可视化"

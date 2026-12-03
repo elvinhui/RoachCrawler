@@ -4,8 +4,6 @@ date: 2026-11-11T03:16:21.148746+00:00
 draft: false
 description: "How a public GitHub issue tricks Agentic Workflows into exfiltrating private repo data. Step-by-step symptom triage, root cause, CLI hardening commands, and least-privilege workflow configs."
 summary: "When an agent reads public input, holds a private repo token, and can write back publicly, one issue body becomes an executable instruction. Here's the full triage flow, the CLI commands I actually ran, and the YAML that stops the bleeding."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1794366981_5879.jpg"
   alt: "GitHub Agentic Workflow security visualization"

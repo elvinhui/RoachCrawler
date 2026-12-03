@@ -3,8 +3,6 @@ title: "Kubernetes Multi-Cluster Networking: Zero Trust with Cilium and BGP"
 date: 2026-06-30T13:00:00+08:00
 draft: true
 featured: true
-categories: ["Cloud & DevOps"]
-tags: ["Kubernetes", "Cilium", "eBPF", "Networking", "Security"]
 cover:
   image: "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?q=80&w=1200&auto=format&fit=crop"
   alt: "Complex Network Switch Wiring"

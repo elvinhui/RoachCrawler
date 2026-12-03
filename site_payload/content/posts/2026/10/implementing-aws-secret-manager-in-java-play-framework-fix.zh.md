@@ -4,8 +4,6 @@ date: 2026-10-22T02:02:10.781785+00:00
 draft: false
 description: "Java Play Framework 接入 AWS Secrets Manager 后启动报 500 或配置为空的完整修复指南：症状定位、根因剖析、CLI 命令与配置片段，含缓存、IAM 权限与轮换策略实战。"
 summary: "Play Framework 的配置加载顺序和 AWS SDK 的阻塞调用是这类故障的两大元凶。本文从生产环境的 500 报错出发，拆解根因，给出可落地的修复步骤、缓存层设计与成本权衡。"
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1792634530_3534.jpg"
   alt: "Cloud & DevOps 技术可视化"

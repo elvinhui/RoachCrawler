@@ -4,8 +4,6 @@ date: 2026-10-03T02:27:28.313303+00:00
 draft: false
 description: "Concourse task does NOT override the Docker image ENTRYPOINT — it only replaces CMD. Here's the root cause, CLI debug commands, and four concrete fixes for entrypoint override issues."
 summary: "Concourse tasks don't rewrite the image's ENTRYPOINT — they only swap out CMD at runtime. Confuse those two and you get containers that boot and die instantly. Here's the full mechanism, debug flow, and fix configs."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1790994448_3343.jpg"
   alt: "Cloud & DevOps Visualization"

@@ -4,8 +4,6 @@ date: 2026-10-31T02:51:29.738789+00:00
 draft: false
 description: "Step-by-step guide to isolating legacy X11 GUI apps inside unprivileged LXC containers in 2025: uid mapping, Xauthority cookies, abstract socket bridging, seccomp profiles, and a best-practices table."
 summary: "X11 trusts every client that touches DISPLAY, which means any local process can keylog, screenshot, or inject input. Non-privileged LXC is the cheapest way to cage a legacy GUI app without eating a full VM. Here is the full config path, including the abstract-socket trap most tutorials get wrong."
-categories: ["Cybersecurity"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "https://image.pollinations.ai/prompt/High%20quality%20technology%20photography%20representing%20Cybersecurity%20and%20cybersecurity%2C%20tech%20data%20center%2C%208k%20resolution?width=1200&height=600&nologo=true&seed=6645"
   alt: "Cybersecurity Visualization"

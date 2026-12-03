@@ -3,8 +3,6 @@ title: "Modern DCIM: Rack Density, PDU Balancing, and Liquid Cooling Strategies"
 date: 2026-06-30T15:00:00+08:00
 draft: true
 featured: true
-categories: ["Data Center"]
-tags: ["DCIM", "Power", "Cooling", "Hardware", "Infrastructure"]
 cover:
   image: "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop"
   alt: "A highly advanced server motherboard with liquid cooling blocks"

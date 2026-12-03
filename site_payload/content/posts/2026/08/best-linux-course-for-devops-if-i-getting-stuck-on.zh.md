@@ -4,8 +4,6 @@ date: 2026-08-19T00:26:52.585264+00:00
 draft: false
 description: "生产环境宕机才发现 Linux 基础不牢？对比 RHCSA、KodeKloud、Boot.dev 等 6 大 DevOps Linux 课程，附故障排查实战命令与学习路径，帮你从救火队员变成真正的 SRE。"
 summary: "别再刷那些玩具级 Linux 教程了。本文基于生产环境踩坑经验，对比 RHCSA、KodeKloud、Boot.dev 等主流课程的真实含金量，并给出针对 CPU 飙升、磁盘写满、僵尸进程等高频故障的实战排查命令与选课建议。"
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1787099212_9953.jpg"
   alt: "Cloud & DevOps 技术可视化"

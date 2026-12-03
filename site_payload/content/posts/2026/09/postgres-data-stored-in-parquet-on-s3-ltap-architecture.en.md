@@ -4,8 +4,6 @@ date: 2026-09-06T01:26:08.828098+00:00
 draft: false
 description: "A deep dive into Lake Transactional/Analytical Processing (LTAP): how Postgres row data gets transcoded to columnar Parquet on S3, and what it really costs you in latency, ops complexity, and cold storage bills."
 summary: "LTAP isn't 'Postgres on S3' — it's a storage-layer pipeline that transcodes row-oriented WAL data into columnar Parquet files on object storage. Here's how LSN watermarks, page servers, and the transcode process actually work, plus the real trade-offs nobody puts in the marketing deck."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1788657968_4455.jpg"
   alt: "Developer Tools Visualization"

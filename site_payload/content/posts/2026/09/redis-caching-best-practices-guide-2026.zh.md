@@ -4,8 +4,6 @@ date: 2026-09-12T01:42:52.659075+00:00
 draft: false
 description: "2026 年 Redis 缓存最佳实践实战指南：缓存旁路 vs 写穿透对比、TTL 抖动、Redis 8.x 淘汰策略调优、两级本地缓存架构，附真实延迟基准与配置示例。"
 summary: "把 Redis 当缓存用谁都会，但把 P99 压下去、把成本控住是另一回事。这篇拆解缓存模式选型、TTL 与淘汰策略的真实参数、两级缓存的失效难题，以及我们线上踩过的坑。"
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1789177372_8124.jpg"
   alt: "Developer Tools 技术可视化"

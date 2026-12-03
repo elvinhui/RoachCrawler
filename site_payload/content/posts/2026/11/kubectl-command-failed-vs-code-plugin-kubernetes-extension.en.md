@@ -4,8 +4,6 @@ date: 2026-11-23T04:12:25.679745+00:00
 draft: false
 description: "VS Code Kubernetes extension throwing Kubectl command failed on Linux? We break down snap confinement, PATH isolation, and vs-kubernetes config, with a 5-way fix comparison table and FAQ."
 summary: "The Kubectl command failed error in the VS Code Kubernetes extension on Linux is almost never a broken kubectl binary - it is snap confinement and PATH isolation keeping the Extension Host from finding it. We compare five install strategies with a spec table and give a clear recommendation per use case."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1795407145_1718.jpg"
   alt: "Cloud & DevOps Visualization"

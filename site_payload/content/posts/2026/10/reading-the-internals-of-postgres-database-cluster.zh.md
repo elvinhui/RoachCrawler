@@ -4,8 +4,6 @@ date: 2026-10-30T03:04:57.196847+00:00
 draft: false
 description: "深入 Postgres 内部：拆解 database cluster 目录布局、base/ 与 pg_wal 的物理结构、heap 表页与 tuple 头，配合 pg_relation_filepath、pageinspect 实操与调优清单。"
 summary: "PostgreSQL 的“cluster”不是集群，而是一个数据目录。本文从 $PGDATA 目录树一路拆到 8KB 页和 tuple 头，用 pageinspect 亲手读一个 heap 文件，并给出生产排查与调优的硬核清单。"
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1793329497_6257.jpg"
   alt: "Developer Tools 技术可视化"

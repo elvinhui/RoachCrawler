@@ -4,8 +4,6 @@ date: 2026-07-18T01:11:18.841327+00:00
 draft: false
 description: "DNSGlobe is a Rust-powered TUI tool that queries 34 public DNS resolvers in parallel and visualizes propagation on a world map. This article covers architecture, configuration, real-world pitfalls, and community controversy."
 summary: "DNSGlobe uses Rust and Ratatui to render an interactive world map in your terminal, tracking DNS record propagation across 34 global nodes in real-time. We break down the architecture, installation, practical usage, and the heated community debate about whether 'DNS propagation' is even a real concept."
-categories: ["Networking"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1784337078_7356.jpg"
   alt: "Networking Visualization"

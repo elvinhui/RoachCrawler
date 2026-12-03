@@ -4,8 +4,6 @@ date: 2026-11-17T05:21:20.769380+00:00
 draft: false
 description: "拆解 2026 年 SLO 错误预算计算的核心公式与多窗口燃烧率告警配置，附真实生产案例、工具对比表和可直接复用的 PromQL，教你算准每一分可靠性预算。"
 summary: "错误预算不是 1 减 SLO 这么简单——窗口选错、事件口径不一致、燃烧率阈值拍脑袋，都会让你的告警形同虚设。这篇文章把公式、代码、工具和踩过的坑一次讲透。"
-categories: ["SRE & Observability"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1794892880_2036.jpg"
   alt: "SRE & Observability 技术可视化"

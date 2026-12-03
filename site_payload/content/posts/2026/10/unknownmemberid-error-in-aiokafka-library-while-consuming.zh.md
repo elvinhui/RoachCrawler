@@ -4,8 +4,6 @@ date: 2026-10-05T02:31:33.452749+00:00
 draft: false
 description: "AIOKafka 消费消息时抛出 UnknownMemberId 怎么办？从 rebalance 超时、session.timeout.ms 到 heartbeats 的完整排查手册，含 CLI 命令与 aiokafka 配置代码。"
 summary: "UnknownMemberId 十有八九不是 Kafka 的锅，而是你的 async 消费者在一次 rebalance 里没能及时心跳、或者被 max.poll.interval.ms 判了死刑。这篇把根因、复现、修复步骤和 aiokafka 版本坑一次性讲清楚。"
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1791167493_3576.jpg"
   alt: "Developer Tools 技术可视化"

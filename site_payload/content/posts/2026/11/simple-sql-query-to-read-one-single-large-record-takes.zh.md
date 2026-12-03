@@ -4,8 +4,6 @@ date: 2026-11-24T07:12:00.831133+00:00
 draft: false
 description: "同一条读取单条大字段的 SQL 查询，IIS 上瞬时返回，K8S Pod 里却挂到超时。本文从 TCP 窗口、MTU、连接池到 SQL Server 网络包大小逐层拆解根因，给出可直接复制的排查命令与配置修复。"
 summary: "同一条读单条大记录的 SQL，在 Windows/IIS 上毫秒级，在 K8S Pod 里慢到超时——根因几乎从来不是 SQL 本身，而是 Pod 网络路径上的 TCP 窗口/MSS/MTU 与连接字符串差异。本文给出完整排查链路和修复配置。"
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1795504320_3916.jpg"
   alt: "Cloud & DevOps 技术可视化"

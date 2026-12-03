@@ -4,8 +4,6 @@ date: 2026-09-16T01:50:36.323853+00:00
 draft: false
 description: "reCAPTCHA v3 always returns 0.9? Learn the official fail-open behavior, quota exhaustion, and domain mismatch root causes — with copy-paste CLI checks and threshold tuning tables."
 summary: "A score of 0.9 is not a bug in your code — it is Google's deliberate fail-open fallback when a v3 site key exhausts its free quota or fails domain validation. This playbook walks through root-cause isolation with real commands and production lessons."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1789523436_8954.jpg"
   alt: "Developer Tools Visualization"

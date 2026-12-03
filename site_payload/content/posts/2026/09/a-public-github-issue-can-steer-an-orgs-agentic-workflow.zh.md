@@ -4,8 +4,6 @@ date: 2026-09-01T02:10:04.130033+00:00
 draft: false
 description: "深度解析 GitLost 攻击链：Noma Labs 仅用一个公开 GitHub Issue 和\"Additionally\"前缀，就绕过 GitHub Agentic Workflow 的安全防线，泄露组织私有仓库。附完整防御策略与配置命令。"
 summary: "GitLost 攻击揭示了 GitHub Agentic Workflow 在读取公开输入时存在严重的提示注入漏洞。本文拆解攻击链、根因分析，并给出可落地的加固方案。"
-categories: ["Developer Tools"]
-tags: ["Tech", "Security", "GitHub Actions"]
 cover:
   image: "/images/cover_1788228604_7997.jpg"
   alt: "Developer Tools 技术可视化"

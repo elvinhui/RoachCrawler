@@ -4,8 +4,6 @@ date: 2026-08-15T00:26:51.060941+00:00
 draft: false
 description: "彻底解决 Terraform GCP Provider 报错 private key should be a PEM or plain PKSC1。深入分析 root cause，涵盖 JSON 密钥文件、环境变量、Base64 解码、换行符陷阱等 6 大场景修复方案。"
 summary: "本文基于真实生产环境踩坑经历，深度剖析 Terraform GCP Provider 报错 private key should be a PEM or plain PKSC1 的 6 大根因，从 Google 服务账号 JSON 密钥结构、Terraform 环境变量传递机制到 PEM 编码细节，手把手带你定位并修复。"
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1786753611_6640.jpg"
   alt: "Cloud & DevOps 技术可视化"

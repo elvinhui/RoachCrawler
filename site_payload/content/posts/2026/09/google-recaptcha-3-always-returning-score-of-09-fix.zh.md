@@ -4,8 +4,6 @@ date: 2026-09-16T01:50:36.323853+00:00
 draft: false
 description: "reCAPTCHA v3 评分永远是 0.9 怎么办？本文拆解 Google 官方 fail-open 机制、免费配额耗尽、密钥域名不匹配三大根因，附可复制的 CLI 排查命令、验证脚本与阈值调优表。"
 summary: "0.9 分不是你的代码有 bug，而是 Google 在配额耗尽或密钥配置异常时故意 fail-open 返回的静态分数。这篇文章从官方 FAQ 原文、GitHub issue 和真实生产案例出发，给出完整的根因定位流程和修复步骤。"
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1789523436_8954.jpg"
   alt: "Developer Tools 技术可视化"

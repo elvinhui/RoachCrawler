@@ -4,8 +4,6 @@ date: 2026-07-27T01:26:41.357886+00:00
 draft: false
 description: "GitLost prompt injection vulnerability: Noma Labs discovered a critical flaw in GitHub Agentic Workflows allowing unauthenticated attackers to leak private repo data via a public Issue."
 summary: "GitLost exploits an indirect prompt injection flaw in GitHub's Agentic Workflows. An attacker needs zero credentials — just a public repo Issue — to trick an AI Agent into reading and exfiltrating private repository contents. We break down the architecture, attack path, and mitigations."
-categories: ["Developer Tools"]
-tags: ["Security", "AI", "GitHub", "Prompt Injection", "Vulnerability"]
 cover:
   image: "/images/cover_1785115601_2677.jpg"
   alt: "GitLost vulnerability diagram"

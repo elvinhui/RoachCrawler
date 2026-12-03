@@ -4,8 +4,6 @@ date: 2026-09-05T01:31:47.485860+00:00
 draft: false
 description: "Deep dive into learning by rebuilding Redis, Git, and a database from scratch. Analyze 80+ courses, real time costs, LLM-assisted learning pitfalls, and the optimal build order."
 summary: "Rebuilding infrastructure software from scratch is the steepest learning curve in engineering. This guide breaks down the real difficulty of Redis, Git, and database rebuilds, the optimal order, and how to use LLMs without fooling yourself."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1788571907_8129.jpg"
   alt: "Developer Tools Visualization"

@@ -4,8 +4,6 @@ date: 2026-10-05T02:31:33.452749+00:00
 draft: false
 description: "Hitting UnknownMemberId in AIOKafka? A step-by-step guide covering rebalance timeouts, session.timeout.ms, async blocking, and real config snippets to fix it for good."
 summary: "UnknownMemberId is almost never Kafka's fault — it's your async consumer missing heartbeats or getting evicted mid-rebalance. Here's the root cause, a reliable repro, and the config + code changes that actually stop it."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1791167493_3576.jpg"
   alt: "Developer Tools Visualization"

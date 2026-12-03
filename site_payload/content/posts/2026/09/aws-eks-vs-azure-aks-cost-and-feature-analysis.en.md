@@ -4,8 +4,6 @@ date: 2026-09-17T01:54:23.457077+00:00
 draft: false
 description: "AWS EKS charges $0.10/hour per cluster while Azure AKS free tier charges nothing. We break down real cluster costs, feature gaps, and hidden fees to give scenario-based recommendations."
 summary: "EKS bills $0.10/hour per cluster for the control plane; AKS free tier does not. But the bill does not stop there. This article breaks down control plane SLAs, node pool pricing, egress, and log ingestion costs, then gives selection advice for different teams."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1789610063_2374.jpg"
   alt: "Cloud & DevOps Visualization"

@@ -4,8 +4,6 @@ date: 2026-08-04T01:14:05.086214+00:00
 draft: false
 description: "Terraform state lock 报错怎么解决？本文深入剖析 Error acquiring the state lock 的根因，手把手教你用 force-unlock、手动删锁、后端权限排查等方法安全解锁，并附上防止锁卡死的工程实践。"
 summary: "Terraform 状态锁卡死是每个 DevOps 的噩梦。本文从锁机制原理讲起，通过真实事故复盘，给出从 force-unlock 到后端配置根治的完整排查路径，帮你少踩 3 小时坑。"
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1785806045_1523.jpg"
   alt: "Cloud & DevOps 技术可视化"

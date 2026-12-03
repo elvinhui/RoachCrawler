@@ -4,8 +4,6 @@ date: 2026-08-08T00:38:44.119820+00:00
 draft: false
 description: "深入排查 Nginx Proxy Manager、PiHole 与 Cloudflare 组合下的 SSL 证书签发失败、证书不匹配与无限重定向问题，涵盖本地 DNS 覆盖、Cloudflare Origin CA 证书及 SSL/TLS 加密模式配置。"
 summary: "NPM、PiHole 和 Cloudflare 是自托管三件套，但它们的 SSL 证书链路经常互相打架。本文从本地 DNS 解析的根源出发，详细拆解证书不匹配、签发失败和重定向循环的成因，并给出可直接复制的修复命令与配置。"
-categories: ["Cloud & DevOps"]
-tags: ["NPM", "PiHole", "Cloudflare", "SSL", "自托管", "DNS"]
 cover:
   image: "/images/cover_1786149524_9800.jpg"
   alt: "Cloud & DevOps 技术可视化"

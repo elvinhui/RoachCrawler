@@ -4,8 +4,6 @@ date: 2026-09-01T02:10:04.130033+00:00
 draft: false
 description: "Deep-dive into the GitLost attack chain: Noma Labs used a single public GitHub Issue and an 'Additionally' prefix to bypass GitHub Agentic Workflow security and leak org private repos. Includes full defense strategies and CLI configs."
 summary: "GitLost exposed a critical prompt injection flaw in GitHub Agentic Workflows. This post breaks down the attack chain, root cause analysis, and provides actionable hardening steps with real CLI commands."
-categories: ["Developer Tools"]
-tags: ["Tech", "Security", "GitHub Actions"]
 cover:
   image: "/images/cover_1788228604_7997.jpg"
   alt: "Developer Tools Visualization"

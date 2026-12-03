@@ -4,8 +4,6 @@ date: 2026-07-19T05:54:22.598006+00:00
 draft: false
 description: "Step-by-step Terraform AWS VPC configuration guide covering subnets, route tables, NAT gateways, security groups, and VPC endpoints with production best practices."
 summary: "This article walks through building a production-grade AWS VPC using Terraform, including public/private/isolated subnet design, NAT gateway tradeoffs, VPC endpoints, and common pitfalls."
-categories: ["Cloud & DevOps"]
-tags: ["Terraform", "AWS", "VPC", "Infrastructure as Code", "DevOps"]
 cover:
   image: "https://image.pollinations.ai/prompt/High%20quality%20technology%20photography%20representing%20Cloud%20%26%20DevOps%20and%20cloud_devops%2C%20tech%20data%20center%2C%208k%20resolution?width=1200&height=600&nologo=true&seed=4781"
   alt: "Terraform AWS VPC Architecture Visualization"

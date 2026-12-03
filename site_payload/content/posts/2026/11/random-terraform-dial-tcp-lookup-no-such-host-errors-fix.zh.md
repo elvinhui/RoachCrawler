@@ -4,8 +4,6 @@ date: 2026-11-27T05:29:54.642024+00:00
 draft: false
 description: "terraform init 随机报 dial tcp: lookup registry.terraform.io no such host？本文拆解 DNS 解析、VPN、公司代理与 Go 并发 goroutine 的根因，给出可直接复制的 CLI 命令与配置修复步骤。"
 summary: "随机出现的 no such host 报错几乎从不来自 Terraform 本身，而是 DNS 解析链路、VPN 私有 DNS、企业代理或 provider 并发解析的叠加。本文按症状、根因、编号步骤逐层拆解，并给出一套可落地的验证与修复命令。"
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1795757394_1448.jpg"
   alt: "Cloud & DevOps 技术可视化"

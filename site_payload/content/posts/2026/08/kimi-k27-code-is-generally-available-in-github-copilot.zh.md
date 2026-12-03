@@ -4,8 +4,6 @@ date: 2026-08-20T00:26:50.779250+00:00
 draft: false
 description: "Kimi K2.7 Code 正式在 GitHub Copilot 全面可用，这是首个开放权重可选项。本文深入解析 Copilot Business/Enterprise 管理员如何开启策略、模型架构差异、API 成本对比与社区真实反馈。"
 summary: "Kimi K2.7 Code 作为首个开放权重模型进入 GitHub Copilot 模型列表，对 Business 和 Enterprise 用户默认关闭。本文从管理员策略配置、模型能力边界、成本节省空间到社区吐槽，给你一份不吹不黑的实测指南。"
-categories: ["Developer Tools"]
-tags: ["Kimi K2.7", "GitHub Copilot", "开源模型", "AI编程", "Moonshot AI", "Copilot Business"]
 cover:
   image: "/images/cover_1787185610_6888.jpg"
   alt: "Kimi K2.7 Code GitHub Copilot 集成架构图"

@@ -3,8 +3,6 @@ title: "Escaping Massive Datadog Bills: Enterprise Observability with OpenTeleme
 date: 2026-06-30T14:00:00+08:00
 draft: true
 featured: true
-categories: ["SRE & Observability"]
-tags: ["OpenTelemetry", "Grafana", "Datadog", "Monitoring", "SRE"]
 cover:
   image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop"
   alt: "Data visualization dashboard on multiple screens"

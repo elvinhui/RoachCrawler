@@ -4,8 +4,6 @@ date: 2026-11-28T05:05:47.493829+00:00
 draft: false
 description: "Azure SDK 从 2.2 升级到 2.6 后 MSBuild 编译崩溃、ServiceRuntime 从 GAC 消失、云服务项目无法启动？本文用真实命令和配置片段，手把手拆解根因并给出可复现的修复步骤。"
 summary: "Azure SDK 2.6 的安装器会把 2.3 版本的 Microsoft.WindowsAzure.ServiceRuntime 从 GAC 里干掉，导致还停留在 2.2 的项目在 MSBuild 阶段直接报错。这篇文章把症状、根因和修复命令摆在一起，顺便聊了聊为什么微软的 SDK 升级总是这么暴力。"
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1795842347_9477.jpg"
   alt: "Cloud & DevOps 技术可视化"

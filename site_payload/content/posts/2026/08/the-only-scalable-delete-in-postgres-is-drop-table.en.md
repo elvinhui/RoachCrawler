@@ -4,8 +4,6 @@ date: 2026-08-25T00:27:53.951368+00:00
 draft: false
 description: "Deep dive into why DROP TABLE and TRUNCATE are the only mathematically scalable delete operations in Postgres, with real production benchmarks comparing DELETE vs DROP PARTITION, vacuum debt analysis, and partition table design patterns."
 summary: "DELETE in Postgres is O(n) and creates vacuum debt that grows with your table. DROP TABLE is O(1). This article breaks down the MVCC internals, shares real benchmark data from a 2TB production table, and shows you how to architect partition tables for scalable data removal."
-categories: ["Developer Tools"]
-tags: ["Postgres", "Database", "Tech"]
 cover:
   image: "/images/cover_1787617673_7348.jpg"
   alt: "Developer Tools Visualization"

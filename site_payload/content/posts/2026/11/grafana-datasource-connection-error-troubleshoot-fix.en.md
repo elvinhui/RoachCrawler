@@ -4,8 +4,6 @@ date: 2026-11-14T03:41:55.281932+00:00
 draft: false
 description: "Grafana datasource connection error troubleshoot fix guide: symptom triage, root cause analysis, and copy-paste CLI commands for Prometheus/InfluxDB failures, 502 proxy errors, and provisioning issues."
 summary: "When Grafana can't reach a datasource, the datasource is almost never the culprit. This walks through symptom triage, root-cause classes, and the exact CLI and YAML commands that actually fix it — informed by real community pain points."
-categories: ["SRE & Observability"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1794627715_1731.jpg"
   alt: "SRE & Observability Visualization"

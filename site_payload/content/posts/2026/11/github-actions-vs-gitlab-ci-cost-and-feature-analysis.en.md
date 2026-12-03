@@ -4,8 +4,6 @@ date: 2026-11-09T03:09:08.767940+00:00
 draft: false
 description: "A hands-on GitHub Actions vs GitLab CI cost and feature analysis: free tiers, runner architecture, billing multipliers, reliability incidents, and a decision table for real teams."
 summary: "I've run both platforms on real private repos with real money. GitHub Actions has the ecosystem but billing is a black box; GitLab CI is predictable but self-hosting is a maintenance tax. Here's the breakdown."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1794193748_9446.jpg"
   alt: "Cloud & DevOps Visualization"

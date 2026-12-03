@@ -4,8 +4,6 @@ date: 2026-11-01T02:44:08.693126+00:00
 draft: false
 description: "Stop buying tools and calling it a DevOps transition. A hard-won 90-day roadmap for getting an entire team to practice DevOps — real CI configs, team structure trade-offs, and DORA metrics that actually move."
 summary: "DevOps transitions fail on people and process, never on tooling. This is the 90-day roadmap I've used across four teams — real CI/CD configs, a team-structure comparison table, quantifiable metrics, and the two times we completely blew it."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "https://image.pollinations.ai/prompt/High%20quality%20technology%20photography%20representing%20Cloud%20%26%20DevOps%20and%20cloud_devops%2C%20tech%20data%20center%2C%208k%20resolution?width=1200&height=600&nologo=true&seed=4254"
   alt: "Cloud & DevOps Visualization"

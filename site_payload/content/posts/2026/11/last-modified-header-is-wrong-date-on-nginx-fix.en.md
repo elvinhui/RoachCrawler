@@ -4,8 +4,6 @@ date: 2026-11-03T04:09:44.849158+00:00
 draft: false
 description: "Complete fix for wrong Nginx Last-Modified header dates: file mtime, gzip_static, sendfile, reverse proxy and CDN caching, with copy-paste CLI commands and config snippets."
 summary: "Nginx doesn't compute Last-Modified — it reads the file's st_mtime. Wrong dates almost always come from deployment resetting mtime, mismatched pre-compressed .gz files, or upstream proxies not passing it through. Here's the full symptom-root cause-fix breakdown."
-categories: ["SRE & Observability"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1793678984_3409.jpg"
   alt: "SRE & Observability Visualization"

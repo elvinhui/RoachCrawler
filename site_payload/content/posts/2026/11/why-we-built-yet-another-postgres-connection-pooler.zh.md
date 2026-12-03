@@ -4,8 +4,6 @@ date: 2026-11-04T03:27:57.665892+00:00
 draft: false
 description: "PgBouncer 单线程撞墙、Supavisor 太重、Odyssey 多线程才是解药？本文用真实生产配置、Mermaid 架构图和压测数字，讲清楚为什么我们自研 Postgres 连接池，以及你该怎么选。"
 summary: "Postgres 每连接一个后端进程的模型在 64 核机器上会直接把 PgBouncer 的单线程事件循环压垮。我们踩过 PgBouncer 的隐式连接泄漏、被 Supavisor 的多租户复杂度劝退，最后落到 Odyssey 的 manager+worker 多线程模型上。文章给出完整的 odyssey.conf 配置、pool_mode 选择的硬核取舍，以及一张能直接抄走的选型对照表。"
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1793762877_4928.jpg"
   alt: "Developer Tools 技术可视化"

@@ -4,8 +4,6 @@ date: 2026-12-02T18:40:57.375178+00:00
 draft: false
 description: "Hands-on Proxmox VE 8 REST API tutorial covering pveproxy vs pvedaemon, API token vs ticket auth, CSRF, and real curl/Python examples to create a VM."
 summary: "Proxmox VE 8's API is 'REST-like', not REST — it has tickets, CSRF, and two daemons standing in front of every call. This walks through the architecture, the auth paths, and the actual curl/Python needed to provision a VM without shooting yourself in the foot."
-categories: ["Infrastructure"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "https://image.pollinations.ai/prompt/High%20quality%20technology%20photography%20representing%20Infrastructure%20and%20IT_ops%2C%20tech%20data%20center%2C%208k%20resolution?width=1200&height=600&nologo=true&seed=6704"
   alt: "Infrastructure Visualization"

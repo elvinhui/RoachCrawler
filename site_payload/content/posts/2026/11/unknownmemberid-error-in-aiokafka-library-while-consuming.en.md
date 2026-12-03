@@ -4,8 +4,6 @@ date: 2026-11-29T04:03:58.537454+00:00
 draft: false
 description: "Hitting UnknownMemberIdError (Kafka Error 25) in AIOKafka and watching your consumer freeze? Here's the real root cause — heartbeat starvation, session.timeout.ms, max.poll.interval.ms — plus copy-paste fixes and CLI diagnostics."
 summary: "UnknownMemberId isn't a network blip — the group coordinator has already evicted your consumer. This breaks down the three paths that trigger it in AIOKafka, gives you copy-paste config fixes and CLI diagnostics, and shares real numbers from a 3-node cluster incident."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1795925038_4130.jpg"
   alt: "Developer Tools Visualization"

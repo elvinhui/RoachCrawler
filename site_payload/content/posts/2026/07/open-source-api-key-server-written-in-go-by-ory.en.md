@@ -4,8 +4,6 @@ date: 2026-07-23T01:22:18.872453+00:00
 draft: false
 description: "Hands-on analysis of Ory Talos — an open-source, Go-written API Key server. Architecture deep-dive, Docker deployment guide, performance benchmarks vs commercial solutions, and real community feedback from HN and Reddit."
 summary: "Ory Talos is Ory's open-source answer to API Key management, written in Go for low-latency verification and horizontal scaling. This article covers its architecture, deployment with Docker Compose, performance characteristics under load, and the honest trade-offs versus managed services like AWS API Gateway and Auth0."
-categories: ["Developer Tools"]
-tags: ["Ory Talos", "API Key Management", "Go", "Open Source", "API Security", "Self-hosted"]
 cover:
   image: "/images/cover_1784769738_4645.jpg"
   alt: "Ory Talos Architecture Diagram"

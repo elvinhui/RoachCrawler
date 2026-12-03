@@ -4,8 +4,6 @@ date: 2026-10-25T01:52:14.734770+00:00
 draft: false
 description: "PostgreSQL partition pruning only honors the partition key. Here's how CHECK constraints and subpartitioning force pruning on non-key columns like tenant_id, with real P99 numbers and the INSERT-failure traps to avoid."
 summary: "Declarative partition pruning ignores non-partition-key filters, so queries on tenant_id scan all 38 partitions. We walk through two working fixes — data-range CHECK constraints and subpartitioning on the secondary key — plus a tenant routing table, and cover the late-arriving-data INSERT failures that bite teams in production."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1792893134_8408.jpg"
   alt: "PostgreSQL partition pruning visualization"

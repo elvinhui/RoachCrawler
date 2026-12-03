@@ -4,8 +4,6 @@ date: 2026-11-25T05:45:51.707157+00:00
 draft: false
 description: "From July 2026, every new passenger car and van sold in the EU must ship with an infrared driver monitoring camera (DMS/ADDW). A hard engineering breakdown of architecture, data flow, GDPR config, automotive performance budgets, and the pitfalls nobody documents."
 summary: "EU General Safety Regulation turned driver fatigue and distraction detection into a mandatory feature, and the infrared camera went from option to standard. This isn't a policy rant — it's about how the camera is placed, where the data actually goes, how EDR persistence works, how to pass GDPR review, and why your cloud logging pipeline will buckle under vehicle-side time-series data."
-categories: ["SRE & Observability"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1795585551_6598.jpg"
   alt: "SRE & Observability Visualization"

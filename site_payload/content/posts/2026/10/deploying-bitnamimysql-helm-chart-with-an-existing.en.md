@@ -4,8 +4,6 @@ date: 2026-10-06T03:26:42.808264+00:00
 draft: false
 description: "Bitnami MySQL Helm chart stuck in Pending or CrashLoop when reusing an existing PersistentVolumeClaim? We break down the volumeClaimTemplates conflict, password Secret reuse, and subPath mount root causes with copy-pasteable kubectl and values.yaml fixes."
 summary: "Reusing an existing PVC with bitnami/mysql fails because the StatefulSet's volumeClaimTemplates doesn't match your old PVC's name and labels. This guide walks through killing the template, reusing the password Secret, and validating volumePermissions in three copy-pasteable steps."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1791257202_4983.jpg"
   alt: "Cloud & DevOps Visualization"

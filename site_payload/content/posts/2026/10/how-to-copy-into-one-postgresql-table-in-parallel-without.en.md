@@ -4,8 +4,6 @@ date: 2026-10-19T01:56:29.932216+00:00
 draft: false
 description: "Parallel COPY into one PostgreSQL table stalls on locks? Diagnose the real culprits—unique indexes, FK triggers, TimescaleDB chunk locks—and apply a proven fix."
 summary: "COPY itself only takes RowExclusiveLock, so it isn't the villain. The real blockers are unique-index page contention, FK triggers, and TimescaleDB's dynamic chunk creation. Here's the step-by-step fix with configs and numbers."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1792374989_3018.jpg"
   alt: "Developer Tools Visualization"

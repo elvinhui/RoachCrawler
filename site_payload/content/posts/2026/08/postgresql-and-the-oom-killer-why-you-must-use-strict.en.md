@@ -4,8 +4,6 @@ date: 2026-08-23T00:28:50.986972+00:00
 draft: false
 description: "Deep dive into how the Linux OOM Killer silently murders PostgreSQL processes, and why vm.overcommit_memory=2 strict mode is your last line of defense. Includes production-tested configs and tuning strategies."
 summary: "When Linux runs out of memory, the OOM Killer SIGKILLs your Postgres backend without hesitation—and when the postmaster dies, the whole cluster goes down with it. This article explains why strict memory overcommit (vm.overcommit_memory=2) is non-negotiable for production databases, with real configs and hard-won lessons from the field."
-categories: ["Developer Tools"]
-tags: ["PostgreSQL", "Linux", "OOM Killer", "Memory Management"]
 cover:
   image: "/images/cover_1787444930_2714.jpg"
   alt: "PostgreSQL and Linux OOM Killer Memory Management Visualization"

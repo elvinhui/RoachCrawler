@@ -4,8 +4,6 @@ date: 2026-08-13T00:50:31.357360+00:00
 draft: false
 description: "Deep dive into fixing docker login error 'request canceled while waiting for connection' (Client.Timeout exceeded while awaiting headers). Covers DNS resolution, HTTP proxy config, firewall rules, MTU issues, and Docker Desktop authentication workarounds with real CLI commands."
 summary: "Stuck with 'request canceled while waiting for connection' during docker login? It's almost always DNS, proxy, or firewall — not a broken Docker install. This guide walks through network-stack troubleshooting with verified fixes from the community."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1786582231_5737.jpg"
   alt: "Cloud & DevOps Visualization"

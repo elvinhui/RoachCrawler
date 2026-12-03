@@ -4,8 +4,6 @@ date: 2026-08-25T00:27:53.951368+00:00
 draft: false
 description: "深入剖析为什么在 Postgres 中只有 DROP TABLE 和 TRUNCATE 才能真正实现可扩展的数据删除，对比 DELETE 的真空债务问题，给出分区表、批量清理的实战方案与性能数据。"
 summary: "DELETE 在 Postgres 中会制造死元组和真空债务，数据量越大越慢。本文用生产环境实测数据对比 DELETE、TRUNCATE、DROP TABLE 三种清理方式，并给出基于分区表的可扩展删除架构设计。"
-categories: ["Developer Tools"]
-tags: ["Postgres", "Database", "Tech"]
 cover:
   image: "/images/cover_1787617673_7348.jpg"
   alt: "Postgres 删除策略技术可视化"

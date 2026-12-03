@@ -4,8 +4,6 @@ date: 2026-09-11T01:36:10.837385+00:00
 draft: false
 description: "LMDB 1.0 正式发布：一个没有服务器进程、没有写前日志的内存映射嵌入式 KV 数据库。本文拆解其 MVCC 与 B+tree 架构、mmap 调优实战、踩坑清单，以及它和 SQLite、RocksDB 的真实取舍。"
 summary: "LMDB 1.0 的核心思路是把缓存管理几乎完全交给操作系统——你不控制内存，OS 控制。这既是它 P99 延迟稳如老狗的原因，也是你第一次上线时被 SIGBUS 打脸的原因。本文用真实配置和代码，把 mmap 调优、只读事务陷阱和崩溃恢复讲透。"
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1789090570_6865.jpg"
   alt: "Developer Tools 技术可视化"

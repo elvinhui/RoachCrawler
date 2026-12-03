@@ -3,8 +3,6 @@ title: "Kubernetes 多集群网络架构指南：基于 Cilium 与 BGP 的零信
 date: 2026-06-30T13:00:00+08:00
 draft: true
 featured: true
-categories: ["Cloud & DevOps"]
-tags: ["Kubernetes", "Cilium", "eBPF", "Networking", "Security"]
 cover:
   image: "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?q=80&w=1200&auto=format&fit=crop"
   alt: "复杂的网络交换机布线"

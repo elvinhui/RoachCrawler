@@ -4,8 +4,6 @@ date: 2026-10-07T02:49:27.433143+00:00
 draft: false
 description: "A hands-on teardown of the Canyon HUD helmet for road riding: HighBar retention, dual-BLE data path, real battery limits, and whether the £289 price tag survives contact with reality."
 summary: "Canyon's HUD helmet couples an optical projector with the HighBar retention system, and the community barely noticed. This breaks down the optical path, the dual-BLE data chain, real-world battery numbers, and the exact scenarios where the AR premium is worth it — and where it's a straight waste."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1791341367_3901.jpg"
   alt: "Cloud & DevOps Visualization"

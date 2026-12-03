@@ -4,8 +4,6 @@ date: 2026-08-09T00:40:59.666548+00:00
 draft: false
 description: "Deep technical breakdown of Cloudflare Meerkat's globally distributed consensus service. Analyzing QuePaxa vs Raft vs Multi-Paxos, dynamic quorums, out-of-order commit, and 50-replica PoC latency data."
 summary: "Cloudflare Meerkat replaces Leader-based consensus with QuePaxa's dynamic quorum approach. This article dissects the architecture, walks through a local 3-node experiment, and addresses real community skepticism about livelock and write amplification."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1786236059_7786.jpg"
   alt: "Cloud & DevOps Visualization"

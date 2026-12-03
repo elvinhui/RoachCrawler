@@ -4,8 +4,6 @@ date: 2026-10-04T02:57:20.284084+00:00
 draft: false
 description: "A deep dive into Lightning Memory-Mapped Database Manager (LMDB) 1.0: mmap zero-copy architecture, COW B+ tree internals, read-only transaction concurrency, build configs, C code, and a production best-practices table."
 summary: "LMDB 1.0 delivers sub-microsecond reads via mmap zero-copy and single-writer MVCC, but its sharp edges are brutal: long-lived read transactions balloon your file, write amplification is unfixable, and cross-platform page size semantics will bite you. Here's the full production playbook."
-categories: ["Developer Tools"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1791082640_4039.jpg"
   alt: "Developer Tools Visualization"

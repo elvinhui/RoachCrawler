@@ -4,8 +4,6 @@ date: 2026-10-12T02:46:01.164579+00:00
 draft: false
 description: "手把手教你用 AI 与物理约束搭建虚拟细胞模型，并搞定生物标度律（scaling laws）——含真实代码、配置示例、架构图与踩坑清单。"
 summary: "虚拟细胞不是噱头，它是一套可预测细胞响应的高保真模拟系统。本文拆解从物理约束（尺寸标度律）到 AI 建模的完整工程链路，给出可复现的代码与配置，并分享我们在生产集群上踩过的真实坑。"
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1791773161_6046.jpg"
   alt: "Cloud & DevOps 技术可视化"

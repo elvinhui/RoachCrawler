@@ -4,8 +4,6 @@ date: 2026-11-10T04:51:41.769414+00:00
 draft: false
 description: "深入拆解 Rust 与 C/C++ 内存安全 CVE 的真实差异：借用检查器如何消灭 UAF 与缓冲区溢出，C++26 Contracts 投票翻车背后的社区撕裂，附代码对比、配置示例与最佳实践对照表。"
 summary: "内存安全 CVE 不是玄学，是编译器语义约束的直接产物。Rust 靠所有权和借用检查在编译期把 UAF、双重释放、缓冲区溢出挡在门外，C/C++ 则把这些责任全甩给开发者。本文用真实代码、CVE 分类数据和社区情绪，讲清楚为什么 Rust 的 CVE 分布长得完全不一样。"
-categories: ["Cybersecurity"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1794286301_8951.jpg"
   alt: "Cybersecurity 技术可视化"

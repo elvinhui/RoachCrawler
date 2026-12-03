@@ -4,8 +4,6 @@ date: 2026-11-21T04:23:44.017467+00:00
 draft: false
 description: "Two containers on one Docker host but names won't resolve? Break down default bridge vs user-defined bridge DNS, with copy-paste CLI steps and a compose fix."
 summary: "Same host does not mean same network. Docker's embedded DNS only exists on user-defined networks, so container names are dead on the default bridge. Here is the symptom, root cause, and a numbered fix path with compose and security trade-offs."
-categories: ["Cloud & DevOps"]
-tags: ["Tech", "Analysis"]
 cover:
   image: "/images/cover_1795235024_9685.jpg"
   alt: "Cloud & DevOps Visualization"

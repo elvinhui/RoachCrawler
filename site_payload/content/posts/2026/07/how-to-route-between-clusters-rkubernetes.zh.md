@@ -4,8 +4,6 @@ date: 2026-07-20T16:03:28.333266+00:00
 draft: false
 description: "Kubernetes 多集群路由方案深度对比：Submariner、Cilium Cluster Mesh、Istio Multi-Primary 优缺点、配置步骤与生产环境最佳实践"
 summary: "本文基于真实生产环境经验，深度对比了 Submariner、Cilium Cluster Mesh、Istio 多主架构等主流多集群路由方案。包含 VPC Peering 底层网络配置、CIDR 冲突避免策略、以及跨集群服务发现的实际踩坑与解决方案。"
-categories: ["Cloud & DevOps"]
-tags: ["Kubernetes", "Multi-Cluster", "Networking", "Cilium", "Submariner", "Istio"]
 cover:
   image: "/images/cover_1784563408_7409.jpg"
   alt: "Kubernetes 多集群网络架构图"
