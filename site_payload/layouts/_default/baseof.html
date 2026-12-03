@@ -9,7 +9,7 @@
   <title>{{ if .IsHome }}{{ .Site.Title }} — {{ if eq .Lang "zh" }}新加坡数据中心入行指南与机房运维手记{{ else }}Singapore Data Centre Entry, Field Notes & Cloud Path{{ end }}{{ else }}{{ .Title }} · {{ .Site.Title }}{{ end }}</title>
 
   {{/* ── SEO: Meta Description (language-aware) ── */}}
-  {{ $defaultDesc := "Field notebook by Elvin Hui (陈佳辉), Data Center Engineer in Singapore — helping zero-experience newcomers enter data centres and grow from the data hall toward cloud." }}
+  {{ $defaultDesc := "Field notebook by Elvin Hui (陈佳辉), NOC Engineer in Singapore — helping zero-experience newcomers enter data centres and grow from the data hall toward cloud." }}
   {{ $defaultDescZh := "陈佳辉（Elvin Hui · 机房工程师佳辉）的实战手记：帮 0 经验的人进新加坡数据中心，从机房往云走。" }}
   {{ $desc := .Description | default (cond (eq .Lang "zh") $defaultDescZh $defaultDesc) }}
   <meta name="description" content="{{ $desc }}">
