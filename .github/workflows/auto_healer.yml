@@ -1,11 +1,13 @@
 name: 🪳 RoachCrawler Autonomous Self-Healing Engine (Auto-Fix -> Branch -> Verify -> Merge -> Rerun)
 
 on:
-  workflow_run:
-    workflows:
-      - "🪳 RoachCrawler Auto Pipeline"
-    types:
-      - completed
+  # [PAUSED 2026-12 for AdSense low-value fix] auto-trigger disabled: this job
+  # auto-merges into main and re-runs the content pipeline (= auto-publish).
+  # workflow_run:
+  #   workflows:
+  #     - "🪳 RoachCrawler Auto Pipeline"
+  #   types:
+  #     - completed
   workflow_dispatch:
     inputs:
       failed_run_id:

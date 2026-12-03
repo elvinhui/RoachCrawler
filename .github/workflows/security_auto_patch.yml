@@ -1,9 +1,11 @@
 name: 🪳 RoachCrawler Security Vulnerability Auto-Patcher (Audit -> Fix Branch -> Verify -> Merge)
 
 on:
-  schedule:
-    # Runs at 09:00 AM UTC+8 (01:00 UTC) every Monday
-    - cron: '0 1 * * 1'
+  # [PAUSED 2026-12 for AdSense low-value fix] schedule disabled: this job
+  # auto-merges into main, which triggers a Vercel deploy.
+  # schedule:
+  #   # Runs at 09:00 AM UTC+8 (01:00 UTC) every Monday
+  #   - cron: '0 1 * * 1'
   workflow_dispatch:
 
 permissions:
