@@ -1,11 +1,12 @@
 baseURL = 'https://www.smartinfralog.com/'
 canonifyURLs = true
-enableRobotsTXT = true
+enableRobotsTXT = false
 defaultContentLanguage = 'en'
-paginate = 6
+paginate = 20
 
 [taxonomies]
   category = "categories"
+  tag = "tags"
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]
@@ -13,14 +14,14 @@ paginate = 6
 [permalinks]
   posts = "/posts/:contentbasename/"
 
-
 [params]
   env = 'production'
   defaultTheme = 'auto'
   ShowPostNavLinks = true
+  author = "Elvin Hui (陈佳辉)"
 
 # ================================
-# 英文网段配置 (默认路由 /)
+# English Configuration (/)
 # ================================
 [languages.en]
   label = "English"
@@ -33,31 +34,36 @@ paginate = 6
   weight = 1
 
 [[languages.en.menu.main]]
-  name = "About"
-  url = "/about/"
+  name = "Start Here"
+  url = "/start-here/"
   weight = 2
 
 [[languages.en.menu.main]]
-  name = "Privacy"
-  url = "/privacy/"
+  name = "Blog"
+  url = "/posts/"
   weight = 3
 
 [[languages.en.menu.main]]
-  name = "Contact"
-  url = "/contact/"
+  name = "Consult"
+  url = "/consult/"
   weight = 4
 
 [[languages.en.menu.main]]
-  name = "Terms"
-  url = "/terms/"
+  name = "90-Day Plan"
+  url = "/90-day-plan/"
   weight = 5
 
+[[languages.en.menu.main]]
+  name = "About"
+  url = "/about/"
+  weight = 6
+
 # ================================
-# 中文网段配置 (路由 /zh/)
+# Chinese Configuration (/zh/)
 # ================================
 [languages.zh]
   label = "中文"
-  title = "SmartInfraLog"
+  title = "SmartInfraLog · 机房工程师佳辉"
   weight = 2
 
 [[languages.zh.menu.main]]
@@ -66,24 +72,29 @@ paginate = 6
   weight = 1
 
 [[languages.zh.menu.main]]
-  name = "关于"
-  url = "/zh/about/"
+  name = "新人先看"
+  url = "/zh/start-here/"
   weight = 2
 
 [[languages.zh.menu.main]]
-  name = "隐私协议"
-  url = "/zh/privacy/"
+  name = "文章"
+  url = "/zh/posts/"
   weight = 3
 
 [[languages.zh.menu.main]]
-  name = "联系我们"
-  url = "/zh/contact/"
+  name = "咨询"
+  url = "/zh/consult/"
   weight = 4
 
 [[languages.zh.menu.main]]
-  name = "服务条款"
-  url = "/zh/terms/"
+  name = "90 天计划"
+  url = "/zh/90-day-plan/"
   weight = 5
+
+[[languages.zh.menu.main]]
+  name = "关于"
+  url = "/zh/about/"
+  weight = 6
 
 [markup]
   [markup.goldmark]

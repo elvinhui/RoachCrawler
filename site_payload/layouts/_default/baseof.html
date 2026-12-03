@@ -6,33 +6,38 @@
   <meta name="14aaa17637971a6319fb0daf78763bf03c1208a1" content="14aaa17637971a6319fb0daf78763bf03c1208a1" />
 
   {{/* ── SEO: Title ── */}}
-  <title>{{ if .IsHome }}{{ .Site.Title }} — {{ if eq .Lang "zh" }}IT基础设施·Python自动化·网络技术·AI{{ else }}IT Infrastructure · Python Automation · Networking · AI{{ end }}{{ else }}{{ .Title }} · {{ .Site.Title }}{{ end }}</title>
+  <title>{{ if .IsHome }}{{ .Site.Title }} — {{ if eq .Lang "zh" }}新加坡数据中心入行指南与机房运维手记{{ else }}Singapore Data Centre Entry, Field Notes & Cloud Path{{ end }}{{ else }}{{ .Title }} · {{ .Site.Title }}{{ end }}</title>
 
-  {{/* ── SEO: Meta Description (language-aware, max 160 chars) ── */}}
-  {{ $defaultDesc := "Smart Infra Log is a digital garden documenting IT infrastructure, Python automation, networking, and AI. Built by a Data Center Engineer." }}
-  {{ $defaultDescZh := "Smart Infra Log 是一个记录 IT 基础设施、Python 自动化、网络技术和 AI 的数字花园。由数据中心工程师构建。" }}
+  {{/* ── SEO: Meta Description (language-aware) ── */}}
+  {{ $defaultDesc := "Field notebook by Elvin Hui (陈佳辉), Data Center Engineer in Singapore — helping zero-experience newcomers enter data centres and grow from the data hall toward cloud." }}
+  {{ $defaultDescZh := "陈佳辉（Elvin Hui · 机房工程师佳辉）的实战手记：帮 0 经验的人进新加坡数据中心，从机房往云走。" }}
   {{ $desc := .Description | default (cond (eq .Lang "zh") $defaultDescZh $defaultDesc) }}
   <meta name="description" content="{{ $desc }}">
 
   {{/* ── SEO: Keywords ── */}}
   {{ if eq .Lang "zh" }}
-  <meta name="keywords" content="数据中心, IT基础设施, Python自动化, 网络技术, AI, DCIM, DevOps, 运维, 云计算, 网络安全">
+  <meta name="keywords" content="新加坡数据中心, 数据中心入行, 机房工程师, DC Technician, DC Engineer, CCNA 备考, AWS SAA, DCIM, iDRAC, Proxmox, Python 自动化">
   {{ else }}
-  <meta name="keywords" content="data center, IT infrastructure, Python automation, networking, AI, DCIM, DevOps, cloud computing, cybersecurity, SRE">
+  <meta name="keywords" content="Singapore data center jobs, data center engineer, DC technician, DCIM, iDRAC, iLO, Proxmox, CCNA study notes, AWS SAA, Python automation">
   {{ end }}
 
   {{/* ── SEO: Author & Robots ── */}}
-  <meta name="author" content="SmartInfraLog">
+  <meta name="author" content="Elvin Hui (陈佳辉)">
+  {{ if .Params.noindex }}
+  <meta name="robots" content="noindex, nofollow">
+  {{ else }}
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  {{ end }}
 
   {{/* ── SEO: Canonical URL ── */}}
-  <link rel="canonical" href="{{ .Permalink }}">
+  {{ $canonical := .Params.canonicalURL | default .Permalink }}
+  <link rel="canonical" href="{{ $canonical }}">
 
   {{/* ── SEO: Open Graph ── */}}
   <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
   <meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }}{{ end }}">
   <meta property="og:description" content="{{ $desc }}">
-  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:url" content="{{ $canonical }}">
   <meta property="og:site_name" content="{{ .Site.Title }}">
   <meta property="og:locale" content="{{ if eq .Lang "zh" }}zh_CN{{ else }}en_US{{ end }}">
   {{ with .Params.cover }}{{ with .image }}
@@ -51,15 +56,16 @@
   <meta name="twitter:image" content="{{ . }}">
   {{ end }}{{ end }}
 
-  {{/* ── SEO: Alternate language links ── */}}
-  {{ if eq .Lang "zh" }}
-  <link rel="alternate" hreflang="en" href="{{ replace .Permalink "/zh/" "/" }}">
-  <link rel="alternate" hreflang="zh" href="{{ .Permalink }}">
-  {{ else }}
-  <link rel="alternate" hreflang="zh" href="{{ replace .Permalink .Site.BaseURL (printf "%szh/" .Site.BaseURL) }}">
-  <link rel="alternate" hreflang="en" href="{{ .Permalink }}">
+  {{/* ── SEO: Alternate language links (only for indexed translations) ── */}}
+  {{ if not .Params.noindex }}
+  <link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink }}">
+  {{ range .Translations }}
+    {{ if not .Params.noindex }}
+  <link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink }}">
+    {{ end }}
   {{ end }}
-  <link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">
+  <link rel="alternate" hreflang="x-default" href="{{ $canonical }}">
+  {{ end }}
 
   {{/* ── Fonts & Favicon ── */}}
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/geist-sans@5.0.1/index.min.css">
@@ -84,7 +90,7 @@
     }
   }
   </script>
-  {{ else if .IsPage }}
+  {{ else if and .IsPage (not .Params.noindex) }}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -95,7 +101,7 @@
     "dateModified": "{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}",
     "author": {
       "@type": "Person",
-      "name": "Elvin Hui",
+      "name": "Elvin Hui (陈佳辉)",
       "url": "{{ .Site.BaseURL }}about/"
     },
     "publisher": {
@@ -108,7 +114,7 @@
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "{{ .Permalink }}"
+      "@id": "{{ $canonical }}"
     }{{ with .Params.cover }}{{ with .image }},
     "image": "{{ . }}"{{ end }}{{ end }}
   }
@@ -127,7 +133,7 @@
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "{{ if eq .Lang "zh" }}文章{{ else }}Posts{{ end }}",
+        "name": "{{ if eq .Lang "zh" }}文章{{ else }}Blog{{ end }}",
         "item": "{{ .Site.BaseURL }}{{ if eq .Lang "zh" }}zh/{{ end }}posts/"
       },
       {
@@ -189,6 +195,7 @@
       color: var(--text);
       text-decoration: none;
       letter-spacing: -0.02em;
+      white-space: nowrap;
     }
 
     .site-logo-dot {
@@ -202,23 +209,24 @@
     .site-nav-links {
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 4px;
     }
 
     .site-nav-links a {
-      padding: 6px 12px;
+      padding: 6px 10px;
       border-radius: 6px;
       color: var(--muted);
       font-size: 13px;
       font-weight: 600;
       text-decoration: none;
+      white-space: nowrap;
       transition: color 180ms, transform 180ms;
     }
 
     .site-nav-links a:hover {
       color: var(--text);
     }
-    
+
     .site-nav-links a:active {
       transform: scale(0.96);
     }
@@ -242,23 +250,47 @@
       text-align: center;
       color: var(--muted);
       font-size: 13px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
     }
+
+    .site-footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px;
+    }
+
+    .site-footer-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 150ms;
+    }
+
+    .site-footer-links a:hover {
+      color: var(--teal);
+    }
+
     /* ── SEARCH ── */
     .search-container {
       position: relative;
       display: flex;
       align-items: center;
+      margin-left: 6px;
     }
     .search-input {
-      background: rgba(255, 255, 255, 0.15);
-      border: 1px solid rgba(255, 255, 255, 0.3);
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.24);
       border-radius: 20px;
       color: #fff;
-      padding: 8px 16px 8px 36px;
+      padding: 7px 14px 7px 34px;
       font-size: 13px;
       font-weight: 500;
       font-family: inherit;
-      width: 200px;
+      width: 170px;
       transition: all 0.2s ease;
       background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='rgba(255,255,255,0.6)' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='8'%3E%3C/circle%3E%3Cline x1='21' y1='21' x2='16.65' y2='16.65'%3E%3C/line%3E%3C/svg%3E");
       background-repeat: no-repeat;
@@ -266,8 +298,8 @@
     }
     .search-input:focus {
       outline: none;
-      width: 260px;
-      background-color: rgba(255, 255, 255, 0.25);
+      width: 220px;
+      background-color: rgba(255, 255, 255, 0.22);
       border-color: var(--teal);
       box-shadow: 0 0 0 2px rgba(20, 184, 166, 0.3);
     }
@@ -327,7 +359,7 @@
     }
 
     /* ── MOBILE RESPONSIVE NAV ── */
-    @media (max-width: 768px) {
+    @media (max-width: 900px) {
       .menu-toggle {
         display: block;
       }
@@ -336,14 +368,14 @@
         top: 60px;
         left: 0;
         right: 0;
-        background: rgba(9, 9, 11, 0.95);
+        background: rgba(9, 9, 11, 0.96);
         backdrop-filter: blur(20px);
         flex-direction: column;
         align-items: flex-start;
         padding: 20px;
         border-bottom: 1px solid var(--border);
         display: none;
-        gap: 16px;
+        gap: 12px;
         box-shadow: 0 10px 40px rgba(0,0,0,0.5);
       }
       .site-nav-links.active {
@@ -365,12 +397,10 @@
       }
       .search-container {
         width: 100%;
+        margin-left: 0;
         margin-top: 8px;
       }
-      .search-input {
-        width: 100%;
-      }
-      .search-input:focus {
+      .search-input, .search-input:focus {
         width: 100%;
       }
       .search-results {
@@ -403,7 +433,7 @@
     <a href="{{ .URL }}">{{ .Name }}</a>
     {{ end }}
     {{ if eq .Lang "zh" }}
-    <a href="/">English</a>
+    <a href="/">EN</a>
     {{ else }}
     <a href="/zh/">中文</a>
     {{ end }}
@@ -419,15 +449,19 @@
 </main>
 
 <footer class="site-footer">
-  © {{ now.Year }} SmartInfraLog — {{ if eq .Lang "zh" }}数据中心运维技术博客{{ else }}Data Center Ops Tech Blog{{ end }}
+  <div>© {{ now.Year }} SmartInfraLog · Elvin Hui (陈佳辉 · 机房工程师佳辉)</div>
+  <div class="site-footer-links">
+    <a href="{{ if eq .Lang "zh" }}/zh/privacy/{{ else }}/privacy/{{ end }}">{{ if eq .Lang "zh" }}隐私协议{{ else }}Privacy{{ end }}</a>
+    <a href="{{ if eq .Lang "zh" }}/zh/terms/{{ else }}/terms/{{ end }}">{{ if eq .Lang "zh" }}服务条款{{ else }}Terms{{ end }}</a>
+    <a href="{{ if eq .Lang "zh" }}/zh/contact/{{ else }}/contact/{{ end }}">{{ if eq .Lang "zh" }}联系我{{ else }}Contact{{ end }}</a>
+  </div>
 </footer>
 
 <script>
   document.addEventListener('DOMContentLoaded', function() {
-    // Mobile menu toggle
     const menuToggle = document.getElementById('menuToggle');
     const siteNavLinks = document.getElementById('siteNavLinks');
-    
+
     if (menuToggle) {
       menuToggle.addEventListener('click', () => {
         siteNavLinks.classList.toggle('active');
@@ -438,7 +472,6 @@
     const searchResults = document.getElementById('searchResults');
     let searchIndex = null;
 
-    // Load index on focus
     searchInput.addEventListener('focus', async () => {
       if (!searchIndex) {
         try {
@@ -451,7 +484,6 @@
       }
     });
 
-    // Keyboard shortcut Ctrl+K
     document.addEventListener('keydown', (e) => {
       if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
         e.preventDefault();
@@ -463,14 +495,12 @@
       }
     });
 
-    // Close results on outside click
     document.addEventListener('click', (e) => {
       if (!searchInput.contains(e.target) && !searchResults.contains(e.target)) {
         searchResults.classList.remove('active');
       }
     });
 
-    // Search logic
     searchInput.addEventListener('input', function(e) {
       const query = e.target.value.toLowerCase().trim();
       if (!query || !searchIndex) {
@@ -479,10 +509,10 @@
       }
 
       const results = searchIndex.filter(item => {
-        return item.title.toLowerCase().includes(query) || 
+        return item.title.toLowerCase().includes(query) ||
                item.summary.toLowerCase().includes(query) ||
                (item.category && item.category.toLowerCase().includes(query));
-      }).slice(0, 8); // Top 8 results
+      }).slice(0, 8);
 
       searchResults.innerHTML = '';
       if (results.length === 0) {

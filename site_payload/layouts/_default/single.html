@@ -2,25 +2,33 @@
 <main class="post-page">
   <article class="post-article">
     <header class="post-header">
+      {{ if eq .Section "posts" }}
       <a href="{{ if eq .Lang "zh" }}/zh/posts/{{ else }}/posts/{{ end }}" class="ops-chip">
         <span class="ops-chip-dot"></span>
-        {{ if eq .Lang "zh" }}运维笔记{{ else }}Ops Notes{{ end }}
+        {{ if eq .Lang "zh" }}机房手记{{ else }}Field Notes{{ end }}
       </a>
+      {{ end }}
       <h1 class="post-title">
         {{ .Title }}
       </h1>
       {{ with .Description }}
       <p class="post-description">{{ . }}</p>
       {{ end }}
+      {{ if eq .Section "posts" }}
       <div class="post-meta">
         <time datetime="{{ .Date.Format "2006-01-02" }}" class="post-meta-date">{{ .Date.Format "Jan 2, 2006" }}</time>
+        {{ if ne (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02") }}
         <span>·</span>
-        <span class="post-meta-author">SmartInfraLog</span>
+        <span>{{ if eq .Lang "zh" }}更新于 {{ .Lastmod.Format "2006-01-02" }}{{ else }}Updated {{ .Lastmod.Format "Jan 2, 2006" }}{{ end }}</span>
+        {{ end }}
+        <span>·</span>
+        <span class="post-meta-author">Elvin Hui (陈佳辉)</span>
         {{ with .Params.categories }}
         <span>·</span>
         <span class="post-meta-category">{{ index . 0 }}</span>
         {{ end }}
       </div>
+      {{ end }}
     </header>
 
     {{ with .Params.cover.image }}
@@ -37,27 +45,52 @@
       </div>
     </div>
 
-    <!-- Author Card for E-E-A-T (Trust & Value) -->
-    <div class="author-card" style="margin: 3rem 0; padding: 1.5rem; background: var(--card-bg, #f8f9fa); border-radius: 8px; display: flex; gap: 1.5rem; align-items: center; border: 1px solid var(--border-color, #eaeaea);">
+    {{ if and (eq .Section "posts") (not .Params.noindex) }}
+    <!-- Unified Conversion CTA: 90-Day Plan + 1v1 Consult (No Popups) -->
+    <section class="ops-cta-box">
+      <div class="ops-cta-badge">{{ if eq .Lang "zh" }}新人入行路径{{ else }}Zero-Experience Entry Path{{ end }}</div>
+      <h3>{{ if eq .Lang "zh" }}评论 / 留邮箱「入行」，领 90 天数据中心入行计划{{ else }}Want the 90-Day Singapore Data Centre Entry Plan?{{ end }}</h3>
+      <p>
+        {{ if eq .Lang "zh" }}
+        如果你是 0 经验想进新加坡数据中心、或者已经在投简历却总卡在面试，可以先领一份《90 天入行计划》，或直接预约 1v1 简历诊断与模拟面试（RM149 测试价）。
+        {{ else }}
+        Starting from zero and aiming for a Singapore data centre role — or applying without getting interviews? Grab the 90-Day Entry Plan (type <strong>"入行"</strong>), or book a 1-on-1 resume review &amp; mock interview (RM149 test price).
+        {{ end }}
+      </p>
+      <div class="ops-actions" style="margin-top: 18px;">
+        <a class="ops-action-primary" href="{{ if eq .Lang "zh" }}/zh/90-day-plan/{{ else }}/90-day-plan/{{ end }}">
+          {{ if eq .Lang "zh" }}领 90 天入行计划 →{{ else }}Get the 90-Day Plan →{{ end }}
+        </a>
+        <a class="ops-action-secondary" href="{{ if eq .Lang "zh" }}/zh/consult/{{ else }}/consult/{{ end }}">
+          {{ if eq .Lang "zh" }}预约 1v1 咨询{{ else }}Book 1-on-1 Consult{{ end }}
+        </a>
+      </div>
+    </section>
+    {{ end }}
+
+    {{ if eq .Section "posts" }}
+    <!-- Author Card (Honest First-Hand Bio) -->
+    <div class="author-card" style="margin: 2.5rem 0; padding: 1.5rem; background: rgba(24, 24, 27, 0.72); border-radius: 12px; display: flex; gap: 1.5rem; align-items: center; border: 1px solid rgba(255, 255, 255, 0.1);">
       <div style="flex-shrink: 0;">
         <a href="{{ if eq .Lang "zh" }}/zh/about/{{ else }}/about/{{ end }}">
-          <img src="/avatar.png" alt="Elvin Hui" style="width: 80px; height: 80px; border-radius: 50%; object-fit: cover; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+          <img src="/avatar.png" alt="Elvin Hui (陈佳辉)" style="width: 72px; height: 72px; border-radius: 50%; object-fit: cover; border: 1px solid rgba(255,255,255,0.15);">
         </a>
       </div>
       <div>
-        <h3 style="margin: 0 0 0.5rem 0; font-size: 1.2rem; color: var(--text-color, #333);">
+        <h3 style="margin: 0 0 0.4rem 0; font-size: 1.1rem; color: #f4f4f5;">
           <a href="{{ if eq .Lang "zh" }}/zh/about/{{ else }}/about/{{ end }}" style="color: inherit; text-decoration: none;">
-            {{ if eq .Lang "zh" }}关于作者：Elvin Hui{{ else }}About the Author: Elvin Hui{{ end }}
+            {{ if eq .Lang "zh" }}作者：陈佳辉 / Elvin Hui（小红书：机房工程师佳辉）{{ else }}Author: Elvin Hui (陈佳辉 · 机房工程师佳辉){{ end }}
           </a>
         </h3>
-        <p style="margin: 0; font-size: 0.95rem; line-height: 1.5; color: var(--text-muted, #666);">
+        <p style="margin: 0; font-size: 0.92rem; line-height: 1.6; color: #a1a1aa;">
           {{ if eq .Lang "zh" }}
-          Elvin 拥有 10+ 年企业级数据中心、云原生架构和网络安全经验。持有 CCNA、AWS 解决方案架构师认证。我致力于将一线的“踩坑”经验沉淀为真实、硬核的技术指南，拒绝空洞理论。
+          新加坡数据中心工程师，驻场在 Alibaba Cloud 机房一线（上架、布线、巡检、换硬件）。正在备考 CCNA (200-301) 与 AWS SAA，记录从机房往云走的真实过程，帮 0 经验新人看懂数据中心入行路径。
           {{ else }}
-          Elvin is a Senior Infrastructure Engineer with 10+ years of experience spanning data centers, cloud-native architecture, and network security. Certified in CCNA and AWS Solutions Architecture, I focus on turning real-world production "war stories" into actionable, hardcore technical guides.
+          Data Center Engineer in Singapore working on-site at Alibaba Cloud data centre halls (racking, cabling, patrols, hardware swaps). Currently studying for CCNA (200-301) and AWS SAA while documenting the path from zero experience into data centres and toward cloud.
           {{ end }}
         </p>
-        <div style="margin-top: 0.75rem; display: flex; gap: 1rem;">
+        <div style="margin-top: 0.75rem; display: flex; flex-wrap: wrap; gap: 1rem;">
+          <a href="{{ if eq .Lang "zh" }}/zh/about/{{ else }}/about/{{ end }}" style="color: var(--teal, #10b981); text-decoration: none; font-size: 0.85rem; font-weight: 600;">{{ if eq .Lang "zh" }}关于我{{ else }}About{{ end }}</a>
           <a href="https://github.com/elvinhui" target="_blank" rel="noopener noreferrer" style="color: var(--teal, #10b981); text-decoration: none; font-size: 0.85rem; font-weight: 600;">GitHub</a>
           <a href="https://www.linkedin.com/in/tan-jia-hui-0a744979/" target="_blank" rel="noopener noreferrer" style="color: var(--teal, #10b981); text-decoration: none; font-size: 0.85rem; font-weight: 600;">LinkedIn</a>
           <a href="mailto:elvinhui0217@gmail.com" style="color: var(--teal, #10b981); text-decoration: none; font-size: 0.85rem; font-weight: 600;">Email</a>
@@ -73,6 +106,7 @@
       <a href="{{ .Permalink }}" class="ops-button-secondary" style="margin-left:auto;">{{ .Title }} →</a>
       {{ end }}
     </footer>
+    {{ end }}
   </article>
 </main>
 {{ end }}

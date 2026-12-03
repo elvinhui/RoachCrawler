@@ -2,33 +2,34 @@
 title: "关于"
 layout: "single"
 url: "/zh/about/"
-summary: "关于 Elvin Hui 与 SmartInfraLog"
+description: "关于陈佳辉（Elvin Hui · 小红书「机房工程师佳辉」）—— 新加坡数据中心一线工程师，帮 0 经验的人进新加坡数据中心，从机房往云走。"
+summary: "我是陈佳辉（Elvin Hui · 机房工程师佳辉），新加坡数据中心工程师，记录一线机房实操、CCNA/AWS 备考手记与 0 经验入行路径。"
+noads: true
 ---
 
-## 关于 Elvin Hui
+## 关于陈佳辉（Elvin Hui · 机房工程师佳辉）
 
-你好，我是 Elvin Hui。我是一名资深基础设施工程师，在企业级数据中心、云原生架构和网络安全领域拥有超过 10 年的实战经验。我持有思科认证网络助理工程师 (CCNA) 和 AWS 认证解决方案架构师证书。
+你好，我是陈佳辉（Elvin Hui），30 岁，目前在新加坡做数据中心工程师，驻场在 Alibaba Cloud 数据中心机房一线——日常工作就是服务器上架、布线、机房巡检、故障硬件更换和值班记录。我一边在机房现场干活，一边公开记录自己从物理机房往云方向走的过程：目前正在备考 **CCNA (200-301)** 和 **AWS Solutions Architect – Associate (SAA)**（均在备考中，尚未持证）。
 
-在我的职业生涯中，我设计、部署并排查了大量复杂的基础设施环境——从冷通道里的物理服务器上架，到跨多云构建零信任 Kubernetes 集群。
+这个网站是我写给 **0 经验想进数据中心的新人** 的实战手记：机房岗位到底每天在干什么、面试真正会问什么、以及如果重来一次我希望自己第一天就拿到的 90 天入行路线图。这里写的东西都来自我自己的值班现场、我自己的小主机 homelab 或我的备考笔记——没做过的事我会直接说没做过，不装专家。
 
-## SmartInfraLog 的初衷
+> **品牌说明（同一个人）：** 英文站 **SmartInfraLog** 与小红书账号 **「机房工程师佳辉」** 背后都是我本人（陈佳辉 / Elvin Hui），不是两个不同的团队或账号。
 
-建立 SmartInfraLog 源于一种挫败感：官方文档往往只展示“完美路径 (happy path)”，而当生产环境不可避免地崩溃时，工程师们只能靠自己摸黑排查。
+## 我只写这 3 件事
 
-这个博客是我的数字花园，我在这里将一线实战中的“踩坑记录”和来之不易的经验系统化。这里没有空洞的理论，只有可落地的、经历过实战检验的硬核技术指南。
+- **Data Center 入行与运维现场** — 0 经验怎么进新加坡数据中心、DC Technician / DC Engineer / NOC 岗位区别、机房日常实操、iDRAC / iLO / DCIM 现场手记
+- **网络与 Linux 基础** — CCNA (200-301) 备考手记、子网划分练习、CLI 排错与 Linux 常用命令
+- **往云走的路径（Cloud Path）** — AWS SAA 学习手记、小主机 Homelab Kubernetes 练习与 Python 自动化脚本
 
-## 涵盖领域
+## 新人从哪里开始看？
 
-- **数据中心与底层设施** — 硬件选型、散热、电力、机柜架构
-- **网络技术** — 路由、交换、CCNA/CCNP 进阶、网络自动化
-- **云原生与 DevOps** — AWS、GCP、Azure、Kubernetes、CI/CD 流水线
-- **网络安全** — 威胁检测、渗透测试、安全架构设计
-- **开发者工具** — 数据库调优、后端框架、效率工具
-- **AI/ML 基础设施** — GPU 计算、模型部署推理、MLOps
-- **SRE 与可观测性** — 监控系统、告警策略、故障响应
+- **第一次来？** 先去 [新人先看 (Start Here)](/zh/start-here/) 按顺序读 5 篇入行核心文章。
+- **想要每周照着做的清单？** 查看 [90 天入行计划](/zh/90-day-plan/)（留邮箱「入行」可领路线图）。
+- **投简历没回音或准备面试？** 查看 [1v1 咨询辅导](/zh/consult/)。
 
 ## 与我联系
 
+- 📕 **小红书**：机房工程师佳辉（评论「入行」领 90 天计划）
 - 🐙 **GitHub**: [github.com/elvinhui](https://github.com/elvinhui)
 - 💼 **LinkedIn**: [linkedin.com/in/tan-jia-hui-0a744979](https://www.linkedin.com/in/tan-jia-hui-0a744979/)
 - 📧 **邮箱**: [elvinhui0217@gmail.com](mailto:elvinhui0217@gmail.com)

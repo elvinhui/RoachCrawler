@@ -8,6 +8,10 @@ from jsonld_sanitizer import sanitize_directory
 AWS_REGION = os.getenv("AWS_REGION")
 AWS_S3_BUCKET = os.getenv("AWS_S3_BUCKET")
 
+if os.getenv("ENABLE_S3_CONTENT_PULL") != "1":
+    print("S3 content pull disabled (Git content/ is authoritative). Set ENABLE_S3_CONTENT_PULL=1 to enable.")
+    exit(0)
+
 if not AWS_S3_BUCKET:
     print("Error: AWS_S3_BUCKET environment variable is not set. Skipping download.")
     exit(0)

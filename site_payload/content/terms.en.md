@@ -3,11 +3,12 @@ title: "Terms of Service"
 layout: "single"
 url: "/terms/"
 summary: "Terms of Service for SmartInfraLog"
+noads: true
 ---
 
 ## Terms of Service
 
-**Last Updated**: July 2026
+**Last Updated**: November 2026
 
 Welcome to SmartInfraLog. By accessing and using this website, you agree to the following terms and conditions.
 
@@ -17,40 +18,36 @@ By using SmartInfraLog ("the Site"), you acknowledge that you have read, underst
 
 ### Intellectual Property
 
-All content published on SmartInfraLog — including articles, code snippets, diagrams, and images — is the intellectual property of SmartInfraLog unless otherwise stated. You may reference or quote content with proper attribution and a link back to the original article.
+All content published on SmartInfraLog — including field notes, study guides, code snippets, diagrams, and templates — is the intellectual property of SmartInfraLog unless otherwise stated. You may reference or quote content with proper attribution and a link back to the original article.
 
 ### Use of Content
 
 - **Personal Use**: You are free to read, bookmark, and share articles for personal and educational purposes.
-- **Commercial Use**: Republishing, redistributing, or selling content from SmartInfraLog without prior written permission is prohibited.
-- **Code Snippets**: Code examples provided in articles are offered as-is for educational purposes. Use them at your own risk in production environments.
+- **Commercial Use**: Republishing, redistributing, or selling content or digital templates from SmartInfraLog without prior written permission is prohibited.
+- **Code Snippets & Lab Notes**: Commands and examples provided in articles are offered as-is from personal study labs and field notes. Always test in a lab or staging environment before applying changes to production systems.
 
-### Disclaimer
+### Career Consultation & Digital Guides Disclaimer
 
-The technical information, guides, and tutorials on SmartInfraLog are provided for informational purposes only. While we strive for accuracy:
+- Career consultations, resume reviews, mock interviews, and digital study plans provide educational guidance, interview preparation, and learning roadmaps only.
+- SmartInfraLog is **not** a recruitment agency and does **not** guarantee job interviews, job offers, visa approvals, or certification pass results.
 
-- We make no guarantees about the completeness, reliability, or accuracy of the information.
-- Following any technical guide is at your own risk. Always test in a staging environment before applying changes to production systems.
-- SmartInfraLog is not liable for any damages resulting from the use of information on this site.
+### General Disclaimer
 
-### Third-Party Links
+The technical and career information on SmartInfraLog is provided for informational purposes only:
 
-Articles may contain links to external websites and resources. SmartInfraLog is not responsible for the content or privacy practices of these third-party sites.
+- We make no guarantees about the completeness, reliability, or accuracy of third-party vendor specifications or exam policies, which may change over time.
+- SmartInfraLog is not liable for any damages or losses resulting from the use of information on this site.
 
-### Advertising
+### Third-Party Links & Advertising
 
-SmartInfraLog may display advertisements through Google AdSense and other advertising partners. These ads are served by third parties and are governed by their respective privacy policies.
+Articles may contain links to external websites and documentation. SmartInfraLog is not responsible for the content or privacy practices of third-party sites. Non-consultation pages may display advertisements through Google AdSense and advertising partners governed by their respective privacy policies.
 
 ### Modifications
 
-We reserve the right to modify these Terms of Service at any time. Changes will be posted on this page with an updated revision date. Continued use of the Site after changes constitutes acceptance of the new terms.
-
-### Governing Law
-
-These terms are governed by and construed in accordance with applicable laws. Any disputes arising from these terms will be resolved through appropriate legal channels.
+We reserve the right to modify these Terms of Service at any time. Changes will be posted on this page with an updated revision date.
 
 ### Contact Us
 
-If you have questions about these Terms of Service, please contact us at:
+If you have questions about these Terms of Service, please contact:
 
 📧 **Email**: [elvinhui0217@gmail.com](mailto:elvinhui0217@gmail.com)

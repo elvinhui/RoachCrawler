@@ -3,6 +3,7 @@ title: "Privacy Policy"
 layout: "single"
 url: "/privacy/"
 summary: "Privacy Policy for SmartInfraLog"
+noads: true
 ---
 
 ## Privacy Policy

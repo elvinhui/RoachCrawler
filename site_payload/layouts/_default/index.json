@@ -1,5 +1,5 @@
 {{- $.Scratch.Add "index" slice -}}
-{{- range where site.RegularPages "Section" "posts" -}}
+{{- range where (where site.RegularPages "Section" "posts") "Params.noindex" "ne" true -}}
   {{- $cat := "" -}}
   {{- if isset .Params "categories" -}}
     {{- if gt (len .Params.categories) 0 -}}

@@ -3,6 +3,7 @@ title: "隐私协议"
 layout: "single"
 url: "/zh/privacy/"
 summary: "SmartInfraLog 隐私协议"
+noads: true
 ---
 
 ## 隐私协议

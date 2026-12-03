@@ -1,102 +1,158 @@
 {{ define "main" }}
-{{ $posts := where site.RegularPages "Section" "posts" }}
-{{ $recent := first 4 $posts }}
+{{ $allPosts := where (where site.RegularPages "Section" "posts") "Params.noindex" "ne" true }}
+{{ $newcomerPosts := where $allPosts "Params.newcomer" true }}
+{{ $fieldNotes := where $allPosts "Params.newcomer" "ne" true }}
 <main class="ops-home">
+  <!-- 1. Hero: Positioning + Two Main CTAs + Lead Magnet -->
   <section class="ops-home-wrap ops-hero">
     <div>
-      <span class="ops-badge"><span class="ops-dot"></span>SmartInfraLog</span>
-      <h1>{{ if eq .Lang "zh" }}数据中心自动化情报台{{ else }}Data Center Automation Desk{{ end }}</h1>
+      <span class="ops-badge"><span class="ops-dot"></span>SmartInfraLog · 机房工程师佳辉</span>
+      <h1>
+        {{ if eq .Lang "zh" }}
+        帮 0 经验的人进新加坡数据中心，从机房往云走。
+        {{ else }}
+        Helping zero-experience newcomers enter Singapore data centres — from the data hall toward cloud.
+        {{ end }}
+      </h1>
       <p class="ops-lead">
-        {{ if eq .Lang "zh" }}把 Data Center 趋势、Python 探针、AI 洗稿流水线和 DCIM 观察统一汇入一个高信号内容路由。少一点杂乱，多一点可执行的工程判断。{{ else }}A high-signal route for data center trends, Python probes, AI-assisted publishing pipelines, and DCIM field notes.{{ end }}
+        {{ if eq .Lang "zh" }}
+        我是陈佳辉（Elvin Hui），新加坡数据中心工程师（小红书「机房工程师佳辉」同本人）。这里只放我自己值班、小主机实验与 CCNA / AWS 备考的一线手记，以及 90 天入行计划与 1v1 咨询。
+        {{ else }}
+        I'm Elvin Hui (陈佳辉 · Xiaohongshu: 机房工程师佳辉), a Data Center Engineer working on-site in Singapore. Real notes from my shifts, homelab, and CCNA / AWS study path — plus a 90-day entry plan and 1-on-1 career coaching.
+        {{ end }}
       </p>
       <div class="ops-actions">
-        <a class="ops-action-primary" href="{{ if eq .Lang "zh" }}/zh/posts/{{ else }}/posts/{{ end }}">{{ if eq .Lang "zh" }}进入知识库{{ else }}Open Knowledge Base{{ end }}</a>
-        <a class="ops-action-secondary" href="{{ if eq .Lang "zh" }}/{{ else }}/zh/{{ end }}">{{ if eq .Lang "zh" }}English{{ else }}中文版本{{ end }}</a>
-      </div>
-      <div class="ops-stat-grid">
-        <div class="ops-stat">
-          <strong>{{ len $posts }}</strong>
-          <span>{{ if eq .Lang "zh" }}已发布文章{{ else }}Published{{ end }}</span>
-        </div>
-        <div class="ops-stat">
-          <strong>24/7</strong>
-          <span>{{ if eq .Lang "zh" }}自动路由{{ else }}Auto Route{{ end }}</span>
-        </div>
-        <div class="ops-stat">
-          <strong>DCIM</strong>
-          <span>{{ if eq .Lang "zh" }}核心专题{{ else }}Core Topic{{ end }}</span>
-        </div>
+        <a class="ops-action-primary" href="{{ if eq .Lang "zh" }}/zh/90-day-plan/{{ else }}/90-day-plan/{{ end }}">
+          {{ if eq .Lang "zh" }}领 90 天入行计划{{ else }}Get the 90-Day Entry Plan{{ end }}
+        </a>
+        <a class="ops-action-secondary" href="{{ if eq .Lang "zh" }}/zh/consult/{{ else }}/consult/{{ end }}">
+          {{ if eq .Lang "zh" }}预约 1v1 咨询{{ else }}Book 1-on-1 Consult{{ end }}
+        </a>
       </div>
     </div>
 
-    <aside class="ops-panel ops-panel-content" style="padding: 32px; align-self: stretch; display: flex; flex-direction: column; justify-content: center;">
-      <div class="ops-panel-head" style="background: transparent; border-bottom: 1px solid rgba(255,255,255,0.1); padding: 0 0 16px 0;">
-        <div class="ops-panel-title" style="font-size: 20px;">{{ if eq .Lang "zh" }}探索话题{{ else }}Explore Topics{{ end }}</div>
-      </div>
-      <div class="ops-tag-cloud">
-        {{ range $name, $taxonomy := .Site.Taxonomies.categories }}
-          <a href="{{ "/categories/" | relLangURL }}{{ $name | urlize }}" class="ops-tag">#{{ $name }} <span>{{ $taxonomy.Count }}</span></a>
-        {{ end }}
-      </div>
-      
-      <div class="ops-panel-head" style="background: transparent; border-bottom: 1px solid rgba(255,255,255,0.1); padding: 0 0 16px 0; margin-top: 40px;">
-        <div class="ops-panel-title" style="font-size: 20px;">{{ if eq .Lang "zh" }}精选推荐{{ else }}Featured Notes{{ end }}</div>
-      </div>
-      <div class="ops-featured-list">
-        {{ $featured := where $posts "Params.featured" true }}
-        {{ if eq (len $featured) 0 }}
-          {{ $featured = first 5 $posts }}
-        {{ else }}
-          {{ $featured = first 5 $featured }}
-        {{ end }}
-        {{ range $featured }}
-        <a href="{{ .Permalink }}" class="ops-featured-item">
-          <div class="ops-featured-title">{{ .Title }}</div>
-          <div class="ops-featured-meta">
-            {{ if isset .Params "categories" }}{{ index .Params.categories 0 }}{{ else }}Tech{{ end }} · {{ .Date.Format "Jan 2" }}
+    <aside class="ops-panel ops-panel-content" style="padding: 28px; align-self: stretch; display: flex; flex-direction: column; justify-content: space-between; gap: 24px;">
+      <div>
+        <div class="ops-panel-head" style="background: transparent; border-bottom: 1px solid rgba(255,255,255,0.1); padding: 0 0 14px 0;">
+          <div class="ops-panel-title" style="font-size: 18px;">
+            {{ if eq .Lang "zh" }}留邮箱「入行」，领 90 天计划{{ else }}Leave your email ("入行") for the 90-Day Plan{{ end }}
           </div>
-        </a>
-        {{ end }}
+        </div>
+        <p style="color: #a1a1aa; font-size: 14px; line-height: 1.65; margin: 14px 0 16px;">
+          {{ if eq .Lang "zh" }}
+          每周任务清单 + 3 个岗位对比 + 新人面试 10 问方向。无弹窗、不群发垃圾邮件，人工发到你邮箱。
+          {{ else }}
+          Weekly checklist, DC Technician vs DC Engineer vs NOC breakdown, and 10 newcomer interview questions. No popups, manual email delivery.
+          {{ end }}
+        </p>
+        <form class="ops-inline-lead" onsubmit="var e=this.elements['email'].value.trim();window.location.href='mailto:elvinhui0217@gmail.com?subject='+encodeURIComponent('入行 - 领取 90 天数据中心入行计划')+'&body='+encodeURIComponent('入行\n我的邮箱: '+e+'\n\n想领取 90 天数据中心入行计划。');return false;">
+          <input name="email" type="email" required placeholder="{{ if eq .Lang "zh" }}输入你的邮箱（备注「入行」）{{ else }}Enter your email (tag: 入行){{ end }}" />
+          <button type="submit" class="ops-action-primary" style="border:none;cursor:pointer;white-space:nowrap;">
+            {{ if eq .Lang "zh" }}领计划{{ else }}Send{{ end }}
+          </button>
+        </form>
+      </div>
+
+      <div>
+        <div class="ops-panel-head" style="background: transparent; border-bottom: 1px solid rgba(255,255,255,0.1); padding: 0 0 12px 0;">
+          <div class="ops-panel-title" style="font-size: 15px;">
+            {{ if eq .Lang "zh" }}专注 3 个方向{{ else }}3 Focused Topics{{ end }}
+          </div>
+        </div>
+        <div class="ops-tag-cloud">
+          {{ range .Site.Taxonomies.categories.ByCount }}
+            <a href="{{ .Page.RelPermalink }}" class="ops-tag">#{{ .Page.Title }} <span>{{ .Count }}</span></a>
+          {{ end }}
+        </div>
       </div>
     </aside>
   </section>
 
+  <!-- Entry Cards: Start Here / Consult / 90-Day Plan -->
   <section class="ops-home-wrap ops-section">
     <div class="ops-feature-grid">
-      <div class="ops-feature">
-        <small>{{ if eq .Lang "zh" }}发现{{ else }}Discover{{ end }}</small>
-        <h3>Signals</h3>
-        <p>{{ if eq .Lang "zh" }}跟踪基础设施、数据中心和自动化趋势。{{ else }}Track infrastructure and automation signals.{{ end }}</p>
-      </div>
-      <div class="ops-feature">
-        <small>{{ if eq .Lang "zh" }}重构{{ else }}Refine{{ end }}</small>
-        <h3>AI Drafting</h3>
-        <p>{{ if eq .Lang "zh" }}用 AI 把原始资料转成更可读的工程判断。{{ else }}Turn raw inputs into readable engineering notes.{{ end }}</p>
-      </div>
-      <div class="ops-feature">
-        <small>{{ if eq .Lang "zh" }}发布{{ else }}Publish{{ end }}</small>
-        <h3>Hugo Edge</h3>
-        <p>{{ if eq .Lang "zh" }}用静态站点把内容快速推到可访问入口。{{ else }}Ship static content to a fast public surface.{{ end }}</p>
-      </div>
+      <a class="ops-feature ops-feature-link" href="{{ if eq .Lang "zh" }}/zh/start-here/{{ else }}/start-here/{{ end }}">
+        <small>{{ if eq .Lang "zh" }}第一步{{ else }}Step 1{{ end }}</small>
+        <h3>{{ if eq .Lang "zh" }}新人先看 (Start Here){{ else }}Start Here{{ end }}</h3>
+        <p>{{ if eq .Lang "zh" }}5 篇 0 经验入行核心文章：怎么进、别投错岗、面试 10 问、90 天路线图、Python 自动化。{{ else }}5 core guides for zero-experience newcomers: how to enter, role differences, 10 interview questions, 90-day roadmap, Python notes.{{ end }}</p>
+      </a>
+      <a class="ops-feature ops-feature-link" href="{{ if eq .Lang "zh" }}/zh/consult/{{ else }}/consult/{{ end }}">
+        <small>{{ if eq .Lang "zh" }}1v1 辅导{{ else }}1-on-1 Coaching{{ end }}</small>
+        <h3>{{ if eq .Lang "zh" }}简历诊断 &amp; 入行陪跑{{ else }}1-on-1 Consult{{ end }}</h3>
+        <p>{{ if eq .Lang "zh" }}简历逐行改 + 模拟面试（RM149 测试价），或 90 天入行陪跑（RM499 测试价）。{{ else }}Line-by-line resume review + mock interview (RM149 test price) or 90-day entry coaching (RM499 test price).{{ end }}</p>
+      </a>
+      <a class="ops-feature ops-feature-link" href="{{ if eq .Lang "zh" }}/zh/90-day-plan/{{ else }}/90-day-plan/{{ end }}">
+        <small>{{ if eq .Lang "zh" }}路线图资料包{{ else }}Structured Kit{{ end }}</small>
+        <h3>{{ if eq .Lang "zh" }}90 天入行计划{{ else }}90-Day Plan{{ end }}</h3>
+        <p>{{ if eq .Lang "zh" }}每周任务清单 + 3 岗简历模板 + 面试题库 + CCNA/AWS 备考顺序（RM49–99 测试价）。{{ else }}Weekly checklist, 3 role resume templates, 10-question interview bank, and CCNA/AWS study path (RM49–99 test price).{{ end }}</p>
+      </a>
     </div>
 
+    <!-- 2. Start Here: 5 Newcomer Articles -->
     <div class="ops-section-head">
       <div>
-        <span class="ops-badge">{{ if eq .Lang "zh" }}最新文章{{ else }}Latest Posts{{ end }}</span>
-        <h2>{{ if eq .Lang "zh" }}最近更新的运维笔记{{ else }}Fresh Ops Notes{{ end }}</h2>
+        <span class="ops-badge">{{ if eq .Lang "zh" }}新人先看{{ else }}Start Here{{ end }}</span>
+        <h2>{{ if eq .Lang "zh" }}0 经验进新加坡数据中心必读 5 篇{{ else }}5 Must-Read Guides for Zero-Experience Entry{{ end }}</h2>
       </div>
-      <a class="ops-action-secondary" href="{{ if eq .Lang "zh" }}/zh/posts/{{ else }}/posts/{{ end }}">{{ if eq .Lang "zh" }}查看全部{{ else }}View all{{ end }}</a>
+      <a class="ops-action-secondary" href="{{ if eq .Lang "zh" }}/zh/start-here/{{ else }}/start-here/{{ end }}">{{ if eq .Lang "zh" }}查看完整顺序{{ else }}View reading order{{ end }}</a>
     </div>
 
     <div class="ops-post-grid">
-      {{ range $recent }}
+      {{ range $newcomerPosts.ByWeight }}
       <a class="ops-post-card" href="{{ .Permalink }}">
-        <span class="ops-post-date">{{ .Date.Format "Jan 2, 2006" }}</span>
+        <span class="ops-post-date">{{ .Params.seriesLabel | default "Start Here" }}</span>
         <h3>{{ .Title }}</h3>
-        <p style="display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">{{ .Summary | plainify | truncate 90 }}</p>
+        <p style="display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">{{ .Description | default (.Summary | plainify | truncate 110) }}</p>
       </a>
       {{ end }}
     </div>
+
+    <!-- 3. Consultation Block -->
+    <div class="ops-section-head">
+      <div>
+        <span class="ops-badge">{{ if eq .Lang "zh" }}1v1 咨询入口{{ else }}1-on-1 Consultation{{ end }}</span>
+        <h2>{{ if eq .Lang "zh" }}需要针对你个人背景改简历或练面试？{{ else }}Want Personal Feedback on Your Resume or Interviews?{{ end }}</h2>
+      </div>
+      <a class="ops-action-secondary" href="{{ if eq .Lang "zh" }}/zh/consult/{{ else }}/consult/{{ end }}">{{ if eq .Lang "zh" }}查看咨询详情与流程{{ else }}See full details &amp; process{{ end }}</a>
+    </div>
+
+    <div class="ops-pricing-grid">
+      <div class="ops-pricing-card">
+        <small>{{ if eq .Lang "zh" }}测试价 · 60 分钟线上{{ else }}Test Price · 60 min online{{ end }}</small>
+        <h3>{{ if eq .Lang "zh" }}1v1 简历诊断 + 模拟面试{{ else }}1-on-1 Resume Review + Mock Interview{{ end }}</h3>
+        <div class="ops-price">RM149 <span>/ {{ if eq .Lang "zh" }}次{{ else }}session{{ end }}</span></div>
+        <p>{{ if eq .Lang "zh" }}简历逐行修改 + 新人高频 10 问模拟面试 + 新加坡数据中心投递策略，会后附要点总结。{{ else }}Line-by-line resume rewrite + 10-question mock interview + application strategy, with written notes after the call.{{ end }}</p>
+        <a class="ops-action-primary" href="{{ if eq .Lang "zh" }}/zh/consult/{{ else }}/consult/{{ end }}" style="margin-top:16px;display:inline-flex;">{{ if eq .Lang "zh" }}了解并预约 →{{ else }}Details &amp; Book →{{ end }}</a>
+      </div>
+      <div class="ops-pricing-card">
+        <small>{{ if eq .Lang "zh" }}测试价 · 90 天线上 + 文字跟进{{ else }}Test Price · 90 days online + text follow-up{{ end }}</small>
+        <h3>{{ if eq .Lang "zh" }}90 天入行陪跑{{ else }}90-Day Entry Coaching{{ end }}</h3>
+        <div class="ops-price">RM499 <span>/ {{ if eq .Lang "zh" }}期{{ else }}program{{ end }}</span></div>
+        <p>{{ if eq .Lang "zh" }}按你的背景定制 90 天路线图 + 每周进度检查 + 投递与面试复盘调整（不保证录用，只给真实路径和准备）。{{ else }}Custom 90-day roadmap + weekly check-ins + application &amp; interview adjustments. (No job guarantee — honest path and prep only.){{ end }}</p>
+        <a class="ops-action-secondary" href="{{ if eq .Lang "zh" }}/zh/consult/{{ else }}/consult/{{ end }}" style="margin-top:16px;display:inline-flex;">{{ if eq .Lang "zh" }}了解并预约 →{{ else }}Details &amp; Book →{{ end }}</a>
+      </div>
+    </div>
+
+    <!-- 4. Technical Field Notes (Only KEEP + Active REWRITE survivors) -->
+    {{ if gt (len $fieldNotes) 0 }}
+    <div class="ops-section-head">
+      <div>
+        <span class="ops-badge">{{ if eq .Lang "zh" }}机房与备考手记{{ else }}Field Notes &amp; Study Guides{{ end }}</span>
+        <h2>{{ if eq .Lang "zh" }}精选运维实操与学习笔记{{ else }}Selected Data Hall Ops &amp; Cloud Study Notes{{ end }}</h2>
+      </div>
+      <a class="ops-action-secondary" href="{{ if eq .Lang "zh" }}/zh/posts/{{ else }}/posts/{{ end }}">{{ if eq .Lang "zh" }}查看全部文章{{ else }}View all posts{{ end }}</a>
+    </div>
+
+    <div class="ops-post-grid">
+      {{ range $fieldNotes }}
+      <a class="ops-post-card" href="{{ .Permalink }}">
+        <span class="ops-post-date">{{ .Date.Format "Jan 2, 2006" }}{{ with .Params.categories }} · {{ index . 0 }}{{ end }}</span>
+        <h3>{{ .Title }}</h3>
+        <p style="display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">{{ .Description | default (.Summary | plainify | truncate 100) }}</p>
+      </a>
+      {{ end }}
+    </div>
+    {{ end }}
   </section>
 </main>
 {{ end }}
