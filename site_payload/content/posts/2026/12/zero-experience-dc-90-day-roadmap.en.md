@@ -5,11 +5,14 @@ draft: false
 newcomer: true
 weight: 4
 seriesLabel: "Start Here #4"
-author: "Elvin Hui (陈佳辉)"
+author: "NOC Engineer in Singapore"
 description: "A 90-day plan for zero-experience newcomers aiming for a Singapore data centre role — 1 hour a day across 3 months with Day 30, 60, and 90 checkpoints."
 summary: "A realistic 90-day preparation plan (1 hour a day) to get ready for Singapore data centre entry roles: direction in Month 1, foundations and resume in Month 2, applications and interviews in Month 3."
 categories: ["Data Center"]
 tags: ["Data Center", "90-Day Roadmap", "Linux", "CCNA"]
+cover:
+  image: "/images/covers/n4-90day-timeline-en.png"
+  alt: "Zero Experience to Singapore Data Centre in 90 Days"
 ---
 
 People keep asking me: with zero experience, how long does it take to get into a data centre?

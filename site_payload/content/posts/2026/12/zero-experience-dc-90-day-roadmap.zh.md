@@ -5,11 +5,14 @@ draft: false
 newcomer: true
 weight: 4
 seriesLabel: "新人必读 #4"
-author: "陈佳辉 (Elvin Hui)"
+author: "新加坡数据中心 NOC 工程师"
 description: "0 经验进新加坡数据中心的 90 天路线图：每天 1 小时，第 1 个月定方向、第 2 个月打基础与改简历、第 3 个月投简历与准备面试。"
 summary: "给 0 经验新人的 90 天数据中心入行计划，不用每天学 8 小时，每天 1 小时即可按 30/60/90 天检查点推进。"
 categories: ["Data Center"]
 tags: ["数据中心入行", "90 天路线图", "Linux", "CCNA"]
+cover:
+  image: "/images/covers/n4-90day-timeline.png"
+  alt: "0 经验进新加坡数据中心，90 天路线图"
 ---
 
 很多人问我：0 经验，到底要多久才能进数据中心？

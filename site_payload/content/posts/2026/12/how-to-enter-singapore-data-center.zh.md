@@ -5,11 +5,14 @@ draft: false
 newcomer: true
 weight: 1
 seriesLabel: "新人必读 #1"
-author: "陈佳辉 (Elvin Hui)"
+author: "新加坡数据中心 NOC 工程师"
 description: "从 software programmer、机场地勤转行进新加坡数据中心的真实经历：等了两个月、面试三块问题、机房最怕的事与给 0 经验新人的话。"
 summary: "记录我 2026 年 2 月进入新加坡数据中心的真实入行经历：为什么转行、投简历等两个月、面试怎么答 CPU/GPU 与服务器配件，以及机房 SOP 的真实体验。"
 categories: ["Data Center"]
 tags: ["数据中心入行", "新加坡", "机房工程师"]
+cover:
+  image: "/images/covers/n1-entry-story.png"
+  alt: "我的入行经历：从写代码、机场地勤，到新加坡数据中心"
 ---
 
 ## 我是怎么进数据中心的

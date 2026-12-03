@@ -22,7 +22,7 @@
         <span>{{ if eq .Lang "zh" }}更新于 {{ .Lastmod.Format "2006-01-02" }}{{ else }}Updated {{ .Lastmod.Format "Jan 2, 2006" }}{{ end }}</span>
         {{ end }}
         <span>·</span>
-        <span class="post-meta-author">Elvin Hui (陈佳辉)</span>
+        <span class="post-meta-author">{{ .Params.author | default (cond (eq .Lang "zh") "新加坡数据中心 NOC 工程师" "NOC Engineer in Singapore") }}</span>
         {{ with .Params.categories }}
         <span>·</span>
         <span class="post-meta-category">{{ index . 0 }}</span>

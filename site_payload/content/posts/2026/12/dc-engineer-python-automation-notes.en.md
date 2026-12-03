@@ -5,11 +5,14 @@ draft: false
 newcomer: true
 weight: 5
 seriesLabel: "Start Here #5"
-author: "Elvin Hui (陈佳辉)"
+author: "NOC Engineer in Singapore"
 description: "How a Singapore data centre NOC engineer turns saved videos into Obsidian PARA notes and working automation tools — including a server status polling and auto-ticketing example."
 summary: "My real learning and automation flow: Douyin/Bilibili → Telegram → Obsidian (PARA) → AI digestion → working small tools, with a desensitised server status polling + auto-ticketing example."
 categories: ["Cloud & DevOps"]
 tags: ["Python", "Automation", "Cloud Path", "Data Center"]
+cover:
+  image: "/images/covers/n5-python-en.png"
+  alt: "A Data Centre Engineer's Python Automation Notes: From Watching Videos to a Working Project"
 ---
 
 People ask me: as a data centre engineer, what's the point of knowing how to code?

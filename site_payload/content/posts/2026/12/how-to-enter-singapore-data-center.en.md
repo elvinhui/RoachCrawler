@@ -5,11 +5,14 @@ draft: false
 newcomer: true
 weight: 1
 seriesLabel: "Start Here #1"
-author: "Elvin Hui (陈佳辉)"
+author: "NOC Engineer in Singapore"
 description: "How I moved from software programming and airport ground handling into a Singapore data centre in February 2026 — waiting two months, what the interview asked, and life inside the data hall."
 summary: "My real journey into a Singapore data centre as an NOC Engineer: why I switched, waiting two months for a reply, the server-parts and CPU/GPU interview questions, and following SOPs."
 categories: ["Data Center"]
 tags: ["Data Center", "Singapore", "Career Entry"]
+cover:
+  image: "/images/covers/n1-entry-story-en.png"
+  alt: "My Journey In: From Writing Code and Airport Ground Handling to a Singapore Data Centre"
 ---
 
 ## How I got into data centres

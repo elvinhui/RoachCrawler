@@ -5,11 +5,14 @@ draft: false
 newcomer: true
 weight: 5
 seriesLabel: "新人必读 #5"
-author: "陈佳辉 (Elvin Hui)"
+author: "新加坡数据中心 NOC 工程师"
 description: "新加坡数据中心 NOC 工程师的学习与自动化流程：抖音/B站 → Telegram → Obsidian（PARA）→ AI 消化 → 做成能用的小工具（含服务器状态轮询+自动建单示例）。"
 summary: "分享我在机房如何把日常刷到的技术视频变成能用的自动化小工具：Telegram 中转、Obsidian PARA 分类、AI 辅助消化，以及一个假数据轮询+自动建单实例。"
 categories: ["Cloud & DevOps"]
 tags: ["Python", "自动化", "往云走", "机房工程师"]
+cover:
+  image: "/images/covers/n5-python.png"
+  alt: "数据中心工程师的 Python 自动化手记：从刷视频到能用的项目"
 ---
 
 很多人问我：数据中心工程师，会写代码到底有什么用？

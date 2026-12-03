@@ -5,11 +5,14 @@ draft: false
 newcomer: true
 weight: 2
 seriesLabel: "Start Here #2"
-author: "Elvin Hui (陈佳辉)"
+author: "NOC Engineer in Singapore"
 description: "What's the difference between DC Technician, DC Engineer, and NOC — and which role zero-experience newcomers should apply for first."
 summary: "Clear breakdown of DC Technician (smart hands), DC Engineer (tickets, SLA, SOP), and NOC (monitoring & incident response), plus shift patterns and where to start with zero experience."
 categories: ["Data Center"]
 tags: ["Data Center", "DC Technician", "DC Engineer", "NOC"]
+cover:
+  image: "/images/covers/n2-roles-en.png"
+  alt: "DC Technician vs DC Engineer vs NOC: What's the Difference?"
 ---
 
 People keep asking me: DC Technician, DC Engineer, NOC — what's the difference between these three roles? And with zero experience, which one should you apply for first?

@@ -5,11 +5,14 @@ draft: false
 newcomer: true
 weight: 3
 seriesLabel: "Start Here #3"
-author: "Elvin Hui (陈佳辉)"
+author: "NOC Engineer in Singapore"
 description: "10 interview questions zero-experience newcomers should practise before applying for DC Technician, DC Engineer, or NOC roles — with clear, practical answer frameworks."
 summary: "Practise these 10 core data centre interview questions in your own words: self-introduction, transferable experience, CPU vs GPU, offline troubleshooting order, and SOP/ticket scenarios."
 categories: ["Data Center"]
 tags: ["Data Center", "Interview", "Career Entry"]
+cover:
+  image: "/images/covers/n3-interview-en.png"
+  alt: "10 Interview Questions Newcomers Get Asked for Data Centre Roles"
 ---
 
 Before you apply for DC Technician / NOC roles, practise these 10 questions. You don't need to memorise standard answers. Being able to explain them in your own words is enough.

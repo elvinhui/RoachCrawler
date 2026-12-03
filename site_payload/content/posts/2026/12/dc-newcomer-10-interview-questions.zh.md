@@ -5,11 +5,14 @@ draft: false
 newcomer: true
 weight: 3
 seriesLabel: "新人必读 #3"
-author: "陈佳辉 (Elvin Hui)"
+author: "新加坡数据中心 NOC 工程师"
 description: "投 DC Technician / NOC 之前先练熟的 10 个高频面试问题与回答思路：自我介绍、个人经历、CPU vs GPU、断网排查顺序、拔线与工单原则。"
 summary: "整理新人进数据中心最常被问到的 10 个问题，不用背标准答案，掌握按顺序讲清楚和按 SOP/工单做事的回答框架。"
 categories: ["Data Center"]
 tags: ["数据中心入行", "面试", "新加坡"]
+cover:
+  image: "/images/covers/n3-interview.png"
+  alt: "新人进数据中心，面试最常被问的 10 个问题"
 ---
 
 投 DC Technician / NOC 之前，先把这 10 个问题练熟。不用背标准答案，能用自己的话讲清楚，就够了。

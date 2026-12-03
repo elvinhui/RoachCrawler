@@ -5,11 +5,14 @@ draft: false
 newcomer: true
 weight: 2
 seriesLabel: "新人必读 #2"
-author: "陈佳辉 (Elvin Hui)"
+author: "新加坡数据中心 NOC 工程师"
 description: "拆解新加坡数据中心三个常见岗位（DC Technician、DC Engineer、NOC）的区别、排班方式，以及 0 经验新人应该先投哪一个。"
 summary: "讲清楚 DC Technician（smart hands 动手修机器）、DC Engineer（SLA 与 SOP 流程）与 NOC（监控状态与突发介入）的区别，帮 0 经验新人选对投递方向。"
 categories: ["Data Center"]
 tags: ["数据中心入行", "DC Technician", "DC Engineer", "NOC"]
+cover:
+  image: "/images/covers/n2-roles.png"
+  alt: "DC Technician / DC Engineer / NOC，到底有什么区别"
 ---
 
 很多人问我：DC Technician、DC Engineer、NOC，这三个岗到底有什么区别？0 经验应该先投哪个？
