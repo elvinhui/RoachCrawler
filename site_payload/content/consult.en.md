@@ -27,7 +27,7 @@ If you want to enter Singapore data centres with zero experience — or you are 
 
 ## Who I Am
 
-I'm **Elvin Hui (陈佳辉 · Xiaohongshu: 机房工程师佳辉)**, a Data Center Engineer working on-site in Singapore. I'm also studying for CCNA (200-301) and AWS SAA while documenting the real day-to-day path from the data hall toward cloud. Read my full background on the [About page](/about/).
+I'm **Elvin Hui (陈佳辉 · Xiaohongshu: 机房工程师佳辉)**, a NOC Engineer working on-site in Singapore. I'm also studying for CCNA (200-301) and AWS SAA while documenting the real day-to-day path from the data hall toward cloud. Read my full background on the [About page](/about/).
 
 ---
 

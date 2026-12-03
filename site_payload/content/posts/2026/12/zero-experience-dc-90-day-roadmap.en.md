@@ -19,7 +19,7 @@ People keep asking me: with zero experience, how long does it take to get into a
 
 Here is a 90-day plan you can actually follow. You don't need 8 hours a day. One hour a day is enough.
 
-I'm Jia Hui. I work as a data centre engineer in Singapore. I walked this path myself.
+I'm Jia Hui. I work as a NOC engineer in Singapore. I walked this path myself.
 
 ## Month 1: Get the direction right first, don't study randomly
 

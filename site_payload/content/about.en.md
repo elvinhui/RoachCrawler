@@ -2,14 +2,14 @@
 title: "About"
 layout: "single"
 url: "/about/"
-description: "About Elvin Hui (陈佳辉 · 机房工程师佳辉) — Data Center Engineer in Singapore sharing real field notes for zero-experience newcomers entering data centres and moving toward cloud."
-summary: "Hi, I'm Elvin Hui (陈佳辉 · 机房工程师佳辉), a Data Center Engineer in Singapore sharing field notes for zero-experience newcomers entering data centres and moving toward cloud."
+description: "About Elvin Hui (陈佳辉 · 机房工程师佳辉) — NOC Engineer in Singapore sharing real field notes for zero-experience newcomers entering data centres and moving toward cloud."
+summary: "Hi, I'm Elvin Hui (陈佳辉 · 机房工程师佳辉), a NOC Engineer in Singapore sharing field notes for zero-experience newcomers entering data centres and moving toward cloud."
 noads: true
 ---
 
 ## About Elvin Hui (陈佳辉 · 机房工程师佳辉)
 
-Hi, I'm Elvin Hui (陈佳辉). I'm a Data Center Engineer in Singapore, working on-site at Alibaba Cloud data centre sites — racking, cabling, patrols, hardware swaps, and keeping the halls running. I'm learning in public while I move from the data hall toward cloud: currently studying for CCNA (200-301) and AWS Solutions Architect – Associate.
+Hi, I'm Elvin Hui (陈佳辉). I'm a NOC Engineer in Singapore, working on-site at Alibaba Cloud data centre sites — racking, cabling, patrols, hardware swaps, and keeping the halls running. I'm learning in public while I move from the data hall toward cloud: currently studying for CCNA (200-301) and AWS Solutions Architect – Associate.
 
 This site is my field notebook for people with zero experience who want to enter data centres: what the jobs actually are, what the interviews ask, and the 90-day path I wish I had. Everything here is from my own shifts, my homelab, or my study notes — if I haven't done it, I say so.
 

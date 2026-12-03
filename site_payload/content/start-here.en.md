@@ -9,7 +9,7 @@ noads: true
 
 ## Welcome — Start Here
 
-Hi, I'm **Elvin Hui (陈佳辉 · Xiaohongshu: 机房工程师佳辉)**, a Data Center Engineer working on-site in Singapore.
+Hi, I'm **Elvin Hui (陈佳辉 · Xiaohongshu: 机房工程师佳辉)**, a NOC Engineer working on-site in Singapore.
 
 If you are starting from zero and want to break into Singapore data centres — and eventually grow from the data hall toward cloud — read these **5 entry guides in order**:
 
