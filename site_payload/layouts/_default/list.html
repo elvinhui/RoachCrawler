@@ -11,7 +11,7 @@
           {{ .Title }}
         </h1>
         <p class="posts-subtitle">
-          {{ if eq .Lang "zh" }}帮 0 经验的人进新加坡数据中心，从机房往云走。一线运维手记、CCNA / AWS 备考笔记与新人入行指南。{{ else }}Field notes from a Data Center Engineer in Singapore — entry guides for zero-experience newcomers, data hall ops, CCNA/AWS study notes, and Python automation.{{ end }}
+          {{ if eq .Lang "zh" }}帮 0 经验的人进新加坡数据中心，从机房往云走。一线运维手记、CCNA / AWS 备考笔记与新人入行指南。{{ else }}Field notes from a NOC Engineer in Singapore — entry guides for zero-experience newcomers, data hall ops, CCNA/AWS study notes, and Python automation.{{ end }}
         </p>
       </div>
       <a class="ops-button-secondary" href="{{ if eq .Lang "zh" }}/zh/{{ else }}/{{ end }}">{{ if eq .Lang "zh" }}返回首页{{ else }}Back Home{{ end }}</a>
@@ -55,7 +55,7 @@
               <img src="/avatar.png" alt="Elvin Hui" class="post-card-avatar" />
               <div>
                 <p class="post-card-author-name">Elvin Hui (陈佳辉)</p>
-                <p class="post-card-author-role">{{ if eq $.Lang "zh" }}新加坡数据中心工程师{{ else }}Data Center Engineer (SG){{ end }}</p>
+                <p class="post-card-author-role">{{ if eq $.Lang "zh" }}新加坡数据中心 NOC 工程师{{ else }}NOC Engineer (SG){{ end }}</p>
               </div>
             </div>
             <span class="post-card-arrow">&nearr;</span>
