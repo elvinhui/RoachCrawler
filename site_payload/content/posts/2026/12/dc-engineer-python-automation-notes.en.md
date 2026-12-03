@@ -1,47 +1,77 @@
 ---
-title: "Do Data Centre Engineers Write Code? My Python Automation Field Notes"
+title: "A Data Centre Engineer's Python Automation Notes: From Watching Videos to a Working Project"
 date: 2026-12-03T08:20:00+08:00
 draft: false
 newcomer: true
 weight: 5
 seriesLabel: "Start Here #5"
 author: "Elvin Hui (陈佳辉)"
-description: "Skeleton outline (pending author's first-hand notes): how a data centre engineer uses Python for practical automation and Obsidian note workflows while moving toward cloud."
-summary: "Entry guide #5 on using Python automation as a data centre engineer — outline ready for Elvin Hui's desensitized scripts, Obsidian draft-to-ready screenshots, and time saved."
+description: "How a Singapore data centre NOC engineer turns saved videos into Obsidian PARA notes and working automation tools — including a server status polling and auto-ticketing example."
+summary: "My real learning and automation flow: Douyin/Bilibili → Telegram → Obsidian (PARA) → AI digestion → working small tools, with a desensitised server status polling + auto-ticketing example."
 categories: ["Cloud & DevOps"]
 tags: ["Python", "Automation", "Cloud Path", "Data Center"]
 ---
 
-> **Status: Outline / Skeleton (Pending First-Hand Draft by Elvin Hui)**
-> *Source: Xiaohongshu Note #6 & Obsidian draft-to-ready workflow. Scripts, screenshots, and real time-saved figures to be added by the author.*
+People ask me: as a data centre engineer, what's the point of knowing how to code?
 
-## Table of Contents
+My answer is: it's not about writing difficult programs. It's about turning something you do every day into a tool you write once and keep using.
 
-1. Why Learning Basic Python Separates You from "Cables-Only" Roles
-2. What I Actually Automate (Desensitized Script Walkthrough)
-3. My Obsidian `draft → ready` Workflow
-4. Real Time Saved & Lessons Learned
-5. How This Connects to Moving from the Data Hall Toward Cloud
+This is how I learn, and how I work.
+
+## My flow: Douyin / Bilibili → Telegram → Obsidian → AI → Note → Project
+
+**Step 1: When I see good material, save it first**
+
+When I see a good tech video or tutorial on Douyin or Bilibili, I don't rush to finish watching it. I save it first. Save it when you see it, or you'll lose it.
+
+**Step 2: Use Telegram as a transfer station**
+
+I send what I saved to Telegram first. Telegram is my inbox. I can send from my phone or my computer, and deal with it when I have time, without interrupting what I'm doing now.
+
+**Step 3: Into Obsidian**
+
+From Telegram, it goes into Obsidian. Obsidian is my second brain. All my notes and material live here.
+
+**Step 4: Let AI digest it first**
+
+Once the material is in Obsidian, I let AI digest it and generate a note. I'm not letting AI learn for me. I'm letting AI make long things short and messy things organised first, then I read it again and rewrite it in my own words.
+
+**Step 5: Build a project from my own idea**
+
+Once I understand the note, I can build a project from my own idea. Not copying a tutorial, but changing it into something I can actually use at work. For example, an inspection script, or a tool for organising tickets. Change it a bit, and it works in the data hall.
+
+## Why I use PARA
+
+My Obsidian is organised in PARA format:
+
+- **Projects:** things I'm working on now, with a deadline
+- **Areas:** things I always have to maintain, like data centre operations or CCNA study
+- **Resources:** material I might use later — tutorials, videos, articles all go here
+- **Archives:** things that are done and no longer active. They go here, not deleted.
+
+The benefit is: when I look for something, I don't have to remember what it was called. I just have to remember which category it belongs to, and I can find it. What I learned doesn't get lost, and projects I did don't sink to the bottom.
+
+## One line for zero-experience you
+
+Knowing how to code doesn't mean you have to become a programmer. It means you have one more tool than other people in the data hall.
+
+Save the videos you watch every day, digest them, turn them into a small project you can use. After three months, you won't just have a resume. You'll have things you can actually show.
+
+## A real example: server status polling + automatic ticketing
+
+This is a small tool I built myself. It uses fake data only. Real data-centre data, IPs and hostnames are never published.
+
+It does three simple things:
+
+1. **Keep polling server status:** it regularly fetches server status and checks for anything abnormal
+2. **Create a ticket automatically when it finds a problem:** once it finds a problem, no one has to watch it — the system creates a ticket automatically and writes the problem down clearly
+3. **Engineers can pick up tickets themselves:** once the ticket is created, engineers look at it themselves and take it. No one has to wait to be assigned.
+
+Before, a person watched the monitoring, found a problem, and created a ticket by hand. Now the machine watches first, and people only handle the real problems. The time saved can go into learning something else.
+
+The data is fake. The thinking is real. A zero-experience newcomer can start from a small tool like this too: get it running first, then add features slowly.
 
 ---
 
-## 1. Why Basic Python Matters for Data Centre Engineers
-
-`[TODO: 业主填入小红书笔记 #6 核心观点 — 为什么机房工程师学一点 Python 就能明显拉开差距、并自然过渡到云和自动化方向。]`
-
-## 2. My Desensitized Python Script Example
-
-`[TODO: 业主贴入脱敏后的真实 Python 脚本（绝不含任何公司/机房敏感 IP、路径或凭证）]`
-
-## 3. My Obsidian `draft → ready` Workflow
-
-`[TODO: 业主插入 Obsidian draft → ready 流程截图与步骤说明]`
-
-## 4. Real Time Saved & Next Steps Toward Cloud
-
-`[TODO: 业主填入真实省下的时间（不要估算编造，写你实际体验）以及接下来往 AWS / Cloud 方向走的衔接方式。]`
-
----
-
-- Related technical guide: [iDRAC 9 & HPE iLO Redfish REST API Tutorial](/posts/idrac-9-rest-api-tutorial/)
-- Return to [Start Here](/start-here/) or check [1-on-1 Consult](/consult/)
+- Related guides: [Start Here](/start-here/) · [iDRAC 9 & HPE iLO Redfish REST API Tutorial](/posts/idrac-9-rest-api-tutorial/)
+- Want the full kit or 1-on-1 help? [90-Day Entry Plan](/90-day-plan/) · [1-on-1 Consult](/consult/)
