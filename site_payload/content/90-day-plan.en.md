@@ -26,25 +26,18 @@ noads: true
 
 ---
 
-## Leave Your Email ("入行") to Get the Starter 90-Day Plan
+## Get the Free 90-Day Plan PDF
 
-Same hook as Xiaohongshu (**机房工程师佳辉**): leave your email with **"入行"** and I will send the starter 90-day plan manually. No popups, no spam.
+The 2-page starter PDF (**Zero-Experience Singapore Data Centre 90-Day Roadmap**, covering Months 1–3 and Day 30 / 60 / 90 checkpoints) is ready.
 
-<form class="ops-contact-form" onsubmit="var e=this.elements['email'].value.trim(),g=this.elements['goal'].value;window.location.href='mailto:elvinhui0217@gmail.com?subject='+encodeURIComponent('入行 - 领取 90 天数据中心入行计划')+'&body='+encodeURIComponent('入行\nEmail: '+e+'\nInterest: '+g+'\n\nPlease send me the 90-Day Entry Plan.');return false;">
-  <!-- [TODO: 业主如需接入邮件订阅表单，替换 action 并移除 onsubmit] -->
-  <div class="ops-form-row">
-    <label for="en-p-email">Your Email</label>
-    <input id="en-p-email" name="email" type="email" required placeholder="you@example.com" />
-  </div>
-  <div class="ops-form-row">
-    <label for="en-p-goal">What do you want?</label>
-    <select id="en-p-goal" name="goal">
-      <option value="Free 90-Day Entry Plan (入行)">Send me the Starter 90-Day Entry Plan ("入行")</option>
-      <option value="Notify me when Full Kit (RM49-99 Test Price) launches">Notify me when the Full Kit (RM49–99 Test Price) launches</option>
-    </select>
-  </div>
-  <button type="submit" class="ops-action-primary" style="border:none;cursor:pointer;">Request 90-Day Plan ("入行") →</button>
-</form>
+Same hook as Xiaohongshu (**机房工程师佳辉**): send **"入行"** via WhatsApp or email. No popups, no automated email blasts — I send the PDF manually.
+
+<div class="ops-actions" style="margin: 20px 0 16px; display: flex; flex-wrap: wrap; gap: 12px;">
+  <a class="ops-action-primary" href="https://wa.me/601155814273" target="_blank" rel="noopener noreferrer">留邮箱 / WhatsApp‘入行’领 90 天计划 PDF →</a>
+</div>
+
+- 💬 **WhatsApp**: Tap the button above and send **"入行"** — I will manually send you the PDF.
+- 📧 **Email**: Prefer email? Send **"入行"** to [elvinhui0217@gmail.com](mailto:elvinhui0217@gmail.com) and I will reply with the PDF manually.
 
 ---
 
