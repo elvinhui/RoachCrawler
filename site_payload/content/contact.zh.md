@@ -42,7 +42,7 @@ noads: true
 ### 其他联系方式
 
 - 📧 **邮箱**：[elvinhui0217@gmail.com](mailto:elvinhui0217@gmail.com)（通常 48 小时内人工回复）
-- 💬 **WhatsApp**：`[TODO: 业主填入马来西亚 WhatsApp 联系号码 / wa.me 链接]`
+- 💬 **WhatsApp**：<a class="ops-action-secondary" href="https://wa.me/601155814273" target="_blank" rel="noopener noreferrer" style="display:inline-flex;padding:6px 14px;font-size:14px;">点击打开 WhatsApp 对话 →</a>
 - 📕 **小红书**：**机房工程师佳辉**（评论「入行」私信发 90 天计划）
 - 🐙 **GitHub**: [github.com/elvinhui](https://github.com/elvinhui)
 - 💼 **LinkedIn**: [linkedin.com/in/tan-jia-hui-0a744979](https://www.linkedin.com/in/tan-jia-hui-0a744979/)

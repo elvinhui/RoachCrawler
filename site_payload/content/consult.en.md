@@ -40,12 +40,20 @@ I'm **Elvin Hui (陈佳辉 · Xiaohongshu: 机房工程师佳辉)**, a Data Cent
 | **1-on-1 Resume Review + Mock Interview** | Line-by-line resume edits + 10-question newcomer mock interview + targeted application strategy | **RM149 / session** *(Test Price)* | 60 minutes, online |
 | **90-Day Entry Coaching** | Tailored 90-day roadmap + weekly progress check-ins + application & interview strategy adjustments | **RM499 / program** *(Test Price)* | 90 days, online + text follow-up |
 
+<div class="ops-actions" style="margin: 20px 0 8px; display: flex; flex-wrap: wrap; gap: 12px;">
+  <a class="ops-action-primary" href="https://wa.me/601155814273?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E9%A2%84%E7%BA%A6%201v1%20%E7%AE%80%E5%8E%86%E8%AF%8A%E6%96%AD%20%2B%20%E6%A8%A1%E6%8B%9F%E9%9D%A2%E8%AF%95%EF%BC%88RM149%EF%BC%89" target="_blank" rel="noopener noreferrer">Book 1-on-1 via WhatsApp (RM149) →</a>
+  <a class="ops-action-secondary" href="https://wa.me/601155814273?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%2090%20%E5%A4%A9%E5%85%A5%E8%A1%8C%E9%99%AA%E8%B7%91%EF%BC%88RM499%EF%BC%89" target="_blank" rel="noopener noreferrer">Ask About 90-Day Coaching via WhatsApp (RM499) →</a>
+</div>
+
 ---
 
 ## How Booking Works
 
-1. **Request a slot:** Submit your email / WhatsApp and brief background below.
-2. **Manual confirmation:** I will reply personally to confirm a time slot and share manual payment instructions (Malaysia-based settlement — `[TODO: 业主确认手动收款说明与可预约时段]`).
+1. **Message on WhatsApp or submit the form below:** Share your current background and main blocker.
+2. **Manual confirmation & payment:** I will reply personally to confirm a time slot.
+
+> 付款：马来西亚银行转账 / DuitNow，马币付款。DuitNow：01155814273（RYT Bank）。请先 WhatsApp 我确认时间，付款后请发截图，我发收据再约时间。
+
 3. **60-minute call:** We review your resume line by line, run mock interview questions, and set your action plan.
 4. **Written summary:** You receive a concise post-call takeaway sheet so you know exactly what to execute next.
 
@@ -79,7 +87,7 @@ I'm **Elvin Hui (陈佳辉 · Xiaohongshu: 机房工程师佳辉)**, a Data Cent
 </form>
 
 - 📧 **Direct Email**: [elvinhui0217@gmail.com](mailto:elvinhui0217@gmail.com)
-- 💬 **WhatsApp**: `[TODO: 业主填入马来西亚 WhatsApp 预约链接]`
+- 💬 **WhatsApp**: <a class="ops-action-secondary" href="https://wa.me/601155814273" target="_blank" rel="noopener noreferrer" style="display:inline-flex;padding:6px 14px;font-size:14px;">Message on WhatsApp →</a>
 
 ---
 

@@ -42,7 +42,7 @@ Hi, I'm **Elvin Hui (陈佳辉 · 机房工程师佳辉)**. Whether you have a q
 ### Direct Channels
 
 - 📧 **Email**: [elvinhui0217@gmail.com](mailto:elvinhui0217@gmail.com) *(I usually reply within 48 hours)*
-- 💬 **WhatsApp**: `[TODO: 业主填入马来西亚 WhatsApp 联系号码 / wa.me 链接]`
+- 💬 **WhatsApp**: <a class="ops-action-secondary" href="https://wa.me/601155814273" target="_blank" rel="noopener noreferrer" style="display:inline-flex;padding:6px 14px;font-size:14px;">Message on WhatsApp →</a>
 - 📕 **Xiaohongshu (小红书)**: **机房工程师佳辉** *(comment "入行" to get the 90-Day Plan)*
 - 🐙 **GitHub**: [github.com/elvinhui](https://github.com/elvinhui)
 - 💼 **LinkedIn**: [linkedin.com/in/tan-jia-hui-0a744979](https://www.linkedin.com/in/tan-jia-hui-0a744979/)
