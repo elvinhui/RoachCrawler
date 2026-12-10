@@ -1,20 +1,30 @@
 {{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  {{- $seen := dict }}
   {{- range .Pages }}
-    {{- if and .Permalink (not .Params.noindex) (not .Sitemap.Disable) }}
+    {{- $isTaxonomy := or (eq .Kind "taxonomy") (eq .Kind "term") (hasPrefix .RelPermalink "/tags/") (hasPrefix .RelPermalink "/categories/") (hasPrefix .RelPermalink "/zh/tags/") (hasPrefix .RelPermalink "/zh/categories/") }}
+    {{- $isEnRedirect := or (eq .RelPermalink "/en/") (eq .RelPermalink "/en") }}
+    {{- if and .Permalink (not .Params.noindex) (not .Sitemap.Disable) (not $isTaxonomy) (not $isEnRedirect) }}
+      {{- $loc := .Permalink }}
+      {{- if ne $loc .Site.BaseURL }}
+        {{- $loc = strings.TrimSuffix "/" $loc }}
+      {{- end }}
+      {{- if not (index $seen $loc) }}
+        {{- $seen = merge $seen (dict $loc true) }}
   <url>
-    <loc>{{ .Permalink }}</loc>
-      {{- if not .Lastmod.IsZero }}
+    <loc>{{ $loc }}</loc>
+        {{- if not .Lastmod.IsZero }}
     <lastmod>{{ safeHTML ( .Lastmod.Format "2006-01-02T15:04:05-07:00" ) }}</lastmod>
-      {{- end }}
-      {{- with .Sitemap.ChangeFreq }}
+        {{- end }}
+        {{- with .Sitemap.ChangeFreq }}
     <changefreq>{{ . }}</changefreq>
-      {{- end }}
-      {{- if ge .Sitemap.Priority 0.0 }}
+        {{- end }}
+        {{- if ge .Sitemap.Priority 0.0 }}
     <priority>{{ .Sitemap.Priority }}</priority>
-      {{- end }}
+        {{- end }}
   </url>
+      {{- end }}
     {{- end }}
   {{- end }}
 </urlset>
